@@ -1,16 +1,16 @@
-* 30 April 2021 - Anura3D Online-Workshop 2021 & official release of the Anura3D open-source (125 attendees)
-* 9-10 September 2019 - [Material Point Method Workshop and Training Course](http://www.mpmworkshop.com/previous-events.html), Virginia Tech, Blacksburg, VA, US (23 attendees)
-* 25 May 2019 - Anura3D Training Course, Tongji University, Shanghai, China 
-* 11 January 2019 - Anura3D Training Course, University of Cambridge, Cambridge, UK (14 participants)
-* 8-10 January 2019 - [2nd International Conference on the Material Point Method](https://soc-geotech.eng.cam.ac.uk/News/MPM2019), University of Cambridge, Cambridge, UK
-* 8 June 2018 - Anura3D Training Course, Universitat Politecnica de Catalunya, Barcelona, Spain (17 participants)
-* 8 May 2018 - Anura3D Workshop and Training Course, University of California Berkeley, Berkeley, CA, US
-* 29 September 2017 - Anura3D Training Course, Technische Universität Hamburg, Hamburg, Germany (16 participants)
-* 12-13 January 2017 - Anura3D Training Course, Deltares, Delft, the Netherlands
-* 10-13 January 2017 - [1st International Conference on the Material Point Method](https://www.deltares.nl/en/events/first-international-conference-on-the-material-point-method-2/) , Deltares, Delft, The Netherlands
-* 21 June 2016 - Anura3D Workshop, University of Padova, Padova, Italy (29 participants)
-* 3 May 2016 - MPM Training Course, University of Cambridge, Cambridge, UK (21 participants)
-* 15 December 2015 - MPM Research Community Workshop, University of Cambridge, Cambridge, UK (33 participants)
-* 5 June 2015 - MPM Research Community Workshop, Universitat Politècnica de Catalunya, Barcelona, Spain (22 participants)
+* 30 April 2021 - **Anura3D Online-Workshop 2021 & official release of the Anura3D open-source** (125 attendees)
+* 9-10 September 2019 - [**Material Point Method Workshop and Training Course**](http://www.mpmworkshop.com/previous-events.html), Virginia Tech, Blacksburg, VA, US (23 attendees)
+* 25 May 2019 - **Anura3D Training Course**, Tongji University, Shanghai, China 
+* 11 January 2019 - **Anura3D Training Course**, University of Cambridge, Cambridge, UK (14 participants)
+* 8-10 January 2019 - [**2nd International Conference on the Material Point Method**](https://soc-geotech.eng.cam.ac.uk/News/MPM2019), University of Cambridge, Cambridge, UK
+* 8 June 2018 - **Anura3D Training Course**, Universitat Politecnica de Catalunya, Barcelona, Spain (17 participants)
+* 8 May 2018 - **Anura3D Workshop and Training Course**, University of California Berkeley, Berkeley, CA, US
+* 29 September 2017 - **Anura3D Training Course**, Technische Universität Hamburg, Hamburg, Germany (16 participants)
+* 12-13 January 2017 - **Anura3D Training Course**, Deltares, Delft, the Netherlands
+* 10-13 January 2017 - [**1st International Conference on the Material Point Method**](https://www.deltares.nl/en/events/first-international-conference-on-the-material-point-method-2/) , Deltares, Delft, The Netherlands
+* 21 June 2016 - **Anura3D Workshop**, University of Padova, Padova, Italy (29 participants)
+* 3 May 2016 - **MPM Research Community Training Course**, University of Cambridge, Cambridge, UK (21 participants)
+* 15 December 2015 - **MPM Research Community Workshop**, University of Cambridge, Cambridge, UK (33 participants)
+* 5 June 2015 - **MPM Research Community Workshop**, Universitat Politècnica de Catalunya, Barcelona, Spain (22 participants)
 * 9 December 2014 - MPM-DREDGE Internal Workshop, University of Cambridge, Cambridge, UK (29 participants)
-* 17 December 2013 - MPM-DREDGE Internal Workshop, Deltares, Delft, the Netherlands
+* 17 December 2013 - **MPM-DREDGE Internal Workshop**, Deltares, Delft, the Netherlands
