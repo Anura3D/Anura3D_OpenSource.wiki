@@ -1,5 +1,6 @@
 * 25 May 2019 - Anura3D Training Course, Tongji University, Shanghai, China 
 * 11 January 2019 - Anura3D Training Course, University of Cambridge, Cambridge, UK (14 participants)
+* 8-10 January 2019 -[2nd International Conference on the Material Point Method](https://soc-geotech.eng.cam.ac.uk/News/MPM2019), University of Cambridge, Cambridge, UK
 * 8 June 2018 - Anura3D Training Course, Universitat Politecnica de Catalunya, Barcelona, Spain (17 participants)
 * 8 May 2018 - Anura3D Workshop and Training Course, University of California Berkeley, Berkeley, CA, US
 * 29 September 2017 - Anura3D Training Course, Technische Universität Hamburg, Hamburg, Germany (16 participants)
