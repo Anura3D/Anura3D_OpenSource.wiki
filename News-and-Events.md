@@ -1,3 +1,4 @@
+* 9-10 September 2019 - [Material Point Method Workshop and Training Course](http://www.mpmworkshop.com/previous-events.html), Virginia Tech, Blacksburg, VA, US (23 attendees)
 * 25 May 2019 - Anura3D Training Course, Tongji University, Shanghai, China 
 * 11 January 2019 - Anura3D Training Course, University of Cambridge, Cambridge, UK (14 participants)
 * 8-10 January 2019 - [2nd International Conference on the Material Point Method](https://soc-geotech.eng.cam.ac.uk/News/MPM2019), University of Cambridge, Cambridge, UK
