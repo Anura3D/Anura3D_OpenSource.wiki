@@ -4,6 +4,7 @@
 * 8 May 2018 - Anura3D Workshop and Training Course, University of California Berkeley, Berkeley, CA, US
 * 29 September 2017 - Anura3D Training Course, Technische Universität Hamburg, Hamburg, Germany (16 participants)
 * 12-13 January 2017 - Anura3D Training Course, Deltares, Delft, the Netherlands
+* 10-13 January 2017 - [1st International Conference on the Material Point Method](https://www.deltares.nl/en/events/first-international-conference-on-the-material-point-method-2/) , Deltares, Delft, The Netherlands
 * 21 June 2016 - Anura3D Workshop, University of Padova, Padova, Italy (29 participants)
 * 3 May 2016 - MPM Training Course, University of Cambridge, Cambridge, UK (21 participants)
 * 15 December 2015 - MPM Research Community Workshop, University of Cambridge, Cambridge, UK (33 participants)
