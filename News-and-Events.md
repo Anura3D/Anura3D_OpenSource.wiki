@@ -1,6 +1,10 @@
-* 29 September 2017 - Anura3D MPM Research Community Training Course, Technische Universität Hamburg, Hamburg, Germany (16 participants)
-* 12-13 January 2017 - Anura3D MPM Research Community Training Course, Deltares, Delft, the Netherlands
-* 21 June 2016 - Anura3D MPM Research Community Workshop, University of Padova, Padova, Italy (29 participants)
+* 25 May 2019 - Anura3D Training Course, Tongji University, Shanghai, China 
+* 11 January 2019 - Anura3D Training Course, University of Cambridge, Cambridge, UK (14 participants)
+* 8 June 2018 - Anura3D Training Course, Universitat Politecnica de Catalunya, Barcelona, Spain (17 participants)
+* 8 May 2018 - Anura3D Workshop and Training Course, University of California Berkeley, Berkeley, CA, US
+* 29 September 2017 - Anura3D Training Course, Technische Universität Hamburg, Hamburg, Germany (16 participants)
+* 12-13 January 2017 - Anura3D Training Course, Deltares, Delft, the Netherlands
+* 21 June 2016 - Anura3D Workshop, University of Padova, Padova, Italy (29 participants)
 * 3 May 2016 - MPM Training Course, University of Cambridge, Cambridge, UK (21 participants)
 * 15 December 2015 - MPM Research Community Workshop, University of Cambridge, Cambridge, UK (33 participants)
 * 5 June 2015 - MPM Research Community Workshop, Universitat Politècnica de Catalunya, Barcelona, Spain (22 participants)
