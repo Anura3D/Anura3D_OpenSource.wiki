@@ -36,11 +36,16 @@
 * **In 2018:**
 >F Ceccato, A Yerro, M Martinelli (2018) [_Modelling soil-water interaction with the material point method. Evaluation of single-point and double-point formulations_](https://books.google.com/books?hl=en&lr=&id=w7twDwAAQBAJ&oi=fnd&pg=PA351&dq=info:Tgp8HZuPoSYJ:scholar.google.com&ots=XIZoOeCXEX&sig=Ek2HC5QhtNC4UeR4YSik515o2aI#v=onepage&q&f=false), In: Cardoso et al. (eds) Numerical methods in geotechnical engineering IX, pp.351-358
 
->A Yerro, NM Pinyol, EE Alonso (2018) [_Internal rock damage during landsliding: Kinematic effects_](https://www.taylorfrancis.com/chapters/edit/10.1201/9781315375007-252/internal-rock-damage-landsliding-kinematic-effects-yerro-pinyol-alonso), In: Aversa et al. (eds). Landslides and Engineered Slopes. Experience, Theory and Practice, pp.2079-2086
+>A Yerro, NM Pinyol, EE Alonso (2018) [_Internal rock damage during landsliding: Kinematic effects_](https://www.taylorfrancis.com/chapters/edit/10.1201/9781315375007-252/internal-rock-damage-landsliding-kinematic-effects-yerro-pinyol-alonso), In: Aversa et al. (eds) Landslides and Engineered Slopes. Experience, Theory and Practice, pp.2079-2086
+
+>A Yerro, NM Pinyol, EE Alonso (2018) [_Modelling the initiation and run-out of rainfall-induced slope instability_](https://www.taylorfrancis.com/chapters/edit/10.1201/9781315375007-253/modelling-initiation-run-rainfall-induced-slope-instability-yerro-alonso-pinyol), In: Aversa et al. (eds) Landslides and Engineered Slopes. Experience, Theory and Practice, pp.2087-2095
 
 
 
 * **In 2017:**
+>A Yerro, A Rohe, K Soga (2017) [_Modelling internal erosion with the material point method_](https://doi.org/10.1016/j.proeng.2017.01.048), Procedia Engineering 175, 365–3727
+
+>N Pinyol, M Alvarado, F Parera, A Yerro (2017) [_Novel procedure to validate MPM results by means of PIV measurements_](https://doi.org/10.1016/j.proeng.2017.01.039), Procedia Engineering 175, 332-340
 
 * **In 2016:**
 
@@ -49,6 +54,13 @@
 * **In 2014:**
 
 * **In 2013:**
+A Yerro, E Alonso, N Pinyol (2013) [_The Material Point Method: a promising computational tool in Geotechnics_](https://www.cfms-sols.org/sites/default/files/Actes/853-856.pdf), In: Proceedings 18th International Conference for Soil Mechanics and Geotechnical Engineering, pp.1-4
+
+
 
 * **In 2012:**
 
+
+
+* **In 2011:**
+A Yerro (2011) [_Solving hydro-mechanical problems with the material point method_](https://upcommons.upc.edu/bitstream/handle/2117/20763/12897629.pdf?sequence=1&isAllowed=y), In: Barends et el. (eds) Geotechnical Engineering: New Horizons: Proceedings of the 21st European Young Geotechnical Engineers' Conference, Rotterdam 2011
