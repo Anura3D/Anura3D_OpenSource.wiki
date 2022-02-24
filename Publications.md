@@ -1,19 +1,19 @@
 [under construction]
 * **In 2022:**
-> KM Yost, A Yerro, RA Green, E Martin, J Cooper (2022) [_MPM Modeling of Cone Penetrometer Testing for Multiple Thin-Layer Effects in Complex Soil Stratigraphy_](https://ascelibrary.org/doi/full/10.1061/(ASCE)GT.1943-5606.0002730), Journal of Geotechnical and Geoenvironmental Engineering 148 (2), 04021189
+> KM Yost, A Yerro, RA Green, E Martin, J Cooper (2022) [_MPM Modeling of Cone Penetrometer Testing for Multiple Thin-Layer Effects in Complex Soil Stratigraphy_](https://doi.org/10.1061/(ASCE)GT.1943-5606.0002730), Journal of Geotechnical and Geoenvironmental Engineering 148 (2), 04021189
 
 
 
 * **In 2021:**
->V Girardi, A Yerro, F Ceccato, P Simonini (2021) [_Modelling deformations in water retention structures with unsaturated material point method_](https://www.icevirtuallibrary.com/doi/full/10.1680/jgeen.21.00059), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 577-592
+>V Girardi, A Yerro, F Ceccato, P Simonini (2021) [_Modelling deformations in water retention structures with unsaturated material point method_](https://doi.org/10.1680/jgeen.21.00059), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 577-592
 
->A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method_](https://www.icevirtuallibrary.com/doi/full/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576
+>A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method_](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576
 
 >X Xu, A Yerro, K Soga, M Li, F Jin (2021) [_Numerical Modelling and Simulation of the Wheel Rotation Problems by the Material Point Method_](https://link.springer.com/chapter/10.1007/978-3-030-64514-4_87), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
 
->E Alonso Perez de Agreda, N Pinyol Puigmarti, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://impactum-journals.uc.pt/geotecnia/article/view/10008), Geotecnia, 152, 273-305
+>E Alonso Perez de Agreda, N Pinyol Puigmarti, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
->A Alsardi, A Yerro (2021) [_Runout Modeling of Earthquake-Triggered Landslides with the Material Point Method_](https://ascelibrary.org/doi/abs/10.1061/9780784483428.003) International Foundations Congress and Equipment Expo 2021, May 10–14, 2021, Dallas, Texas, pp.21-31
+>A Alsardi, A Yerro (2021) [_Runout Modeling of Earthquake-Triggered Landslides with the Material Point Method_](https://doi.org/10.1061/9780784483428.003) International Foundations Congress and Equipment Expo 2021, May 10–14, 2021, Dallas, Texas, pp.21-31
 
 >F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876
 
