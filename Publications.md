@@ -9,6 +9,8 @@
 
 >A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method_](https://www.icevirtuallibrary.com/doi/full/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576
 
+>X Xu, A Yerro, K Soga, M Li, F Jin (2021) [_Numerical Modelling and Simulation of the Wheel Rotation Problems by the Material Point Method_](https://link.springer.com/chapter/10.1007/978-3-030-64514-4_87), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
+
 * **In 2020:**
 
 * **In 2019:**
