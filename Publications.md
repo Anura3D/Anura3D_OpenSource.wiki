@@ -18,6 +18,7 @@
 >F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://www.sciencedirect.com/science/article/abs/pii/S0266352X20304390), Computers and Geotechnics 129, 103876
 
 * **In 2020:**
+>J Murphy, A Yerro, K Soga (2020) [_A New Approach to Simulate Suffusion Processes with MPM_](https://ascelibrary.org/doi/abs/10.1061/9780784482803.052), Geo-Congress 2020: Modeling, Geomaterials, and Site Characterization, pp.482-490
 
 * **In 2019:**
 
