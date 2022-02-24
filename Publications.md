@@ -11,7 +11,9 @@
 
 >X Xu, A Yerro, K Soga, M Li, F Jin (2021) [_Numerical Modelling and Simulation of the Wheel Rotation Problems by the Material Point Method_](https://link.springer.com/chapter/10.1007/978-3-030-64514-4_87), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
 
->E Alonso Perez de Agreda, N Pinyol Puigmarti, A Yerro Colom (2021) [_Dynamics of landslides in argillaceous rocks_](https://impactum-journals.uc.pt/geotecnia/article/view/10008), Geotecnia, 152, 273-305
+>E Alonso Perez de Agreda, N Pinyol Puigmarti, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://impactum-journals.uc.pt/geotecnia/article/view/10008), Geotecnia, 152, 273-305
+
+>A Alsardi, A Yerro (2021) [_Runout Modeling of Earthquake-Triggered Landslides with the Material Point Method_](https://ascelibrary.org/doi/abs/10.1061/9780784483428.003) International Foundations Congress and Equipment Expo 2021, May 10–14, 2021, Dallas, Texas, pp.21-31
 
 * **In 2020:**
 
