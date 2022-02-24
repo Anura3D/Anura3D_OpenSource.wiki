@@ -36,6 +36,8 @@
 * **In 2018:**
 >F Ceccato, A Yerro, M Martinelli (2018) [_Modelling soil-water interaction with the material point method. Evaluation of single-point and double-point formulations_](https://books.google.com/books?hl=en&lr=&id=w7twDwAAQBAJ&oi=fnd&pg=PA351&dq=info:Tgp8HZuPoSYJ:scholar.google.com&ots=XIZoOeCXEX&sig=Ek2HC5QhtNC4UeR4YSik515o2aI#v=onepage&q&f=false), In: Cardoso et al. (eds) Numerical methods in geotechnical engineering IX, pp.351-358
 
+>A Yerro, NM Pinyol, EE Alonso (2018) [_Internal rock damage during landsliding: Kinematic effects_](https://www.taylorfrancis.com/chapters/edit/10.1201/9781315375007-252/internal-rock-damage-landsliding-kinematic-effects-yerro-pinyol-alonso), In: Aversa et al. (eds). Landslides and Engineered Slopes. Experience, Theory and Practice, pp.2079-2086
+
 
 
 * **In 2017:**
