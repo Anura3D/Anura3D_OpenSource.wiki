@@ -52,9 +52,16 @@
 * **In 2015:**
 
 * **In 2014:**
+>EE Alonso, NM Pinyol, A Yerro (2014) [_Mathematical modelling of slopes_](https://doi.org/10.1016/j.proeps.2014.06.002), Procedia Earth and Planetary Science 9, 64-73
+
+>A Yerro, E Alonso, N Pinyol (2014) [_Run-out of landslides in brittle soils: an MPM analysis_](), 
+
+
+
+
 
 * **In 2013:**
-A Yerro, E Alonso, N Pinyol (2013) [_The Material Point Method: a promising computational tool in Geotechnics_](https://www.cfms-sols.org/sites/default/files/Actes/853-856.pdf), In: Proceedings 18th International Conference for Soil Mechanics and Geotechnical Engineering, pp.1-4
+>A Yerro, E Alonso, N Pinyol (2013) [_The Material Point Method: a promising computational tool in Geotechnics_](https://www.cfms-sols.org/sites/default/files/Actes/853-856.pdf), In: Proceedings 18th International Conference for Soil Mechanics and Geotechnical Engineering, pp.1-4
 
 
 
@@ -63,4 +70,4 @@ A Yerro, E Alonso, N Pinyol (2013) [_The Material Point Method: a promising comp
 
 
 * **In 2011:**
-A Yerro (2011) [_Solving hydro-mechanical problems with the material point method_](https://upcommons.upc.edu/bitstream/handle/2117/20763/12897629.pdf?sequence=1&isAllowed=y), In: Barends et el. (eds) Geotechnical Engineering: New Horizons: Proceedings of the 21st European Young Geotechnical Engineers' Conference, Rotterdam 2011
+>A Yerro (2011) [_Solving hydro-mechanical problems with the material point method_](https://upcommons.upc.edu/bitstream/handle/2117/20763/12897629.pdf?sequence=1&isAllowed=y), In: Barends et el. (eds) Geotechnical Engineering: New Horizons: Proceedings of the 21st European Young Geotechnical Engineers' Conference, Rotterdam 2011, pp.1-6
