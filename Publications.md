@@ -18,13 +18,25 @@
 >F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876
 
 * **In 2020:**
->J Murphy, A Yerro, K Soga (2020) [_A New Approach to Simulate Suffusion Processes with MPM_](https://doi.org/10.1061/9780784482803.052), Geo-Congress 2020: Modeling, Geomaterials, and Site Characterization, pp.482-490
+>J Murphy, A Yerro, K Soga (2020) [_A New Approach to Simulate Suffusion Processes with MPM_](https://doi.org/10.1061/9780784482803.052), Geo-Congress 2020 GSP 317, pp.482-490
 
 >LE Zambrano-Cruzatty, A Yerro (2020) [_Numerical simulation of a free fall penetrometer deployment using the material point method_](https://doi.org/10.1016/j.sandf.2020.04.002), Soils and Foundations 60 (3), 668-682
 
+>LE Zambrano-Cruzatty, A Yerro, N Stark (2020) [_Influence of the Stiffness and Saturated Conditions of Sand on the Numerical Simulation of Free Fall Penetrometers_](https://doi.org/10.1061/9780784482803.002), Geo-Congress 2020 GSP 317, pp.9-18
+
 * **In 2019:**
+>L Zambrano, A Yerro, N Stark (2019) [_Numerical Modeling of a Free Fall Penetrometer Deployment Using the Material Point Method_](), Geo-Congress 2019 GSP 310, 116-124
+
+>F Ceccato, V Girardi, A Yerro, P Simonini (2019) [_Evaluation of dynamic explicit MPM formulations for unsaturated soils_](http://hdl.handle.net/2117/186457), VI International Conference on Particle-Based Methods: fundamentals and applications (PARTICLES 2019), Barcelona, 28-30 October, 2019, pp.93-102
+
+>A Yerro, K Soga, J Bray (2019) [_Runout evaluation of the Oso landslide with the material point method_](https://doi.org/10.1139/cgj-2017-0630), Canadian Geotechnical Journal 56 (9), 1304-1317
+
+
 
 * **In 2018:**
+>F Ceccato, A Yerro, M Martinelli (2018) [_Modelling soil-water interaction with the material point method. Evaluation of single-point and double-point formulations_](https://books.google.com/books?hl=en&lr=&id=w7twDwAAQBAJ&oi=fnd&pg=PA351&dq=info:Tgp8HZuPoSYJ:scholar.google.com&ots=XIZoOeCXEX&sig=Ek2HC5QhtNC4UeR4YSik515o2aI#v=onepage&q&f=false), In: Cardoso et al. (eds) Numerical methods in geotechnical engineering IX, pp.351-358
+
+
 
 * **In 2017:**
 
