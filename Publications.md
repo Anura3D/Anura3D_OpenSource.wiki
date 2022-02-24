@@ -20,6 +20,8 @@
 * **In 2020:**
 >J Murphy, A Yerro, K Soga (2020) [_A New Approach to Simulate Suffusion Processes with MPM_](https://ascelibrary.org/doi/abs/10.1061/9780784482803.052), Geo-Congress 2020: Modeling, Geomaterials, and Site Characterization, pp.482-490
 
+>LE Zambrano-Cruzatty, A Yerro (2020) [_Numerical simulation of a free fall penetrometer deployment using the material point method_](https://doi.org/10.1016/j.sandf.2020.04.002), Soils and Foundations 60 (3), 668-682
+
 * **In 2019:**
 
 * **In 2018:**
