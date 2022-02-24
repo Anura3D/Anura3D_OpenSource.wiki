@@ -1,6 +1,6 @@
 [under construction]
 * **In 2022:**
-
+> KM Yost, A Yerro, RA Green, E Martin, J Cooper (2022) _MPM Modeling of Cone Penetrometer Testing for Multiple Thin-Layer Effects in Complex Soil Stratigraphy_, Journal of Geotechnical and Geoenvironmental Engineering 148 (2), 04021189
 * **In 2021:**
 
 * **In 2020:**
