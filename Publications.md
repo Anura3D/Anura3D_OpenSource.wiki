@@ -50,11 +50,17 @@
 * **In 2016:**
 
 * **In 2015:**
+>A Yerro, E Alonso, N Pinyol (2015) [_The material point method for unsaturated soils_](https://doi.org/10.1680/geot.14.P.163), Géotechnique 65 (3), 201-217
+
+>>A Yerro, E Alonso, N Pinyol (2015) [_Internal Progressive Failure in Deep-Seated Landslides_](https://doi.org/10.1007/s00603-015-0888-6), Rock Mechanics and Rock Engineering, 49, 2317–2332
+
 
 * **In 2014:**
 >EE Alonso, NM Pinyol, A Yerro (2014) [_Mathematical modelling of slopes_](https://doi.org/10.1016/j.proeps.2014.06.002), Procedia Earth and Planetary Science 9, 64-73
 
->A Yerro, E Alonso, N Pinyol (2014) [_Run-out of landslides in brittle soils: an MPM analysis_](), 
+>A Yerro, E Alonso, N Pinyol (2014) [_Run-out of landslides in brittle soils: an MPM analysis_](https://www.researchgate.net/publication/266795755_Run-out_of_landslides_in_brittle_soils_A_MPM_analysis), In: Soga et al. (eds) Geomechanics from micro to macro: proceedings of the TC105 ISSMGE international symposium on geomechanics from micro to macro: Cambridge, UK, 1-3 September 2014, pp.977-982
+
+>A Yerro, E Alonso, N Pinyol (2014) [_Modelling progressive failure with MPM_](https://books.google.com/books?hl=en&lr=&id=31DvBQAAQBAJ&oi=fnd&pg=PA319&dq=info:AV7f8k7v_-oJ:scholar.google.com&ots=BqLdbvk-Lu&sig=e1YWT-9m1jMUJyRLiXGMK_xRPDc#v=onepage&q&f=false), In: Hicks et al (eds) Numerical Methods in Geotechnical Engineering, pp. 319-323
 
 
 
