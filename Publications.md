@@ -6,17 +6,18 @@
 
 
 * **In 2021:**
->V Girardi, A Yerro, F Ceccato, P Simonini (2021) [_Modelling deformations in water retention structures with unsaturated material point method_](https://doi.org/10.1680/jgeen.21.00059), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 577-592
+>E Alonso Perez de Agreda, N Pinyol Puigmarti, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
 >A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method_](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576
-
->X Xu, A Yerro, K Soga, M Li, F Jin (2021) [_Numerical Modelling and Simulation of the Wheel Rotation Problems by the Material Point Method_](https://link.springer.com/chapter/10.1007/978-3-030-64514-4_87), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
-
->E Alonso Perez de Agreda, N Pinyol Puigmarti, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
 >A Alsardi, A Yerro (2021) [_Runout Modeling of Earthquake-Triggered Landslides with the Material Point Method_](https://doi.org/10.1061/9780784483428.003) International Foundations Congress and Equipment Expo 2021, May 10–14, 2021, Dallas, Texas, pp.21-31
 
 >F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876
+
+>V Girardi, A Yerro, F Ceccato, P Simonini (2021) [_Modelling deformations in water retention structures with unsaturated material point method_](https://doi.org/10.1680/jgeen.21.00059), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 577-592
+
+>X Xu, A Yerro, K Soga, M Li, F Jin (2021) [_Numerical Modelling and Simulation of the Wheel Rotation Problems by the Material Point Method_](https://link.springer.com/chapter/10.1007/978-3-030-64514-4_87), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
+
 
 * **In 2020:**
 >J Murphy, A Yerro, K Soga (2020) [_A New Approach to Simulate Suffusion Processes with MPM_](https://doi.org/10.1061/9780784482803.052), Geo-Congress 2020 GSP 317, pp.482-490
@@ -26,8 +27,6 @@
 >LE Zambrano-Cruzatty, A Yerro, N Stark (2020) [_Influence of the Stiffness and Saturated Conditions of Sand on the Numerical Simulation of Free Fall Penetrometers_](https://doi.org/10.1061/9780784482803.002), Geo-Congress 2020 GSP 317, pp.9-18
 
 * **In 2019:**
->L Zambrano, A Yerro, N Stark (2019) [_Numerical Modeling of a Free Fall Penetrometer Deployment Using the Material Point Method_](), Geo-Congress 2019 GSP 310, 116-124
-
 >F Ceccato, V Girardi, A Yerro, P Simonini (2019) [_Evaluation of dynamic explicit MPM formulations for unsaturated soils_](http://hdl.handle.net/2117/186457), VI International Conference on Particle-Based Methods: fundamentals and applications (PARTICLES 2019), Barcelona, 28-30 October, 2019, pp.93-102
 
 >A Yerro, K Soga, J Bray (2019) [_Runout evaluation of the Oso landslide with the material point method_](https://doi.org/10.1139/cgj-2017-0630), Canadian Geotechnical Journal 56 (9), 1304-1317
@@ -35,6 +34,8 @@
 >A Yerro, A Rohe (2019) [_Fundamentals of the Material Point Method_](https://doi.org/10.1201/9780429028090), In: Fern et al (eds) The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.23-55
 
 >A Yerro, E Alonso (2019) [_Landslides in Unsaturated Soil_](https://doi.org/10.1201/9780429028090), In: Fern et al (eds) The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.215-225
+
+>L Zambrano, A Yerro, N Stark (2019) [_Numerical Modeling of a Free Fall Penetrometer Deployment Using the Material Point Method_](), Geo-Congress 2019 GSP 310, 116-124
 
 
 
@@ -48,14 +49,13 @@
 
 
 * **In 2017:**
->A Yerro, A Rohe, K Soga (2017) [_Modelling internal erosion with the material point method_](https://doi.org/10.1016/j.proeng.2017.01.048), Procedia Engineering 175, 365–3727
-
 >N Pinyol, M Alvarado, F Parera, A Yerro (2017) [_Novel procedure to validate MPM results by means of PIV measurements_](https://doi.org/10.1016/j.proeng.2017.01.039), Procedia Engineering 175, 332-340
+
+>A Yerro, A Rohe, K Soga (2017) [_Modelling internal erosion with the material point method_](https://doi.org/10.1016/j.proeng.2017.01.048), Procedia Engineering 175, 365–3727
 
 
 
 * **In 2016:**
-
 >A Yerro, EE Alonso, NM Pinyol (2016) [_Run-out of landslides in brittle soils_](https://doi.org/10.1016/j.compgeo.2016.03.001), Computers and Geotechnics 80, 427-439
 
 >A Yerro, EE Alonso, NM Pinyol (2016) [_Modelling the initiation and run-out of rainfall-induced slope instability_](https://doi.org/10.1051/e3sconf/20160908019), E3S Web Conf. Volume 9, 2016, 3rd European Conference on Unsaturated Soils: E-UNSAT 2016, 08019, pp.6
@@ -63,15 +63,17 @@
 
 
 * **In 2015:**
+>EE Alonso, A Yerro, NM Pinyol (2015) [_Recent developments of the Material Point Method for the simulation of landslides_](https://iopscience.iop.org/article/10.1088/1755-1315/26/1/012003/meta), IOP Conference Series: Earth and Environmental Science 26, 012003
+
+>K Soga, E Alonso, A Yerro, K Kumar, S Bandara (2015) [_Trends in large-deformation analysis of landslide mass movements with particular emphasis on the material point method_](https://doi.org/10.1680/jgeot.15.LM.005), Géotechnique 66 (3), 248-273
+
+>A Yerro (2015) [_MPM modelling of landslides in brittle and unsaturated soils_](http://hdl.handle.net/2117/102412), PhD Thesis, Universitat Politecnica de Catalunya, Barcelona, Spain
+
 >A Yerro, E Alonso, N Pinyol (2015) [_The material point method for unsaturated soils_](https://doi.org/10.1680/geot.14.P.163), Géotechnique 65 (3), 201-217
 
 >A Yerro, E Alonso, N Pinyol (2015) [_Internal Progressive Failure in Deep-Seated Landslides_](https://doi.org/10.1007/s00603-015-0888-6), Rock Mechanics and Rock Engineering 49, 2317–2332
 
->EE Alonso, A Yerro, NM Pinyol (2015) [_Recent developments of the Material Point Method for the simulation of landslides_](https://iopscience.iop.org/article/10.1088/1755-1315/26/1/012003/meta), IOP Conference Series: Earth and Environmental Science 26, 012003
 
->A Yerro (2015) [_MPM modelling of landslides in brittle and unsaturated soils_](http://hdl.handle.net/2117/102412), PhD Thesis, Universitat Politecnica de Catalunya, Barcelona, Spain
-
->K Soga, E Alonso, A Yerro, K Kumar, S Bandara (2015) [_Trends in large-deformation analysis of landslide mass movements with particular emphasis on the material point method_](https://doi.org/10.1680/jgeot.15.LM.005), Géotechnique 66 (3), 248-273
 
 
 * **In 2014:**
