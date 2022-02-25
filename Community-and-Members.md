@@ -35,6 +35,7 @@ Maine
 * Amine Aboufiraas
 * Issam Al-Kafaji
 * Lars Beuth
+* Marco Bolognin
 * James Fern
 * Vahid Galavi
 * Miriam Mieremet
