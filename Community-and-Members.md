@@ -4,6 +4,7 @@
 ## **Board members**
 * [Eduardo Alonso](https://scholar.google.cat/citations?user=2RI6FOcAAAAJ&hl=ca), Universitat Politecnica de Catalunya
 * Kenichi Soga, University of California Berkeley
+* Mario Martinelli, Deltares
 * Jürgen Grabe, Technische Universität Hamburg
 * Paolo Simonini, University of Padova
 * Dongfang Liang, University of Cambridge
@@ -13,15 +14,14 @@
 * [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Associate Lecturer, University of Padova (**Core developer team**)
 * [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech (**Core developer team**)
 * Alexander Chmelnizkij (**Core developer team**)
-* Nuria Pinyol (**Core developer team**)
-* Mario Martinelli (**Core developer team**)
+* Nuria Pinyol (**Core developer team**), Associate Lecturer, Universitat Politecnica de Catalunya
 * [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
-* Gaia di Carluccio
-* Luis Zambrano-Cruzatty
-* Kaleigh Yost
-* Veronica Girardi
-* John W. Murphy
-* Jonathan Nuttall 
+* Gaia di Carluccio, Researcher, International Centre for Numerical Methods in Engineering (CIMNE)
+* Luis Zambrano-Cruzatty, Assistant Professor, University of Maine
+* Kaleigh Yost, PhD student, Virginia Tech
+* Veronica Girardi, PhD student, University of Padova
+* John W. Murphy, PhD student University of California Berkeley - 
+* Jonathan Nuttall, Deltares
 * Luis Angel Aviles
 * Pietro Marveggio
 * Grace Roberts
