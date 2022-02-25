@@ -15,20 +15,20 @@
 * [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Lecturer, University of Padova 
 * [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech 
 * [Alexander Chmelnizkij](https://www.researchgate.net/scientific-contributions/Alexander-Chmelnizkij-2075064695), Technische Universität Hamburg 
-* [Nuria Pinyol](), Lecturer, Universitat Politecnica de Catalunya 
+* [Nuria Pinyol](https://scholar.google.com/citations?user=XxAQ0i0AAAAJ&hl=en), Lecturer, Universitat Politecnica de Catalunya 
 
 
 ## **Developers**
 * [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
-* Gaia di Carluccio, Researcher, International Centre for Numerical Methods in Engineering (CIMNE)
-* Luis Zambrano-Cruzatty, Assistant Professor, University of Maine
-* Kaleigh Yost, PhD student, Virginia Tech
-* Veronica Girardi, PhD student, University of Padova
+* [Gaia di Carluccio](https://www.linkedin.com/in/gaia-di-carluccio-b2907a111/?originalSubdomain=it), Researcher, International Centre for Numerical Methods in Engineering (CIMNE)
+* [Luis Zambrano-Cruzatty](https://civil.umaine.edu/faculty/luis-zambrano-cruzatty/), Assistant Professor, University of Maine
+* [Kaleigh Yost](https://www.linkedin.com/in/kaleighmyost/), PhD student, Virginia Tech
+* [Veronica Girardi](https://www.researchgate.net/profile/Veronica-Girardi), PhD student, University of Padova
 * [John W. Murphy](http://geomechanics.berkeley.edu/people/murphy/), PhD student University of California Berkeley 
 * [Jonathan Nuttall](https://www.deltares.nl/en/experts/jonathan-nuttall-2/), Senior Researcher and Consultant, Deltares
 * Luis Angel Aviles, PhD student, Universitat Politecnica de Catalunya
-* Pietro Marveggio, PostDoc Researcher, Politecnico di Milano
-* Grace Roberts, PhD student, University of Cambridge
+* [Pietro Marveggio](https://www.researchgate.net/profile/Pietro-Marveggio), PostDoc Researcher, Politecnico di Milano
+* [Grace Roberts](https://www.linkedin.com/in/gemsroberts/?originalSubdomain=uk), PhD student, University of Cambridge
 * [Mario Martinelli](https://scholar.google.it/citations?user=0R27OlcAAAAJ&hl=en), Senior Researcher and Consultant, Deltares
 
 
