@@ -4,7 +4,6 @@
 ## **Board members**
 * [Eduardo Alonso](https://scholar.google.cat/citations?user=2RI6FOcAAAAJ&hl=ca), Universitat Politecnica de Catalunya
 * Kenichi Soga, University of California Berkeley
-* Mario Martinelli, Deltares
 * Jürgen Grabe, Technische Universität Hamburg
 * Paolo Simonini, University of Padova
 * Dongfang Liang, University of Cambridge
