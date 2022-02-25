@@ -1,6 +1,6 @@
 [🚧: Under development]
 ## **Current organization of the Anura3D MPM Research Community**
-![image](https://user-images.githubusercontent.com/67886631/155725167-745c4834-2109-49d6-933c-ecee0f5477a7.png)
+![image](https://user-images.githubusercontent.com/67886631/155742847-43b02513-2f72-4c7f-872d-711c8c586cd3.png)
 
 ## **Board members**
 * [Eduardo Alonso](https://scholar.google.cat/citations?user=2RI6FOcAAAAJ&hl=ca), Universitat Politecnica de Catalunya
