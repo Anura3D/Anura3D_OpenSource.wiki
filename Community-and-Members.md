@@ -35,6 +35,9 @@
 * Bruno Zuada
 * Amine Aboufiraas
 * Vahid Galavi
+* Lars Beuth
+* Issam Al-Kafaji
+
 
 ## **Users**
 
