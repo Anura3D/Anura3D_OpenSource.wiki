@@ -28,13 +28,14 @@
 * Grace Roberts
 
 ### **Previous developers**
-* Amine Aboufiraas
-* James Fern
-* Vahid Galavi
-* Miriam Mieremet
+
 * Alexander Rohe
+* James Fern
+* Miriam Mieremet
 * Marc Stapelfeldt
 * Bruno Zuada
+* Amine Aboufiraas
+* Vahid Galavi
 
 ## **Users**
 
