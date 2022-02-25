@@ -4,7 +4,7 @@
 * [Eduardo Alonso](https://scholar.google.cat/citations?user=2RI6FOcAAAAJ&hl=ca), Universitat Politecnica de Catalunya
 
 ## **Developers**
-* [Abdelrahman Alsardi](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), PhD student, Virginia Tech 
+* [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
 * [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Assistant Professor, Virginia Tech (**Core developer team**)
 * [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech (**Core developer team**)
 
