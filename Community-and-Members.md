@@ -11,11 +11,14 @@
 * [Wim Uijttewaal](https://www.tudelft.nl/en/ceg/about-faculty/departments/hydraulic-engineering/sections/environmental-fluid-mechanics/staff/prof-dr-ir-wsj-wim-uijttewaal), Delft University of Technology
 
 
+## **Core Developer team**
+* [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Lecturer, University of Padova 
+* [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech 
+* [Alexander Chmelnizkij](https://www.researchgate.net/scientific-contributions/Alexander-Chmelnizkij-2075064695), Technische Universität Hamburg 
+* [Nuria Pinyol](), Lecturer, Universitat Politecnica de Catalunya 
+
+
 ## **Developers**
-* [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Lecturer, University of Padova (**Core developer team**)
-* [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech (**Core developer team**)
-* [Alexander Chmelnizkij](https://www.researchgate.net/scientific-contributions/Alexander-Chmelnizkij-2075064695), Technische Universität Hamburg (**Core developer team**)
-* [Nuria Pinyol](), Lecturer, Universitat Politecnica de Catalunya (**Core developer team**)
 * [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
 * Gaia di Carluccio, Researcher, International Centre for Numerical Methods in Engineering (CIMNE)
 * Luis Zambrano-Cruzatty, Assistant Professor, University of Maine
