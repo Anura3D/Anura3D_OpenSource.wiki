@@ -28,7 +28,6 @@
 * Grace Roberts
 
 ### **Previous developers**
-
 * Alexander Rohe
 * James Fern
 * Miriam Mieremet
