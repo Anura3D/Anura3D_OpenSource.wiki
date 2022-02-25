@@ -4,13 +4,30 @@
 
 ## **Board members**
 * [Eduardo Alonso](https://scholar.google.cat/citations?user=2RI6FOcAAAAJ&hl=ca), Universitat Politecnica de Catalunya
+* Kenichi Soga
+* Jürgen Grabe
+* Paolo Simonini
+* Dongfang Liang
+* Wim Uijttewaal
 
 ## **Developers**
 * [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
-* [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Assistant Professor, Virginia Tech (**Core developer team**)
+* [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Assistant Professor, University of Padova (**Core developer team**)
 * [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech (**Core developer team**)
+* Alexander Chmelnizkij
+* Nuria Pinyol
+* Gaia di Carluccio
+* Luis Zambrano-Cruzatty
+* Kaleigh Yost
+* John W. Murphy
+* Jonathan Nuttall 
+* Luis Angel Aviles
+* Pietro Marveggio
+* Grace Roberts
 
 ### **Previous developers**
+* Alexander Rohe
+* 
 
 ## **Users**
 
