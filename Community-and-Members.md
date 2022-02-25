@@ -11,12 +11,12 @@
 * Wim Uijttewaal
 
 ## **Developers**
-* [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
 * [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Associate Lecturer, University of Padova (**Core developer team**)
 * [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech (**Core developer team**)
 * Alexander Chmelnizkij (**Core developer team**)
 * Nuria Pinyol (**Core developer team**)
 * Mario Martinelli (**Core developer team**)
+* [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
 * Gaia di Carluccio
 * Luis Zambrano-Cruzatty
 * Kaleigh Yost
@@ -37,6 +37,7 @@
 * Bruno Zuada
 
 ## **Users**
+
 
 ## **Other contributors**
 
