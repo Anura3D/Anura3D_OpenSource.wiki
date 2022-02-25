@@ -1,11 +1,11 @@
 [🚧: Under development]
 
-* **In 2022:**
+## **In 2022:**
 > KM Yost, A Yerro, RA Green, E Martin, J Cooper (2022) [_MPM Modeling of Cone Penetrometer Testing for Multiple Thin-Layer Effects in Complex Soil Stratigraphy_](https://doi.org/10.1061/(ASCE)GT.1943-5606.0002730), Journal of Geotechnical and Geoenvironmental Engineering 148 (2), 04021189
 
 
 
-* **In 2021:**
+## **In 2021:**
 >E Alonso Perez de Agreda, N Pinyol Puigmarti, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
 >A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method_](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576
@@ -19,14 +19,14 @@
 >X Xu, A Yerro, K Soga, M Li, F Jin (2021) [_Numerical Modelling and Simulation of the Wheel Rotation Problems by the Material Point Method_](https://link.springer.com/chapter/10.1007/978-3-030-64514-4_87), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
 
 
-* **In 2020:**
+## **In 2020:**
 >J Murphy, A Yerro, K Soga (2020) [_A New Approach to Simulate Suffusion Processes with MPM_](https://doi.org/10.1061/9780784482803.052), Geo-Congress 2020 GSP 317, pp.482-490
 
 >LE Zambrano-Cruzatty, A Yerro (2020) [_Numerical simulation of a free fall penetrometer deployment using the material point method_](https://doi.org/10.1016/j.sandf.2020.04.002), Soils and Foundations 60 (3), 668-682
 
 >LE Zambrano-Cruzatty, A Yerro, N Stark (2020) [_Influence of the Stiffness and Saturated Conditions of Sand on the Numerical Simulation of Free Fall Penetrometers_](https://doi.org/10.1061/9780784482803.002), Geo-Congress 2020 GSP 317, pp.9-18
 
-* **In 2019:**
+## **In 2019:**
 >F Ceccato, V Girardi, A Yerro, P Simonini (2019) [_Evaluation of dynamic explicit MPM formulations for unsaturated soils_](http://hdl.handle.net/2117/186457), VI International Conference on Particle-Based Methods: fundamentals and applications (PARTICLES 2019), Barcelona, 28-30 October, 2019, pp.93-102
 
 >A Yerro, K Soga, J Bray (2019) [_Runout evaluation of the Oso landslide with the material point method_](https://doi.org/10.1139/cgj-2017-0630), Canadian Geotechnical Journal 56 (9), 1304-1317
@@ -39,7 +39,7 @@
 
 
 
-* **In 2018:**
+## **In 2018:**
 >F Ceccato, A Yerro, M Martinelli (2018) [_Modelling soil-water interaction with the material point method. Evaluation of single-point and double-point formulations_](https://books.google.com/books?hl=en&lr=&id=w7twDwAAQBAJ&oi=fnd&pg=PA351&dq=info:Tgp8HZuPoSYJ:scholar.google.com&ots=XIZoOeCXEX&sig=Ek2HC5QhtNC4UeR4YSik515o2aI#v=onepage&q&f=false), In: Cardoso et al. (eds) Numerical methods in geotechnical engineering IX, pp.351-358
 
 >A Yerro, NM Pinyol, EE Alonso (2018) [_Internal rock damage during landsliding: Kinematic effects_](https://www.taylorfrancis.com/chapters/edit/10.1201/9781315375007-252/internal-rock-damage-landsliding-kinematic-effects-yerro-pinyol-alonso), In: Aversa et al. (eds) Landslides and Engineered Slopes. Experience, Theory and Practice, pp.2079-2086
@@ -48,21 +48,21 @@
 
 
 
-* **In 2017:**
+## **In 2017:**
 >N Pinyol, M Alvarado, F Parera, A Yerro (2017) [_Novel procedure to validate MPM results by means of PIV measurements_](https://doi.org/10.1016/j.proeng.2017.01.039), Procedia Engineering 175, 332-340
 
 >A Yerro, A Rohe, K Soga (2017) [_Modelling internal erosion with the material point method_](https://doi.org/10.1016/j.proeng.2017.01.048), Procedia Engineering 175, 365–3727
 
 
 
-* **In 2016:**
+## **In 2016:**
 >A Yerro, EE Alonso, NM Pinyol (2016) [_Run-out of landslides in brittle soils_](https://doi.org/10.1016/j.compgeo.2016.03.001), Computers and Geotechnics 80, 427-439
 
 >A Yerro, EE Alonso, NM Pinyol (2016) [_Modelling the initiation and run-out of rainfall-induced slope instability_](https://doi.org/10.1051/e3sconf/20160908019), E3S Web Conf. Volume 9, 2016, 3rd European Conference on Unsaturated Soils: E-UNSAT 2016, 08019, pp.6
 
 
 
-* **In 2015:**
+## **In 2015:**
 >EE Alonso, A Yerro, NM Pinyol (2015) [_Recent developments of the Material Point Method for the simulation of landslides_](https://iopscience.iop.org/article/10.1088/1755-1315/26/1/012003/meta), IOP Conference Series: Earth and Environmental Science 26, 012003
 
 >K Soga, E Alonso, A Yerro, K Kumar, S Bandara (2015) [_Trends in large-deformation analysis of landslide mass movements with particular emphasis on the material point method_](https://doi.org/10.1680/jgeot.15.LM.005), Géotechnique 66 (3), 248-273
@@ -76,7 +76,7 @@
 
 
 
-* **In 2014:**
+## **In 2014:**
 >EE Alonso, NM Pinyol, A Yerro (2014) [_Mathematical modelling of slopes_](https://doi.org/10.1016/j.proeps.2014.06.002), Procedia Earth and Planetary Science 9, 64-73
 
 >A Yerro, E Alonso, N Pinyol (2014) [_Run-out of landslides in brittle soils: an MPM analysis_](https://www.researchgate.net/publication/266795755_Run-out_of_landslides_in_brittle_soils_A_MPM_analysis), In: Soga et al. (eds) Geomechanics from micro to macro: proceedings of the TC105 ISSMGE international symposium on geomechanics from micro to macro: Cambridge, UK, 1-3 September 2014, pp.977-982
@@ -85,14 +85,14 @@
 
 
 
-* **In 2013:**
+## **In 2013:**
 >A Yerro, E Alonso, N Pinyol (2013) [_The Material Point Method: a promising computational tool in Geotechnics_](https://www.cfms-sols.org/sites/default/files/Actes/853-856.pdf), In: Proceedings 18th International Conference for Soil Mechanics and Geotechnical Engineering, pp.1-4
 
 
 
-* **In 2012:**
+## **In 2012:**
 
 
 
-* **In 2011:**
+## **In 2011:**
 >A Yerro (2011) [_Solving hydro-mechanical problems with the material point method_](https://upcommons.upc.edu/bitstream/handle/2117/20763/12897629.pdf?sequence=1&isAllowed=y), In: Barends et el. (eds) Geotechnical Engineering: New Horizons: Proceedings of the 21st European Young Geotechnical Engineers' Conference, Rotterdam 2011, pp.1-6
