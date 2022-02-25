@@ -1,5 +1,5 @@
 [🚧: Under development]
-
+## **Current organization of the Anura3D MPM Research Community**
 ![image](https://user-images.githubusercontent.com/67886631/155725167-745c4834-2109-49d6-933c-ecee0f5477a7.png)
 
 ## **Board members**
