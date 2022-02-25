@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/67886631/155724083-0d375eec-420e-4930-9d45-54f9f1963cef.png)
+![image](https://user-images.githubusercontent.com/67886631/155725167-745c4834-2109-49d6-933c-ecee0f5477a7.png)
 
 ## **Board team**
 * [Eduardo Alonso](https://scholar.google.cat/citations?user=2RI6FOcAAAAJ&hl=ca), Universitat Politecnica de Catalunya
