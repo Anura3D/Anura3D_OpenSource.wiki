@@ -20,7 +20,7 @@
 * Luis Zambrano-Cruzatty, Assistant Professor, University of Maine
 * Kaleigh Yost, PhD student, Virginia Tech
 * Veronica Girardi, PhD student, University of Padova
-* John W. Murphy, PhD student University of California Berkeley - 
+* John W. Murphy, PhD student University of California Berkeley 
 * Jonathan Nuttall, Senior Researcher and Consultant, Deltares
 * Luis Angel Aviles, PhD student, Universitat Politecnica de Catalunya
 * Pietro Marveggio, PostDoc Researcher, Politecnico di Milano
