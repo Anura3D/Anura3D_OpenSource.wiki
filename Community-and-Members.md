@@ -4,11 +4,11 @@
 
 ## **Board members**
 * [Eduardo Alonso](https://scholar.google.cat/citations?user=2RI6FOcAAAAJ&hl=ca), Universitat Politecnica de Catalunya
-* Kenichi Soga
-* Jürgen Grabe
-* Paolo Simonini
-* Dongfang Liang
-* Wim Uijttewaal
+* Kenichi Soga, University of California Berkeley
+* Jürgen Grabe, Technische Universität Hamburg
+* Paolo Simonini, University of Padova
+* Dongfang Liang, University of Cambridge
+* Wim Uijttewaal, Delft University of Technology
 
 ## **Developers**
 * [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Associate Lecturer, University of Padova (**Core developer team**)
