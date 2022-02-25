@@ -10,6 +10,8 @@
 * [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Assistant Professor, Virginia Tech (**Core developer team**)
 * [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech (**Core developer team**)
 
+### **Previous developers**
+
 ## **Users**
 
 ## **Other contributors**
