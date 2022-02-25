@@ -4,6 +4,7 @@
 ## **Board members**
 * [Eduardo Alonso](https://scholar.google.cat/citations?user=2RI6FOcAAAAJ&hl=ca), Universitat Politecnica de Catalunya
 * Kenichi Soga, University of California Berkeley
+* Mario Martinelli, Deltares
 * Jürgen Grabe, Technische Universität Hamburg
 * Paolo Simonini, University of Padova
 * Dongfang Liang, University of Cambridge
@@ -20,10 +21,12 @@
 * Kaleigh Yost, PhD student, Virginia Tech
 * Veronica Girardi, PhD student, University of Padova
 * John W. Murphy, PhD student University of California Berkeley - 
-* Jonathan Nuttall, Deltares
-* Luis Angel Aviles
-* Pietro Marveggio
-* Grace Roberts
+* Jonathan Nuttall, Senior Researcher and Consultant, Deltares
+* Luis Angel Aviles, PhD student, Universitat Politecnica de Catalunya
+* Pietro Marveggio, Politecnico di Milano
+* Grace Roberts, PhD student, University of Cambridge
+* Mario Martinelli, Senior Researcher and Consultant, Deltares
+
 
 ### **Previous developers**
 * Alexander Rohe
