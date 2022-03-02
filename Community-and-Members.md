@@ -5,7 +5,7 @@
 * [Eduardo Alonso](https://deca.upc.edu/es/personas/eapda/eduardo-alonso-perez-de-agreda), Universitat Politecnica de Catalunya
 * [Jürgen Grabe](https://www.tuhh.de/gbt/en/our-institute/staff/juergen-grabe.html), Technische Universität Hamburg
 * [Dongfang Liang](https://www-geo.eng.cam.ac.uk/directory/d.liang%40eng.cam.ac.uk), University of Cambridge
-* [Mario Martinelli](https://scholar.google.it/citations?user=0R27OlcAAAAJ&hl=en), Deltares
+* [Mario Martinelli](https://scholar.google.it/citations?user=0R27OlcAAAAJ&hl=en), Deltares (secretary)
 * [Kenichi Soga](http://geomechanics.berkeley.edu/people/soga/), University of California Berkeley
 * [Paolo Simonini](https://www.dicea.unipd.it/en/paolo-simonini), University of Padova
 * [Wim Uijttewaal](https://www.tudelft.nl/en/ceg/about-faculty/departments/hydraulic-engineering/sections/environmental-fluid-mechanics/staff/prof-dr-ir-wsj-wim-uijttewaal), Delft University of Technology
