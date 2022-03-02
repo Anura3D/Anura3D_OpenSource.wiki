@@ -6,3 +6,5 @@
 ## [News and Events](https://github.com/Anura3D/Anura3D_OpenSource/wiki/News-and-Events)
 
 ## [Anura3D Community and Members](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Community-and-Members)
+
+## [Publications](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Publications)
