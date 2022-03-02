@@ -8,7 +8,7 @@
 ## **2021**
 >EE Alonso, NM Pinyol, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
->A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576 [preprint](preprints/Alsardi(2021)_Runout_modeling_of_earthquake_triggered_landslides_with_the_Material_Point_Method.pdf)
+>A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576 [preprint](https://github.com/Anura3D/Anura3D_OpenSource/tree/main/preprints/Alsardi(2021)_Runout_modeling_of_earthquake_triggered_landslides_with_the_Material_Point_Method.pdf)
 
 >A Alsardi, A Yerro (2021) [_Runout Modeling of Earthquake-Triggered Landslides with the Material Point Method_](https://doi.org/10.1061/9780784483428.003) International Foundations Congress and Equipment Expo 2021, May 10–14, 2021, Dallas, Texas, pp.21-31
 
