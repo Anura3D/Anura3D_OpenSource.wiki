@@ -1,8 +1,6 @@
-## **Manuals**
+## **Tutorial Manual**
 * [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf)
-* [Scientific manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2021.pdf)
 <!--* [Tutorial manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Tutorial-Manual--v2022)-->
-
 
 ## **YouTube tutorials**
 * [Introduction to Anura3D](https://www.youtube.com/watch?v=6Rx98oyO51A)
@@ -17,5 +15,15 @@
 * [Excavation](https://www.youtube.com/watch?v=TbTj6upumqs)
 * [Submerged slope collapse](https://www.youtube.com/watch?v=kucDI3AKnRY)
 * [Shallow foundation in 3D-cylindrical coordinates] 🚧
+
+## **Scientific Manual**
+* [Scientific manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2021.pdf)
+
+## **Examples of Use**
+_Anura3D_ has been extensively used in various problems in geotechnical and coastal engineering. Below you can find videos of the usage of _Anura3D_ and links to presentations of members of the Anura3D Research Community.
+
+* [Coseismic landslides and internal erosion](https://www.youtube.com/watch?v=Cd54tmVGG84)
+* [An unsaturated formulation in MPM for dams and levees](https://www.youtube.com/watch?v=K0zl_Q3S6uM)
+* [MPM simulation of penetration problems](https://www.youtube.com/watch?v=RHdNfkqyYqQ)
 
 ## **Previous manuals**
