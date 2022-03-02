@@ -6,7 +6,7 @@
 
 
 ## **2021**
->E Alonso Perez de Agreda, N Pinyol Puigmarti, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
+>EE Alonso, NM Pinyol, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
 >A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method_](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576
 
@@ -20,9 +20,9 @@
 
 
 ## **2020**
->J Murphy, A Yerro, K Soga (2020) [_A New Approach to Simulate Suffusion Processes with MPM_](https://doi.org/10.1061/9780784482803.052), Geo-Congress 2020 GSP 317, pp.482-490
-
 >LE Zambrano-Cruzatty, A Yerro (2020) [_Numerical simulation of a free fall penetrometer deployment using the material point method_](https://doi.org/10.1016/j.sandf.2020.04.002), Soils and Foundations 60 (3), 668-682
+
+>J Murphy, A Yerro, K Soga (2020) [_A New Approach to Simulate Suffusion Processes with MPM_](https://doi.org/10.1061/9780784482803.052), Geo-Congress 2020 GSP 317, pp.482-490
 
 >LE Zambrano-Cruzatty, A Yerro, N Stark (2020) [_Influence of the Stiffness and Saturated Conditions of Sand on the Numerical Simulation of Free Fall Penetrometers_](https://doi.org/10.1061/9780784482803.002), Geo-Congress 2020 GSP 317, pp.9-18
 
@@ -49,7 +49,7 @@
 
 
 ## **2017**
->N Pinyol, M Alvarado, F Parera, A Yerro (2017) [_Novel procedure to validate MPM results by means of PIV measurements_](https://doi.org/10.1016/j.proeng.2017.01.039), Procedia Engineering 175, 332-340
+>NM Pinyol, M Alvarado, F Parera, A Yerro (2017) [_Novel procedure to validate MPM results by means of PIV measurements_](https://doi.org/10.1016/j.proeng.2017.01.039), Procedia Engineering 175, 332-340
 
 >A Yerro, A Rohe, K Soga (2017) [_Modelling internal erosion with the material point method_](https://doi.org/10.1016/j.proeng.2017.01.048), Procedia Engineering 175, 365–3727
 
