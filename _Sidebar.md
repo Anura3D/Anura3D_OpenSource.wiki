@@ -7,7 +7,7 @@
 * [YouTube manuals](https://www.youtube.com/channel/UCrKvY0Qtoa793RJ0iQK425)
 
 ## [News and Events](https://github.com/Anura3D/Anura3D_OpenSource/wiki/News-and-Events)
-### **Upcoming events**
+**Upcoming events**
 * 22 April 2022 - **Anura3D Online-External Workshop 2022 & official release of the Anura3D_2022 open-source**
 
 ## [Community and Members](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Community-and-Members)
