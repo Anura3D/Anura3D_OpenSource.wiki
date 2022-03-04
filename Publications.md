@@ -33,7 +33,11 @@
 
 >A Yerro, A Rohe (2019) [_Fundamentals of the Material Point Method_](https://doi.org/10.1201/9780429028090), In: Fern et al (eds) The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.23-55
 
->A Yerro, E Alonso (2019) [_Landslides in Unsaturated Soil_](https://doi.org/10.1201/9780429028090), In: Fern et al (eds) The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.215-225
+>A Yerro, EE Alonso (2019) [_Landslides in Unsaturated Soil_](https://doi.org/10.1201/9780429028090), In: Fern et al (eds) The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.215-225
+
+>M Alvarado, NM Pinyol, EE Alonso (2019) [_Thermal Interaction in Shear Bands: the Vajont Landslide_](https://doi.org/10.1201/9780429028090), In The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.245-269
+
+>NM Pinyol, G Di Carluccio, G (2019) [_Excavation-Induced Instabilities. _](https://doi.org/10.1201/9780429028090), In The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.271-286
 
 >L Zambrano, A Yerro, N Stark (2019) [_Numerical Modeling of a Free Fall Penetrometer Deployment Using the Material Point Method_](), Geo-Congress 2019 GSP 310, 116-124
 
