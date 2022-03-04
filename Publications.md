@@ -37,7 +37,7 @@
 
 >M Alvarado, NM Pinyol, EE Alonso (2019) [_Thermal Interaction in Shear Bands: the Vajont Landslide_](https://doi.org/10.1201/9780429028090), In The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.245-269
 
->NM Pinyol, G Di Carluccio, G (2019) [_Excavation-Induced Instabilities. _](https://doi.org/10.1201/9780429028090), In The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.271-286
+>NM Pinyol, G Di Carluccio (2019) [_Excavation-Induced Instabilities_](https://doi.org/10.1201/9780429028090), In The Material Point Method for Geotechnical Engineering: A Practical Guide, CRC Press, pp.271-286
 
 >L Zambrano, A Yerro, N Stark (2019) [_Numerical Modeling of a Free Fall Penetrometer Deployment Using the Material Point Method_](), Geo-Congress 2019 GSP 310, 116-124
 
