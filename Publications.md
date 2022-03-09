@@ -2,8 +2,9 @@
 > KM Yost, A Yerro, RA Green, E Martin, J Cooper (2022) [_MPM Modeling of Cone Penetrometer Testing for Multiple Thin-Layer Effects in Complex Soil Stratigraphy_](https://doi.org/10.1061/(ASCE)GT.1943-5606.0002730), Journal of Geotechnical and Geoenvironmental Engineering 148 (2), 04021189
 
 
-
 ## **2021**
+>NM Pinyol, M Alvarado, LM Garcia (2021) [_Dynamics of slow and fast landslides_](https://upcommons.upc.edu/handle/2117/346907). Proceedings of SCG-XIII International Symposium on Landslides. Cabrera MA, Prada-Sarmiento LF, Montero J (eds.). Cartagena, Colombia. June 15-19, 2020, pp. 1-30.
+
 >EE Alonso, NM Pinyol, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
 >A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576 [preprint](https://github.com/Anura3D/Anura3D_OpenSource/tree/main/preprints/Alsardi(2021)_Runout_modeling_of_earthquake_triggered_landslides_with_the_Material_Point_Method.pdf)
@@ -25,6 +26,8 @@
 >LE Zambrano-Cruzatty, A Yerro, N Stark (2020) [_Influence of the Stiffness and Saturated Conditions of Sand on the Numerical Simulation of Free Fall Penetrometers_](https://doi.org/10.1061/9780784482803.002), Geo-Congress 2020 GSP 317, pp.9-18
 
 ## **2019**
+>G. Di Carluccio, NM Pinyol, M. Hürlimann, P Perdices (2019) [_Numerical modelling of a landslide in Vall d’Aran with material point method_] (https://upcommons.upc.edu/handle/2117/186783), VI International Conference on Particle-Based Methods: Fundamentals and Applications (PARTICLES 2019). Barcelona, 28-30 October, 2019, PP. 534-542. ISBN: 978-84-121101-1-1
+
 >F Ceccato, V Girardi, A Yerro, P Simonini (2019) [_Evaluation of dynamic explicit MPM formulations for unsaturated soils_](http://hdl.handle.net/2117/186457), VI International Conference on Particle-Based Methods: fundamentals and applications (PARTICLES 2019), Barcelona, 28-30 October, 2019, pp.93-102
 
 >A Yerro, K Soga, J Bray (2019) [_Runout evaluation of the Oso landslide with the material point method_](https://doi.org/10.1139/cgj-2017-0630), Canadian Geotechnical Journal 56 (9), 1304-1317
