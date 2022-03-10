@@ -26,29 +26,18 @@ Ceccato; Veronica Girardi</em></p>
 <h2 id="chp:trainingcourse">Large deformations and soil-water-structure
 interaction</h2>
 <div class="wrapfigure">
-<p><span>r</span><span>0.4</span> <img
-src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/dike_failure.png" alt="image" /> <img
-src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/internal_erosion.jpg" alt="image" /> <span
-id="fig:dike_failure" label="fig:dike_failure"></span></p>
+<p>
+<img src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/dike_failure.png" alt="image" / align="right">Interactions between soil, water, and structures plays an important role in geotechnical, environmental and civil engineering problems, such as landslides induced by seepage and rain, liquefaction or fluidisation, and sedimentation processes in submerged slopes, internal erosion in dykes, scouring around offshore structures, consolidation-induced settlement or pile installation in saturated soils. In many cases, the material involved can experience large deformations, which can lead to dramatic events. The numerical modelling of these processes is challenging because the treatment of soil-water coupling, soil-structure
+interaction, and large deformations is not straightforward.
+</p>
+<br clear="right">
+<p>
+<img src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/internal_erosion.jpg" alt="image" / align="right"> MPM is a point-based numerical method capable of modelling large deformations, which has been extended and implemented in the software to cope with advanced soil-water-structure interaction problems. This tutorial manual provides instructions on how to perform numerical simulations with . More detailed information on the material point method and its applications is given by <span class="citation" data-cites="Fern2019"></span> and a list of publications based on
+Anura3D is in our website.
+</p>
 </div>
-<p>Interactions between soil, water, and structures plays an important
-role in geotechnical, environmental and civil engineering problems, such
-as landslides induced by seepage and rain, liquefaction or fluidisation,
-and sedimentation processes in submerged slopes, internal erosion in
-dykes, scouring around offshore structures, consolidation-induced
-settlement or pile installation in saturated soils. In many cases, the
-material involved can experience large deformations, which can lead to
-dramatic events. The numerical modelling of these processes is
-challenging because the treatment of soil-water coupling, soil-structure
-interaction, and large deformations is not straightforward.</p>
-<p>MPM is a point-based numerical method capable of modelling large
-deformations, which has been extended and implemented in the software to
-cope with advanced soil-water-structure interaction problems. This
-tutorial manual provides instructions on how to perform numerical
-simulations with . More detailed information on the material point
-method and its applications is given by <span class="citation"
-data-cites="Fern2019"></span> and a list of publications based on
-Anura3D is in our website.</p>
+<br clear="right">
+<p></p>
 <h2 id="chp:mpmcommunity">Anura3D MPM Research Community</h2>
 <p>The Software is being developed by the Anura3D MPM Research
 Community. In this international collaboration the complementary
