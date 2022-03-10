@@ -14,7 +14,7 @@
     <script src="//cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv-printshiv.min.js"></script>
   <![endif]-->
 </head>
-<body>
+<body style=»text-align: justify;»>
 <p><strong>Complementary reading:</strong> <span class="citation"
 data-cites="Fern2019"></span> Fern E.J., Rohe A., Soga K., Alonso E.E.
 (2019) The Material Point Method for Geotechnical Engineering - A
