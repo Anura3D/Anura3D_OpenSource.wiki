@@ -23,7 +23,7 @@ interaction</h2>
 <div class="wrapfigure">
 <p><span>r</span><span>0.4</span> <img
 src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/dike_failure.png" alt="image" /> <img
-src="figures/introduction/internal_erosion.jpg" alt="image" /> <span
+src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/internal_erosion.jpg" alt="image" /> <span
 id="fig:dike_failure" label="fig:dike_failure"></span></p>
 </div>
 <p>Interactions between soil, water, and structures plays an important
