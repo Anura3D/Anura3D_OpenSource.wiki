@@ -14,7 +14,7 @@
 data-cites="Fern2019"></span> Fern E.J., Rohe A., Soga K., Alonso E.E.
 (2019) The Material Point Method for Geotechnical Engineering - A
 Practical Guide. CRC Press, London.</p>
-<p><img src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/MPMbookCoverPage.pdf" alt="image" /></p>
+<p><img src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/MPMbookCoverPage.jpg" alt="image" /></p>
 <h1 id="chp:introduction">Introduction</h1>
 <p><em>Authors: Alba Yerro; Alexander Rohe; James Fern; Francesca
 Ceccato; Veronica Girardi</em></p>
