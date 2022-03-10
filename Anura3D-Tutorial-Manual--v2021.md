@@ -12,13 +12,13 @@
 <body>
 <p><strong>Complementary reading:</strong> <span class="citation"
 data-cites="Fern2019"></span> Fern E.J., Rohe A., Soga K., Alonso E.E.
-(2019) The Material Point Method for Geotechnical Engineering â€“ A
+(2019) The Material Point Method for Geotechnical Engineering - A
 Practical Guide. CRC Press, London.</p>
 <p><img src="figures/MPMbookCoverPage" alt="image" /></p>
 <h1 id="chp:introduction">Introduction</h1>
 <p><em>Authors: Alba Yerro; Alexander Rohe; James Fern; Francesca
 Ceccato; Veronica Girardi</em></p>
-<h2 id="chp:trainingcourse">Large deformations and soilâ€“waterâ€“structure
+<h2 id="chp:trainingcourse">Large deformations and soil-water-structure
 interaction</h2>
 <div class="wrapfigure">
 <p><span>r</span><span>0.4</span> <img
