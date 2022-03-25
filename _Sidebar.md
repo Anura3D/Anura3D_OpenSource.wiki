@@ -8,7 +8,7 @@
 
 ## [News and Events](https://github.com/Anura3D/Anura3D_OpenSource/wiki/News-and-Events)
 **_Upcoming events_**
-* 22 April 2022 - **Online-External Workshop & Official Release**
+* [22 April 2022 - **Online-External Workshop & Official Release**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Online-External-Workshop-%26-Official-Release/_edit)
 
 ## [Community and Members](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Community-and-Members)
 
