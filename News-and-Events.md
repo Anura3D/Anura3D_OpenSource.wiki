@@ -1,5 +1,5 @@
 ## **Upcoming events**
-* 22 April 2022 - **Anura3D Online-External Workshop 2022 & official release of the Anura3D_2022 open-source**
+* (22 April 2022 - **Anura3D Online-External Workshop 2022 & official release of the Anura3D_2022 open-source**)[https://github.com/Anura3D/Anura3D_OpenSource/wiki/Online-External-Workshop-%26-Official-Release/_edit]
 
 ## **Past events**
 * 4-6 October 2021 - [**Anura3D MPM Research Community**](https://congress.cimne.com/Particles2021/frontal/doc/InvitedSessions/PARTICLES2021_IS_Anura3D.pdf) **Invited Session** in [PARTICLES 2021](https://congress.cimne.com/Particles2021/frontal/InvitedSessions.asp)
