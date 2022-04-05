@@ -39,8 +39,8 @@ Maine
 * James Fern
 * Vahid Galavi
 * Miriam Mieremet
-* Marc Stapelfeldt
 * Alexander Rohe
+* Marc Stapelfeldt
 * Bruno Zuada
 
 
