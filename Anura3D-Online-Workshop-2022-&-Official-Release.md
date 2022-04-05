@@ -23,7 +23,7 @@ The workshop will include:
 
 > _Hydromechanical behaviour of soils during water-soil gushing in shield tunnels using MPM_ (Xie Xiao-Chuang, Tongji University, China)
 
-> _Liquefaction in tailings_ (Erick Lino and Arcesio Lizcano, SRK Consulting)
+> _Modeling of instability and large deformation in Tailings Dams using the Material Point Method_ (Erick Lino, Mahdi Taiebat, Arcesio Lizcano, University of British Columbia, Canada)
 
 > _Impact Forces and Energy of Flow-like Landslides Against Protection Barriers_ (Angela Di Perna, University of Salerno, Italy)
  
