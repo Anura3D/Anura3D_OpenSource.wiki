@@ -9,7 +9,7 @@ In addition, the new open source version of Anura3D v2022 will be launched.
 
 ## **Tentative Program** 
  **13:30-13:45 CET**	
-> _**Opening and introduction of the Anura3D MPM Research Community**_ 
+> _**Opening and introduction to the Anura3D MPM Research Community**_ 
 
  **13:45-14:45 CET**	
 > _Application of MPM to dam-breaks_ (Luc Rébillout, University of Mississippi, US)
