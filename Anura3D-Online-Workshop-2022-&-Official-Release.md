@@ -25,7 +25,7 @@ The workshop will include:
 
 > _Modeling of instability and large deformation in Tailings Dams using the Material Point Method_ (Erick Lino, Mahdi Taiebat, Arcesio Lizcano, University of British Columbia, Canada)
 
-> _Impact Forces and Energy of Flow-like Landslides Against Protection Barriers_ (Angela Di Perna, University of Salerno, Italy)
+> _Hydro-mechanical modelling of fast landslides impacting structures_ (Sabatino Cuomo, University of Salerno, Italy)
  
  **14:45-15:00 CET** - Break
 
@@ -38,7 +38,7 @@ The workshop will include:
 
 > _MPM modelling of wave runup and landslide runout_ (Dongfang Liang, University of Cambridge, UK)
 
-> _An explicit coupled MPM formulation to simulate penetration problems in soils using quadrilateral elements_ (Mario Martinelli, Deltares, The Netherlands)
+> _TBD_ (Mario Martinelli, Deltares, The Netherlands)
 
  **16:00-16:15 CET** - Break
 
