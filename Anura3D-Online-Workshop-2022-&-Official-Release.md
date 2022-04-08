@@ -13,10 +13,10 @@ The workshop will include:
 
 
 ## **Tentative Program** 
- **13:30-13:45 CET**	
+ **13:30-13:45 CEST (GMT + 2h)**	
 > _**Opening and introduction to the Anura3D MPM Research Community**_ 
 
- **13:45-14:45 CET**	
+ **13:45-14:45 CEST (GMT + 2h)**	
 > _Application of MPM to dam-breaks_ (Luc Rébillout, University of Mississippi, US)
 
 > _MPM simulation of a landslide in brittle soil_ (Luigi Pugliese, University of Calabria, Italy)
@@ -27,9 +27,9 @@ The workshop will include:
 
 > _Hydro-mechanical modelling of fast landslides impacting structures_ (Sabatino Cuomo, University of Salerno, Italy)
  
- **14:45-15:00 CET** - Break
+ **14:45-15:00 CEST (GMT + 2h)** - Break
 
- **15:00-16:00 CET**	
+ **15:00-16:00 CEST (GMT + 2h)**	
 > _Failure analysis of uplift induces instability in levee_ (Veronica Girardi, University of Padova, Italy)
 
 > _Simulation of coseismic site response and landslides using MPM_ (Abdelrahaman Alsardi, Virginia Tech, US)
@@ -40,9 +40,9 @@ The workshop will include:
 
 > _TBD_ (Mario Martinelli, Deltares, The Netherlands)
 
- **16:00-16:15 CET** - Break
+ **16:00-16:15 CEST (GMT + 2h)** - Break
 
- **16:15 - 16:45 CET**	
+ **16:15 - 16:45 CEST (GMT + 2h)**	
 > _**Anura3D 2022 open-source release**_
 
 > _Closure_
