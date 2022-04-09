@@ -20,3 +20,5 @@
 * [22 April 2022 - **Online-External Workshop & Official Release**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2022-&-Official-Release)
 
 ## [Publications](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Publications)
+
+## [Special Thanks](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Special-Thanks)
