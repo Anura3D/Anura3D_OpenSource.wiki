@@ -1,4 +1,4 @@
-## **Current organization of the Anura3D MPM Research Community**
+## **Organization of the Anura3D MPM Research Community**
 ![image](https://user-images.githubusercontent.com/67886631/155742847-43b02513-2f72-4c7f-872d-711c8c586cd3.png)
 
 ## **Board members**
