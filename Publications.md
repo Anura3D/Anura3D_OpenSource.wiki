@@ -1,9 +1,13 @@
 ## **2022**
+> A Monzer, J Murphy, A Yerro, A Faramarzi, D Chapman (2022) [_Simulation of Soil Fluidization around a Pressurized Leaking Pipe Using the Material Point Method_](https://ascelibrary.org/doi/abs/10.1061/9780784484050.038), Geo-Congress 2022, 363-374
+
 > KM Yost, A Yerro, RA Green, E Martin, J Cooper (2022) [_MPM Modeling of Cone Penetrometer Testing for Multiple Thin-Layer Effects in Complex Soil Stratigraphy_](https://doi.org/10.1061/(ASCE)GT.1943-5606.0002730), Journal of Geotechnical and Geoenvironmental Engineering 148 (2), 04021189
+
+> A Yerro, V Girardi, M Martinelli, F Ceccato (2022) [_Modelling unsaturated soils with the Material Point Method. A discussion of the state-of-the-art_](https://doi.org/10.1016/j.gete.2022.100343), Geomechanics for Energy and the Environment, In press
 
 
 ## **2021**
->NM Pinyol, M Alvarado, LM Garcia (2021) [_Dynamics of slow and fast landslides_](https://upcommons.upc.edu/handle/2117/346907). Proceedings of SCG-XIII International Symposium on Landslides. Cabrera MA, Prada-Sarmiento LF, Montero J (eds.). Cartagena, Colombia. June 15-19, 2020, pp. 1-30.
+>NM Pinyol, M Alvarado, LM Garcia (2021) [_Dynamics of slow and fast landslides_](https://upcommons.upc.edu/handle/2117/346907). Proceedings of SCG-XIII International Symposium on Landslides. Cabrera MA, Prada-Sarmiento LF, Montero J (eds.). Cartagena, Colombia. June 15-19, 2020, pp. 1-30
 
 >EE Alonso, NM Pinyol, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
