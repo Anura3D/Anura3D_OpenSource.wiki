@@ -1,3 +1,7 @@
+
+<p align="center">
+<img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
+
 ## **Upcoming events**
 * 22 April 2022 - [**Anura3D Online-External Workshop 2022 & official release of the Anura3D_2022 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2022-&-Official-Release)
 
