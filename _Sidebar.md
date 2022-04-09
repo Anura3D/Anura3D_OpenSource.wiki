@@ -1,5 +1,7 @@
 ## [Home](https://github.com/Anura3D/Anura3D_OpenSource/wiki)
 
+## [Community and Members](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Community-and-Members)
+
 ## [Anura3D Code](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Source-Code)
 * [License](https://github.com/Anura3D/Anura3D_OpenSource/wiki/License)
 * [Main Features](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Main-Features)
@@ -14,7 +16,5 @@
 
 ## [News and Events](https://github.com/Anura3D/Anura3D_OpenSource/wiki/News-and-Events)
 * [22 April 2022 - **Online-External Workshop & Official Release**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2022-&-Official-Release)
-
-## [Community and Members](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Community-and-Members)
 
 ## [Publications](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Publications)
