@@ -2,8 +2,6 @@
 <p align="center">
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
-In this section you can find how to get started with _Anura3D_:
-
 ## **Tutorial Manual**
 The [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
 
