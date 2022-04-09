@@ -1,9 +1,8 @@
-# How to cite Anura3D
-* Software:
+* How to cite Anura3D Software:
 
 > Anura3D MPM Research Community (year) Anura3D version XXXX source code. <www.anura3d.com>
 
-* Manuals:
+* How to cite Anura3D Manuals:
 
 > Anura3D MPM Research Community (year) Anura3D Tutorial Manual version XXXX
 
