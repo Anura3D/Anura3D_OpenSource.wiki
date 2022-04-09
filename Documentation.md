@@ -2,11 +2,13 @@
 <p align="center">
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
+In this section you can find how to get started with _Anura3D_:
+
 ## **Tutorial Manual**
-* [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf)
-<!--* [Tutorial manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Tutorial-Manual--v2022)-->
+The [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
 
 ## **YouTube tutorials**
+You can also watch our tutorials in our [YouTube channel](https://www.youtube.com/channel/UCrKvY0Qtoa793RJ0iQK425A). A link to the different tutorial videos is below.
 * [Introduction to Anura3D](https://www.youtube.com/watch?v=6Rx98oyO51A)
 * [How to download and compile Anura3D](https://www.youtube.com/watch?v=1qlRcZvAZ_A)
 * [Overview of the calculation process](https://www.youtube.com/watch?v=-kbWmlQrfao)
