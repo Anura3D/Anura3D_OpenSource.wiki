@@ -1,5 +1,11 @@
-## **Organization of the Anura3D MPM Research Community**
-![image](https://user-images.githubusercontent.com/67886631/155742847-43b02513-2f72-4c7f-872d-711c8c586cd3.png)
+
+<p align="center">
+<img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
+
+## **Organization**
+<p align="center">
+<img width="700" src="https://user-images.githubusercontent.com/67886631/155742847-43b02513-2f72-4c7f-872d-711c8c586cd3.png">
+
 
 ## **Board members**
 * [Eduardo Alonso](https://deca.upc.edu/es/personas/eapda/eduardo-alonso-perez-de-agreda), Universitat Politecnica de Catalunya
