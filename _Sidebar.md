@@ -10,6 +10,7 @@
 * [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf)
 * [Scientific manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2021.pdf)
 * [YouTube manuals](https://www.youtube.com/channel/UCrKvY0Qtoa793RJ0iQK425A)
+* [How To Cite]
 
 ## [News and Events](https://github.com/Anura3D/Anura3D_OpenSource/wiki/News-and-Events)
 **_Upcoming events_**
