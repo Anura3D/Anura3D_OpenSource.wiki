@@ -1,5 +1,8 @@
 
-## **Event**
+<p align="center">
+<img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
+
+## **Event Info**
 We are happy to announce that the Anura3D MPM Research Community is organizing the Anura3D Online Workshop 2022!
 It will be held on **Friday, 22nd of April, 2022** from 13:30-17:00 CEST (GMT + 2h)
 
