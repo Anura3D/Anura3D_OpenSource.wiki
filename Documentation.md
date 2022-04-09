@@ -1,3 +1,7 @@
+
+<p align="center">
+<img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
+
 ## **Tutorial Manual**
 * [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf)
 <!--* [Tutorial manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Tutorial-Manual--v2022)-->
