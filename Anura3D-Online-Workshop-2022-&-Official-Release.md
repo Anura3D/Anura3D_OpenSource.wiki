@@ -1,6 +1,7 @@
 
 ## **Event**
-The Anura3D MPM Research Community is organizing an on-line Workshop on **Friday, 22nd of April**. 
+We are happy to announce that the Anura3D MPM Research Community is organizing the Anura3D Online Workshop 2022!
+It will be held on **Friday, 22nd of April, 2022** from 13:30-17:00 CEST (GMT + 2h)
 
 The workshop will include:
 * Presentations from Anura3D users (external to the Anura3D MPM Research Community)
@@ -9,6 +10,7 @@ The workshop will include:
 * Summary of the new features available in Anura3D v2022
 
 ## **Free Registration** 
+To participate in the workshop, you must register for free at the following link:
 [https://unipd.zoom.us/webinar/register/WN_D0utfmnuRZaLMrMUMNadiQ](https://unipd.zoom.us/webinar/register/WN_D0utfmnuRZaLMrMUMNadiQ)
 
 
