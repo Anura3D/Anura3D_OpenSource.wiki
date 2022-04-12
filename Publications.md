@@ -33,6 +33,11 @@
 
 >LE Zambrano-Cruzatty, A Yerro, N Stark (2020) [_Influence of the Stiffness and Saturated Conditions of Sand on the Numerical Simulation of Free Fall Penetrometers_](https://doi.org/10.1061/9780784482803.002), Geo-Congress 2020 GSP 317, pp.9-18
 
+>F Ceccato, A Leonardi, V Girardi, M Pirulli, P Simonini (2020) [_Numerical and experimental investigation of saturated granular column collapse in air_](https://www.sciencedirect.com/science/article/pii/S0038080620336210), Soils and Foundations 60 (3), 683-696
+
+>F Ceccato, V Girardi, P Simonini (2019) [_Developing and Testing Multiphase MPM Approaches for the Stability of Dams and River Embankments_] In: Carcaterra, A., Paolone, A., Graziani, G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_173
+
+
 ## **2019**
 >G. Di Carluccio, NM Pinyol, M. Hürlimann, P Perdices (2019) [_Numerical modelling of a landslide in Vall d’Aran with material point method_] (https://upcommons.upc.edu/handle/2117/186783), VI International Conference on Particle-Based Methods: Fundamentals and Applications (PARTICLES 2019). Barcelona, 28-30 October, 2019, PP. 534-542. ISBN: 978-84-121101-1-1
 
