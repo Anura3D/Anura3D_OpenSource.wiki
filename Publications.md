@@ -27,6 +27,8 @@
 
 >X Xu, A Yerro, K Soga, M Li, F Jin (2021) [_Numerical Modelling and Simulation of the Wheel Rotation Problems by the Material Point Method_](https://link.springer.com/chapter/10.1007/978-3-030-64514-4_87), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
 
+>I. Vego, F. Ceccato, P. Simonini, J.D. Frost, S.D. Mallett, S. Cola  (2021) [_Numerical Investigation of Failure Mechanism During Pullout of Root Inspired Anchorages_](https://link.springer.com/chapter/10.1007/978-3-030-64518-2_14), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
+
 
 ## **2020**
 >LE Zambrano-Cruzatty, A Yerro (2020) [_Numerical simulation of a free fall penetrometer deployment using the material point method_](https://doi.org/10.1016/j.sandf.2020.04.002), Soils and Foundations 60 (3), 668-682
