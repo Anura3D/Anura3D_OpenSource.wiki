@@ -7,7 +7,7 @@
 * [License](https://github.com/Anura3D/Anura3D_OpenSource/wiki/License)
 * [Main Features](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Main-Features)
 * [Download](https://github.com/Anura3D/Anura3D_OpenSource)
-* [How To Cite](https://github.com/Anura3D/Anura3D_OpenSource/wiki/How-To-Cite)
+* [How To Cite Anura3D](https://github.com/Anura3D/Anura3D_OpenSource/wiki/How-To-Cite)
 * [Get In touch](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Get-In-Touch)
 
 ## [Documentacion](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Documentation)
