@@ -3,7 +3,7 @@
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
 ## **2022**
-> V Girardi, F Ceccato, A Yerro, P Simonini, F Gabrieli (2022) [_Large strain analysis of unsaturated heterogeneous slopes with MPM_], IACMAG 2022. 
+> V Girardi, F Ceccato, A Yerro, P Simonini, F Gabrieli (2022) [_Large strain analysis of unsaturated heterogeneous slopes with MPM_] IACMAG 2022. 
 
 > A Monzer, J Murphy, A Yerro, A Faramarzi, D Chapman (2022) [_Simulation of Soil Fluidization around a Pressurized Leaking Pipe Using the Material Point Method_](https://ascelibrary.org/doi/abs/10.1061/9780784484050.038), Geo-Congress 2022, 363-374
 
