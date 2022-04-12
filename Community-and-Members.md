@@ -27,7 +27,7 @@
 * [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
 * Luis Angel Aviles, PhD student, Universitat Politecnica de Catalunya
 * [Gaia di Carluccio](https://www.linkedin.com/in/gaia-di-carluccio-b2907a111/?originalSubdomain=it), Researcher, International Centre for Numerical Methods in Engineering (CIMNE)
-* [Veronica Girardi](https://www.researchgate.net/profile/Veronica-Girardi), PhD student, University of Padova
+* [Veronica Girardi](https://www.researchgate.net/profile/Veronica-Girardi), PostDoc student, University of Padova
 * [Mario Martinelli](https://scholar.google.it/citations?user=0R27OlcAAAAJ&hl=en), Senior Researcher and Consultant, Deltares
 * [John W. Murphy](http://geomechanics.berkeley.edu/people/murphy/), PhD student University of California Berkeley 
 * [Jonathan Nuttall](https://www.deltares.nl/en/experts/jonathan-nuttall-2/), Senior Researcher and Consultant, Deltares
