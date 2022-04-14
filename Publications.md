@@ -39,7 +39,7 @@
 
 >F Ceccato, A Leonardi, V Girardi, M Pirulli, P Simonini (2020) [_Numerical and experimental investigation of saturated granular column collapse in air_](https://www.sciencedirect.com/science/article/pii/S0038080620336210), Soils and Foundations 60 (3), 683-696
 
->F Ceccato, V Girardi, P Simonini (2019) [_Developing and Testing Multiphase MPM Approaches for the Stability of Dams and River Embankments_] In: Carcaterra, A., Paolone, A., Graziani, G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_173
+>F Ceccato, V Girardi, P Simonini (2019) _Developing and Testing Multiphase MPM Approaches for the Stability of Dams and River Embankments_ In: Carcaterra, A., Paolone, A., Graziani, G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_173
 
 
 ## **2019**
@@ -67,7 +67,7 @@
 
 >A Yerro, NM Pinyol, EE Alonso (2018) [_Modelling the initiation and run-out of rainfall-induced slope instability_](https://www.taylorfrancis.com/chapters/edit/10.1201/9781315375007-253/modelling-initiation-run-rainfall-induced-slope-instability-yerro-alonso-pinyol), In: Aversa et al. (eds) Landslides and Engineered Slopes. Experience, Theory and Practice, pp.2087-2095
 
->F Ceccato, P Simonini, V Girardi (2018) [_ MPM Simulations of the Impact of Fast Landslides on Retaining Dams_]  In: Wu, W., Yu, HS. (eds) Proceedings of China-Europe Conference on Geotechnical Engineering. Springer Series in Geomechanics and Geoengineering. Springer, Cham. https://doi.org/10.1007/978-3-319-97112-4_66
+>F Ceccato, P Simonini, V Girardi (2018) _ MPM Simulations of the Impact of Fast Landslides on Retaining Dams_  In: Wu, W., Yu, HS. (eds) Proceedings of China-Europe Conference on Geotechnical Engineering. Springer Series in Geomechanics and Geoengineering. Springer, Cham. https://doi.org/10.1007/978-3-319-97112-4_66
 
 
 ## **2017**
