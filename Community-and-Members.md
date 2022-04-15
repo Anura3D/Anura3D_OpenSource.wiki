@@ -19,7 +19,7 @@
 
 ## **Core Developer team**
 * [Francesca Ceccato](https://scholar.google.cat/citations?hl=ca&authuser=1&user=G0YVyzMAAAAJ), Lecturer, University of Padova 
-* [Alexander Chmelnizkij](https://www.researchgate.net/scientific-contributions/Alexander-Chmelnizkij-2075064695), Technische Universität Hamburg 
+* [Alexander Chmelnizkij](https://www.researchgate.net/scientific-contributions/Alexander-Chmelnizkij-2075064695), Researcher, Technische Universität Hamburg 
 * [Nuria Pinyol](https://scholar.google.com/citations?user=XxAQ0i0AAAAJ&hl=en), Lecturer, Universitat Politecnica de Catalunya 
 * [Alba Yerro](https://scholar.google.cat/citations?user=K3YMobYAAAAJ&hl=ca&authuser=1), Assistant Professor, Virginia Tech 
 
