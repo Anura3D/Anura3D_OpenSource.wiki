@@ -17,4 +17,42 @@ _State legend_:
 |2D-axisymmetric | 🚧|
 |3D-cartesian| ✔️|
 |3D-cylindrical| ✔️|
-
+|**Computational methods**| |
+|MPM-MP| ✔️|
+|MPM-MIXED| ✔️|
+|UL-FEM| ✔️|
+|FEM| ✔️|
+|**Integration schemes**| |
+|Dynamic Explicit| ✔️|
+|Quasistatic Implicit| ✔️|
+|**Multiphase formulations**| |
+|1-phase (dry material, undrained, drained)| ✔️|
+|2-phase single-point for saturated soil| ✔️|
+|2-phase single-point for unsaturated soil| ✔️|
+|2-phase double-point | 🚧|
+|3-phase single-point | 🚧|
+|**Constitutive models**| |
+|Linear elastic| ✔️|
+|Mohr Coulomb| ✔️|
+|Bingham fluid| ✔️|
+|External soil model (user defined)| ✔️|
+|**Boundary and initial conditions**| |
+|Traction & pressure| ✔️|
+|Infiltration & evaporation| ✔️|
+|Total hydraulic head| ✔️|
+|Seepage face| ✔️|
+|Absorbing boundary| ✔️|
+|Remove fixity| ✔️|
+|Prescribed velocity| ✔️|
+|Initial velocity on material points| ✔️|
+|Prescribed velocity| ✔️|
+|K0 stress initialization (including phreatic surface)| ✔️|
+|Stress initialization with quasi-static convergence| ✔️|
+|**Other features**| |
+|Contact algorithm| ✔️|
+|Moving mesh| ✔️|
+|Excavation| ✔️|
+|Rigid body| ✔️|
+|Bulk viscosity| ✔️|
+|Submerged analyis| ✔️|
+|Output of reaction forces at surfaces| ✔️|
