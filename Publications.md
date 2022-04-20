@@ -108,7 +108,7 @@
 
 >A Yerro, E Alonso, N Pinyol (2015) [_Internal Progressive Failure in Deep-Seated Landslides_](https://doi.org/10.1007/s00603-015-0888-6), Rock Mechanics and Rock Engineering 49, 2317–2332
 
-> M M J Mieremet, DF Stolle, F Ceccato, C Vuik (2015). [_Numerical stability for modelling of dynamic two-phase interaction_] (https://onlinelibrary.wiley.com/doi/10.1002/nag.2483). International Journal for Numerical and Analytical Methods in Geomechanics, 40 (9), 1284-1294. DOI: 10.1002/nag.2483
+> M M J Mieremet, DF Stolle, F Ceccato, C Vuik (2015). [_Numerical stability for modelling of dynamic two-phase interaction_](https://onlinelibrary.wiley.com/doi/10.1002/nag.2483). International Journal for Numerical and Analytical Methods in Geomechanics, 40 (9), 1284-1294. DOI: 10.1002/nag.2483
 
 
 ## **2014**
