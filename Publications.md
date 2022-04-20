@@ -118,7 +118,7 @@
 
 >A Yerro, E Alonso, N Pinyol (2014) [_Modelling progressive failure with MPM_](https://books.google.com/books?hl=en&lr=&id=31DvBQAAQBAJ&oi=fnd&pg=PA319&dq=info:AV7f8k7v_-oJ:scholar.google.com&ots=BqLdbvk-Lu&sig=e1YWT-9m1jMUJyRLiXGMK_xRPDc#v=onepage&q&f=false), In: Hicks et al (eds) Numerical Methods in Geotechnical Engineering, pp. 319-323
 
-
+>F Ceccato, L Beuth, P A Vermeer, P Simonini, (2014). Two-phase Material Point Method applied to cone penetration for different drainage conditions. In: International Symposium on Geomechanics from Micro to Macro, Cambridge (United Kingdom), 1-3 September 2014
 
 ## **2013**
 >A Yerro, E Alonso, N Pinyol (2013) [_The Material Point Method: a promising computational tool in Geotechnics_](https://www.cfms-sols.org/sites/default/files/Actes/853-856.pdf), In: Proceedings 18th International Conference for Soil Mechanics and Geotechnical Engineering, pp.1-4
