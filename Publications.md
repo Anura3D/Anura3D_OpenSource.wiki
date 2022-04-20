@@ -5,6 +5,8 @@
 ## **2022**
 > V Girardi, F Ceccato, A Yerro, P Simonini, F Gabrieli (2022) _Large strain analysis of unsaturated heterogeneous slopes with MPM_ IACMAG 2022. 
 
+> X. Xie, F. Ceccato, M.L. Zhou, D.M. Zhang (2022) [_Hydro-mechanical behaviour of soils during water-soil gushing in shield tunnels using MPM_](https://www.sciencedirect.com/science/article/abs/pii/S0266352X22000544) Computers and Geotechnics, 145(July 2021), 104688. https://doi.org/10.1016/j.compgeo.2022.104688
+
 > A Monzer, J Murphy, A Yerro, A Faramarzi, D Chapman (2022) [_Simulation of Soil Fluidization around a Pressurized Leaking Pipe Using the Material Point Method_](https://ascelibrary.org/doi/abs/10.1061/9780784484050.038), Geo-Congress 2022, 363-374
 
 > KM Yost, A Yerro, RA Green, E Martin, J Cooper (2022) [_MPM Modeling of Cone Penetrometer Testing for Multiple Thin-Layer Effects in Complex Soil Stratigraphy_](https://doi.org/10.1061/(ASCE)GT.1943-5606.0002730), Journal of Geotechnical and Geoenvironmental Engineering 148 (2), 04021189
@@ -29,6 +31,8 @@
 
 >I. Vego, F. Ceccato, P. Simonini, J.D. Frost, S.D. Mallett, S. Cola  (2021) [_Numerical Investigation of Failure Mechanism During Pullout of Root Inspired Anchorages_](https://link.springer.com/chapter/10.1007/978-3-030-64518-2_14), In: Barla M., Di Donna A., Sterpi D. (eds) Challenges and Innovations in Geomechanics. IACMAG 2021. Lecture Notes in Civil Engineering, vol 125. Springer, Cham
 
+>X. Xiaochuang, F. Ceccato, D. Zhang and M. Zhou, [_Simulating water and soil gushing around shield tunnel with Material Point Method_](https://www.scipedia.com/public/Xiaochuang_et_al_2021a), in: 9th edition of the International Conference on Computational Methods for Coupled Problems in Science and Engineering (COUPLED PROBLEMS 2021).
+
 
 ## **2020**
 >LE Zambrano-Cruzatty, A Yerro (2020) [_Numerical simulation of a free fall penetrometer deployment using the material point method_](https://doi.org/10.1016/j.sandf.2020.04.002), Soils and Foundations 60 (3), 668-682
@@ -39,10 +43,13 @@
 
 >F Ceccato, A Leonardi, V Girardi, M Pirulli, P Simonini (2020) [_Numerical and experimental investigation of saturated granular column collapse in air_](https://www.sciencedirect.com/science/article/pii/S0038080620336210), Soils and Foundations 60 (3), 683-696
 
->F Ceccato, V Girardi, P Simonini (2019) _Developing and Testing Multiphase MPM Approaches for the Stability of Dams and River Embankments_ In: Carcaterra, A., Paolone, A., Graziani, G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_173
+>F Ceccato, A Bisson, S Cola (2020) [_Large displacement numerical study of 3D plate anchors_](https://www.tandfonline.com/action/showCitFormats?doi=10.1080%2F19648189.2017.1408498), European Journal of Environmental and Civil Engineering, 24:4, 520-538, DOI: 10.1080/19648189.2017.1408498
+
 
 
 ## **2019**
+>F Ceccato, V Girardi, P Simonini (2019) _Developing and Testing Multiphase MPM Approaches for the Stability of Dams and River Embankments_ In: Carcaterra, A., Paolone, A., Graziani, G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_173
+
 >G. Di Carluccio, NM Pinyol, M. Hürlimann, P Perdices (2019) [_Numerical modelling of a landslide in Vall d’Aran with material point method_] (https://upcommons.upc.edu/handle/2117/186783), VI International Conference on Particle-Based Methods: Fundamentals and Applications (PARTICLES 2019). Barcelona, 28-30 October, 2019, PP. 534-542. ISBN: 978-84-121101-1-1
 
 >F Ceccato, V Girardi, A Yerro, P Simonini (2019) [_Evaluation of dynamic explicit MPM formulations for unsaturated soils_](http://hdl.handle.net/2117/186457), VI International Conference on Particle-Based Methods: fundamentals and applications (PARTICLES 2019), Barcelona, 28-30 October, 2019, pp.93-102
@@ -69,16 +76,24 @@
 
 >F Ceccato, P Simonini, V Girardi (2018) _ MPM Simulations of the Impact of Fast Landslides on Retaining Dams_  In: Wu, W., Yu, HS. (eds) Proceedings of China-Europe Conference on Geotechnical Engineering. Springer Series in Geomechanics and Geoengineering. Springer, Cham. https://doi.org/10.1007/978-3-319-97112-4_66
 
+>F. Ceccato, I. Redaelli, C. di Prisco, P. Simonini (2018). [_Impact forces of granular flows on rigid structures: Comparison between discontinuous (DEM) and continuous (MPM) numerical approaches_] (https://www.sciencedirect.com/science/article/abs/pii/S0266352X18301903?via%3Dihub). Computers and Geotechnics, 103, 201-217.
 
 ## **2017**
 >A Yerro, A Rohe, K Soga (2017) [_Modelling internal erosion with the material point method_](https://doi.org/10.1016/j.proeng.2017.01.048), Procedia Engineering 175, 365–3727
 
+>F Ceccato, P Simonini, (2017) [_Numerical study of partially drained penetration and pore pressure dissipation in piezocone test_](https://link.springer.com/article/10.1007/s11440-016-0448-6#citeas). Acta Geotech. 12, 195–209. https://doi.org/10.1007/s11440-016-0448-6
 
+>F. Ceccato, L. Beuth, P. Simonini. (2017) [_Adhesive contact algorithm for MPM and its application to the simulation of cone penetration in clay_](https://pdf.sciencedirectassets.com/278653/1-s2.0-S1877705817X00064/1-s2.0-S1877705817300048/main.pdf?X-Amz-Security-Token=IQoJb3JpZ2luX2VjEGAaCXVzLWVhc3QtMSJHMEUCIQDlxvRkt1IewbHLCnhq3qtnXOk2Yi%2BvRJ%2BLSXXN60z1ogIgPJ%2BVOREkKP%2BoFc9VqCXK8VwrmepQ4Yzt72Lsy29kUZIq%2BgMIGRAEGgwwNTkwMDM1NDY4NjUiDO8y9zV2qWoJhAkPnirXA00TM1AJlXopf2MOT3Dn05TAeS2YwLJ5E4mVyTgw6zQMgwpb%2Ble8KwYb5xTjWO98kwBUvWFxGbUVDWIYYOCnUhMG0heUk%2BoDOCedBu3WTX4pmihEjAQWn4ykbKIQySdnD34HkeUJu%2FSuSShQg%2F%2Fxz%2Fyp5iT6Qv%2BsSo%2FZ1TZYv4VlfgVNgMMYnkYqhRssIHlZ2e%2BgjwdvuZXvrw3hrCDuHCU0hxyvSLFJUqeP2qah7U99ikF0C8k%2B%2FS0jHT9fd2nQFZT2UuB2oM7AQrKs6qwopnh%2FxWo98WQqQb9SO3WbfVkYgLz%2BenIHdc6FGTyrL%2FkfSM8fAXVHAZhDH5wU%2B%2Bn0Mve0JNYDdpT8%2F6UCC8vANl%2FmSDwWGYjHNROOesqNyqR3dlm3%2FaboOBRMVUVe8uIT%2BaasQP6Xjd1qNexs1E%2FIax2PUFuUjr9Dkce427JohwEEuNiqI1Z4lnunHLHJyKDf8ANMA027a1%2BEi2th390imGw%2FrPZEUMVJeWZUUTzomkRq2j5Ro1XCr4FcYmV7cgasTP3Ahq%2BcAklB7%2FMuaWAQDNiCrUI6egJl7zWWfESvZalJoeN%2BHpCD2Ye6jvItZBaz0US9M5Oy0uuuzsUmAzZ7EYhZgnzcBQ97xDC20ICTBjqlAfNnc%2F28vQZ6f%2F%2BF%2BhikvSncy5%2FOUhS7IYdj7l0y%2BOQ8hPtMJAzhlPghJM1JR%2BrXpUvqjJZrIwsggEdzXMnUsU3qc0i4Usl8%2BrU07y26pYyUNoxXR7BXPxgu9L6iR3mAKSnNTHe%2FM%2F6xPnNmipjgL5Lyjd27Wsd3oBWri8EQkx79X723UGZM4FFwatQcw1K%2BdjWehYoduzWn2W0azmvPGbsw%2BcTEig%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20220420T162404Z&X-Amz-SignedHeaders=host&X-Amz-Expires=300&X-Amz-Credential=ASIAQ3PHCVTYY5DV4DMP%2F20220420%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=09ec30cc0a9d84f24be8d50ad64bb959f98617166863e63f2adec73c7ad89769&hash=7813d001969dce2bed1ad8797d60b71fa1f6af83248027201d48df8e6ad290a4&host=68042c943591013ac2b2430a89b270f6af2c76d8dfd086a07176afe7c76c2c61&pii=S1877705817300048&tid=spdf-d772b629-2120-4624-9a23-aa13c332f9e1&sid=b73dfa422dc1e44242280218fd99ebca85e6gxrqb&type=client). 1st International conference on the Material Point Method, Delft, 10-13 January 2017
 
 ## **2016**
 >A Yerro, EE Alonso, NM Pinyol (2016) [_Run-out of landslides in brittle soils_](https://doi.org/10.1016/j.compgeo.2016.03.001), Computers and Geotechnics 80, 427-439
 
 >A Yerro, EE Alonso, NM Pinyol (2016) [_Modelling the initiation and run-out of rainfall-induced slope instability_](https://doi.org/10.1051/e3sconf/20160908019), E3S Web Conf. Volume 9, 2016, 3rd European Conference on Unsaturated Soils: E-UNSAT 2016, 08019, pp.6
+
+
+>F Ceccato, L Beuth, P Simonini (2016). [_Analysis of piezocone penetration under different drainage conditions with the two-phase Material Point Method_](https://ascelibrary.org/doi/10.1061/%28ASCE%29GT.1943-5606.0001550). Journal of Geotechnical and Geoenvironmental Engineering, 142(12),  DOI: 10.1061/(ASCE)GT.1943-5606.0001550. 
+
+>F Ceccato, L Beuth,P.A. Vermeer, P Simonini (2016). [_Two-phase material point method applied to the study of cone penetration_](https://www.sciencedirect.com/science/article/abs/pii/S0266352X16300477#:~:text=A%20two%2Dphase%20Material%20Point,experimental%20data%20showing%20good%20agreement.). Computers and Geotechnics, 80, 440-452.. DOI: 10.1016/j.compgeo.2016.03.003
 
 
 
@@ -93,7 +108,7 @@
 
 >A Yerro, E Alonso, N Pinyol (2015) [_Internal Progressive Failure in Deep-Seated Landslides_](https://doi.org/10.1007/s00603-015-0888-6), Rock Mechanics and Rock Engineering 49, 2317–2332
 
-
+> M M J Mieremet, DF Stolle, F Ceccato, C Vuik (2015). [_Numerical stability for modelling of dynamic two-phase interaction_] (https://onlinelibrary.wiley.com/doi/10.1002/nag.2483). International Journal for Numerical and Analytical Methods in Geomechanics, 40 (9), 1284-1294. DOI: 10.1002/nag.2483
 
 
 ## **2014**
