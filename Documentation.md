@@ -2,9 +2,6 @@
 <p align="center">
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
-## **Tutorial Manual**
-The [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
-
 ## **YouTube tutorials**
 You can also watch our tutorials in our [YouTube channel](https://www.youtube.com/channel/UCrKvY0Qtoa793RJ0iQK425A). A link to the different tutorial videos is below.
 * [Introduction to Anura3D](https://www.youtube.com/watch?v=6Rx98oyO51A)
@@ -20,8 +17,11 @@ You can also watch our tutorials in our [YouTube channel](https://www.youtube.co
 * [Submerged slope collapse](https://www.youtube.com/watch?v=kucDI3AKnRY)
 * [Shallow foundation in 3D-cylindrical coordinates] 🚧
 
+## **Tutorial Manual**
+The [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
+
 ## **Scientific Manual**
-* [Scientific manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2021.pdf)
+[Scientific manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2021.pdf)
 
 ## **Examples of Use**
 _Anura3D_ has been extensively used in various problems in geotechnical and coastal engineering. Below you can find videos of the usage of _Anura3D_ and links to presentations of members of the Anura3D Research Community.
@@ -31,3 +31,5 @@ _Anura3D_ has been extensively used in various problems in geotechnical and coas
 * [MPM simulation of penetration problems](https://www.youtube.com/watch?v=RHdNfkqyYqQ)
 
 ## **Previous manuals**
+* [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf)
+* [Scientific manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2021.pdf)
