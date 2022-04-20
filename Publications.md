@@ -71,8 +71,6 @@
 
 
 ## **2017**
->NM Pinyol, M Alvarado, F Parera, A Yerro (2017) [_Novel procedure to validate MPM results by means of PIV measurements_](https://doi.org/10.1016/j.proeng.2017.01.039), Procedia Engineering 175, 332-340
-
 >A Yerro, A Rohe, K Soga (2017) [_Modelling internal erosion with the material point method_](https://doi.org/10.1016/j.proeng.2017.01.048), Procedia Engineering 175, 365–3727
 
 
