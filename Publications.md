@@ -76,7 +76,7 @@
 
 >F Ceccato, P Simonini, V Girardi (2018) _ MPM Simulations of the Impact of Fast Landslides on Retaining Dams_  In: Wu, W., Yu, HS. (eds) Proceedings of China-Europe Conference on Geotechnical Engineering. Springer Series in Geomechanics and Geoengineering. Springer, Cham. https://doi.org/10.1007/978-3-319-97112-4_66
 
->F. Ceccato, I. Redaelli, C. di Prisco, P. Simonini (2018). [_Impact forces of granular flows on rigid structures: Comparison between discontinuous (DEM) and continuous (MPM) numerical approaches_] (https://www.sciencedirect.com/science/article/abs/pii/S0266352X18301903?via%3Dihub). Computers and Geotechnics, 103, 201-217.
+>F. Ceccato, I. Redaelli, C. di Prisco, P. Simonini (2018). [_Impact forces of granular flows on rigid structures: Comparison between discontinuous (DEM) and continuous (MPM) numerical approaches_](https://www.sciencedirect.com/science/article/abs/pii/S0266352X18301903?via%3Dihub). Computers and Geotechnics, 103, 201-217.
 
 ## **2017**
 >A Yerro, A Rohe, K Soga (2017) [_Modelling internal erosion with the material point method_](https://doi.org/10.1016/j.proeng.2017.01.048), Procedia Engineering 175, 365–3727
