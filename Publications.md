@@ -23,7 +23,7 @@
 
 >A Alsardi, A Yerro (2021) [_Runout Modeling of Earthquake-Triggered Landslides with the Material Point Method_](https://doi.org/10.1061/9780784483428.003) International Foundations Congress and Equipment Expo 2021, May 10–14, 2021, Dallas, Texas, pp.21-31
 
->F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876
+>F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876 [_preprint_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Ceccato%20et%20al%202021%20Pre-print.pdf)
 
 >V Girardi, A Yerro, F Ceccato, P Simonini (2021) [_Modelling deformations in water retention structures with unsaturated material point method_](https://doi.org/10.1680/jgeen.21.00059), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 577-592
 
@@ -41,7 +41,7 @@
 
 >LE Zambrano-Cruzatty, A Yerro, N Stark (2020) [_Influence of the Stiffness and Saturated Conditions of Sand on the Numerical Simulation of Free Fall Penetrometers_](https://doi.org/10.1061/9780784482803.002), Geo-Congress 2020 GSP 317, pp.9-18
 
->F Ceccato, A Leonardi, V Girardi, M Pirulli, P Simonini (2020) [_Numerical and experimental investigation of saturated granular column collapse in air_](https://www.sciencedirect.com/science/article/pii/S0038080620336210), Soils and Foundations 60 (3), 683-696
+>F Ceccato, A Leonardi, V Girardi, M Pirulli, P Simonini (2020) [_Numerical and experimental investigation of saturated granular column collapse in air_](https://www.sciencedirect.com/science/article/pii/S0038080620336210), Soils and Foundations 60 (3), 683-696 [_manuscript_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/1-s2.0-S0038080620336210-main.pdf)
 
 >F Ceccato, A Bisson, S Cola (2020) [_Large displacement numerical study of 3D plate anchors_](https://www.tandfonline.com/action/showCitFormats?doi=10.1080%2F19648189.2017.1408498), European Journal of Environmental and Civil Engineering, 24:4, 520-538, DOI: 10.1080/19648189.2017.1408498 [¹_accepted manuscript_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Ceccatoetal2017AcceptedManuscript.pdf)
 
