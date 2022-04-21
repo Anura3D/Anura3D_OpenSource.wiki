@@ -43,7 +43,7 @@
 
 >F Ceccato, A Leonardi, V Girardi, M Pirulli, P Simonini (2020) [_Numerical and experimental investigation of saturated granular column collapse in air_](https://www.sciencedirect.com/science/article/pii/S0038080620336210), Soils and Foundations 60 (3), 683-696
 
->F Ceccato, A Bisson, S Cola (2020) [_Large displacement numerical study of 3D plate anchors_](https://www.tandfonline.com/action/showCitFormats?doi=10.1080%2F19648189.2017.1408498), European Journal of Environmental and Civil Engineering, 24:4, 520-538, DOI: 10.1080/19648189.2017.1408498
+>F Ceccato, A Bisson, S Cola (2020) [_Large displacement numerical study of 3D plate anchors_](https://www.tandfonline.com/action/showCitFormats?doi=10.1080%2F19648189.2017.1408498), European Journal of Environmental and Civil Engineering, 24:4, 520-538, DOI: 10.1080/19648189.2017.1408498 [¹_accepted manuscript_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Ceccatoetal2017AcceptedManuscript.pdf)
 
 
 
