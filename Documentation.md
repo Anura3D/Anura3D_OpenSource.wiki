@@ -21,7 +21,7 @@ You can also watch our tutorials in our [YouTube channel](https://www.youtube.co
 The [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
 
 ## **Scientific Manual**
-[Scientific manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2021.pdf)
+[Scientific manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2022.pdf)
 
 ## **Examples of Use**
 _Anura3D_ has been extensively used in various problems in geotechnical and coastal engineering. Below you can find videos of the usage of _Anura3D_ and links to presentations of members of the Anura3D Research Community.
