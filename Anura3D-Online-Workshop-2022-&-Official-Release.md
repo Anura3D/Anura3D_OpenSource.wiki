@@ -43,7 +43,7 @@ To participate in the workshop, you must register for free at the following link
 
 > _MPM modelling of wave runup and landslide runout_ (Dongfang Liang, University of Cambridge, UK)
 
-> _TBD_ (Mario Martinelli, Deltares, The Netherlands)
+> _Calibration chamber setup optimization using MPM_ (Mario Martinelli, Deltares, The Netherlands)
 
  **16:00-16:15 CEST (GMT + 2h)** - Break
 
