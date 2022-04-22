@@ -7,7 +7,7 @@
 
 > X. Xie, F. Ceccato, M.L. Zhou, D.M. Zhang (2022) [_Hydro-mechanical behaviour of soils during water-soil gushing in shield tunnels using MPM_](https://www.sciencedirect.com/science/article/abs/pii/S0266352X22000544) Computers and Geotechnics, 145(July 2021), 104688. https://doi.org/10.1016/j.compgeo.2022.104688
 
-> A Monzer, J Murphy, A Yerro, A Faramarzi, D Chapman (2022) [_Simulation of Soil Fluidization around a Pressurized Leaking Pipe Using the Material Point Method_](https://ascelibrary.org/doi/abs/10.1061/9780784484050.038), Geo-Congress 2022, 363-374
+> A Monzer, J Murphy, A Yerro, A Faramarzi, D Chapman (2022) [_Simulation of Soil Fluidization around a Pressurized Leaking Pipe Using the Material Point Method_](https://ascelibrary.org/doi/abs/10.1061/9780784484050.038), Geo-Congress 2022, 363-374, [_**preprint**_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Monzer%20et%20al%20(2022)%20Simulation%20of%20Soil%20Fluidization%20Around%20a%20Pressurized%20Leaking%20Pipe%20Using%20the%20Material%20Point%20Method.pdf)
 
 > KM Yost, A Yerro, RA Green, E Martin, J Cooper (2022) [_MPM Modeling of Cone Penetrometer Testing for Multiple Thin-Layer Effects in Complex Soil Stratigraphy_](https://doi.org/10.1061/(ASCE)GT.1943-5606.0002730), Journal of Geotechnical and Geoenvironmental Engineering 148 (2), 04021189
 
@@ -19,11 +19,11 @@
 
 >EE Alonso, NM Pinyol, A Yerro (2021) [_Dynamics of landslides in argillaceous rocks_](https://doi.org/10.14195/2184-8394_152), Geotecnia, 152, 273-305
 
->A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method_](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576, [**preprint**](https://github.com/Anura3D/Anura3D_OpenSource/tree/main/preprints/Alsardi(2021)_Runout_modeling_of_earthquake_triggered_landslides_with_the_Material_Point_Method.pdf)
+>A Alsardi, J Copana, A Yerro (2021) [_Modelling earthquake-triggered landslide runout with the material point method_](https://doi.org/10.1680/jgeen.20.00235), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 563-576, [_**preprint**_](https://github.com/Anura3D/Anura3D_OpenSource/tree/main/preprints/Alsardi(2021)_Runout_modeling_of_earthquake_triggered_landslides_with_the_Material_Point_Method.pdf)
 
 >A Alsardi, A Yerro (2021) [_Runout Modeling of Earthquake-Triggered Landslides with the Material Point Method_](https://doi.org/10.1061/9780784483428.003) International Foundations Congress and Equipment Expo 2021, May 10–14, 2021, Dallas, Texas, pp.21-31
 
->F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876 [_preprint_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Ceccato%20et%20al%202021%20Pre-print.pdf)
+>F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876 [_**preprint**_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Ceccato%20et%20al%202021%20Pre-print.pdf)
 
 >V Girardi, A Yerro, F Ceccato, P Simonini (2021) [_Modelling deformations in water retention structures with unsaturated material point method_](https://doi.org/10.1680/jgeen.21.00059), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 577-592
 
