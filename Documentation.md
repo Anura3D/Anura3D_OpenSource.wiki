@@ -31,5 +31,5 @@ _Anura3D_ has been extensively used in various problems in geotechnical and coas
 * [MPM simulation of penetration problems](https://www.youtube.com/watch?v=RHdNfkqyYqQ)
 
 ## **Previous manuals**
-* [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/TutorialManual_2021.pdf)
-* [Scientific manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/doc/ScientificManual_2021.pdf)
+* [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/src/GiD_Problemtype/Anura3D_2022.gid/doc/TutorialManual_2021.pdf)
+* [Scientific manual 2021]
