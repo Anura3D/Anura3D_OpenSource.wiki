@@ -23,7 +23,7 @@
 
 >A Alsardi, A Yerro (2021) [_Runout Modeling of Earthquake-Triggered Landslides with the Material Point Method_](https://doi.org/10.1061/9780784483428.003) International Foundations Congress and Equipment Expo 2021, May 10–14, 2021, Dallas, Texas, pp.21-31
 
->F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876 [_**preprint**_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Ceccato%20et%20al%202021%20Pre-print.pdf)
+>F Ceccato, A Yerro, V Girardi, P Simonini (2021) [_Two-phase dynamic MPM formulation for unsaturated soil_](https://doi.org/10.1016/j.compgeo.2020.103876), Computers and Geotechnics 129, 103876, [_**preprint**_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Ceccato%20et%20al%202021%20Pre-print.pdf)
 
 >V Girardi, A Yerro, F Ceccato, P Simonini (2021) [_Modelling deformations in water retention structures with unsaturated material point method_](https://doi.org/10.1680/jgeen.21.00059), Proceedings of the Institution of Civil Engineers-Geotechnical Engineering, 174 (5), 577-592
 
