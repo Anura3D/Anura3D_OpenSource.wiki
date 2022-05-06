@@ -50,8 +50,5 @@ Maine
 * Bruno Zuada
 
 
-## **Users**
 
-
-## **Other contributors**
 
