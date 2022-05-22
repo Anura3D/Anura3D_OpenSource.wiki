@@ -48,9 +48,9 @@
 
 
 ## **2019**
->F Ceccato, V Girardi, P Simonini (2019) _Developing and Testing Multiphase MPM Approaches for the Stability of Dams and River Embankments_ In: Carcaterra, A., Paolone, A., Graziani, G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. https://doi.org/10.1007/978-3-030-41057-5_173
+>F Ceccato, V Girardi, P Simonini (2019) [_Developing and Testing Multiphase MPM Approaches for the Stability of Dams and River Embankments_](https://doi.org/10.1007/978-3-030-41057-5_173) In: Carcaterra, A., Paolone, A., Graziani, G. (eds) Proceedings of XXIV AIMETA Conference 2019. AIMETA 2019. Lecture Notes in Mechanical Engineering. Springer, Cham. 
 
->G. Di Carluccio, NM Pinyol, M. Hürlimann, P Perdices (2019) [_Numerical modelling of a landslide in Vall d’Aran with material point method_] (https://upcommons.upc.edu/handle/2117/186783), VI International Conference on Particle-Based Methods: Fundamentals and Applications (PARTICLES 2019). Barcelona, 28-30 October, 2019, PP. 534-542. ISBN: 978-84-121101-1-1
+>G. Di Carluccio, NM Pinyol, M. Hürlimann, P Perdices (2019) [_Numerical modelling of a landslide in Vall d’Aran with material point method_](https://upcommons.upc.edu/handle/2117/186783), VI International Conference on Particle-Based Methods: Fundamentals and Applications (PARTICLES 2019). Barcelona, 28-30 October, 2019, PP. 534-542. ISBN: 978-84-121101-1-1
 
 >F Ceccato, V Girardi, A Yerro, P Simonini (2019) [_Evaluation of dynamic explicit MPM formulations for unsaturated soils_](http://hdl.handle.net/2117/186457), VI International Conference on Particle-Based Methods: fundamentals and applications (PARTICLES 2019), Barcelona, 28-30 October, 2019, pp.93-102
 
@@ -74,7 +74,7 @@
 
 >A Yerro, NM Pinyol, EE Alonso (2018) [_Modelling the initiation and run-out of rainfall-induced slope instability_](https://www.taylorfrancis.com/chapters/edit/10.1201/9781315375007-253/modelling-initiation-run-rainfall-induced-slope-instability-yerro-alonso-pinyol), In: Aversa et al. (eds) Landslides and Engineered Slopes. Experience, Theory and Practice, pp.2087-2095
 
->F Ceccato, P Simonini, V Girardi (2018) _ MPM Simulations of the Impact of Fast Landslides on Retaining Dams_  In: Wu, W., Yu, HS. (eds) Proceedings of China-Europe Conference on Geotechnical Engineering. Springer Series in Geomechanics and Geoengineering. Springer, Cham. https://doi.org/10.1007/978-3-319-97112-4_66
+>F Ceccato, P Simonini, V Girardi (2018) [_MPM Simulations of the Impact of Fast Landslides on Retaining Dams_](https://doi.org/10.1007/978-3-319-97112-4_66) In: Wu, W., Yu, HS. (eds) Proceedings of China-Europe Conference on Geotechnical Engineering. Springer Series in Geomechanics and Geoengineering. Springer, Cham. 
 
 >F. Ceccato, I. Redaelli, C. di Prisco, P. Simonini (2018). [_Impact forces of granular flows on rigid structures: Comparison between discontinuous (DEM) and continuous (MPM) numerical approaches_](https://www.sciencedirect.com/science/article/abs/pii/S0266352X18301903?via%3Dihub). Computers and Geotechnics, 103, 201-217. [_accepted manuscript_](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/preprints/Ceccato2018_AcceptedPaper.pdf)
 
