@@ -49,6 +49,8 @@ Maine
 * Marc Stapelfeldt
 * Bruno Zuada
 
+### **Other Contributors**
+* [GiD](https://www.gidsimulation.com/) from [CIMNE](https://www.cimne.com/)
 
 
 
