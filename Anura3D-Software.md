@@ -12,3 +12,4 @@ More information about Anura3D Software:
 * [Download](https://github.com/Anura3D/Anura3D_OpenSource)
 * [How To Cite](https://github.com/Anura3D/Anura3D_OpenSource/wiki/How-To-Cite)
 * [Get In touch](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Get-In-Touch)
+* [Frequent Q&A](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Frequent-Q&A)
