@@ -2,7 +2,6 @@
 <p align="center">
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
-## **under development**
 > **How is the contact algorithm defined in Anura3D?**
 
 The implemented contact algorithm allows simulating contact problems, including friction and adhesion. The algorithm is restricted to a predefined set of nodes, which does not change during the calculation. The features of the contact algorithm are illustrated in the following by a two-dimensional example, including several materials.
