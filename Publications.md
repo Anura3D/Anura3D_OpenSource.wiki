@@ -5,7 +5,7 @@
 ## **2022**
 > V Girardi, F Ceccato, A Rohe, P Simonini, F Gabrieli (2022) [_Failure of levees induced by toe uplift: Investigation of post-failure behavior using material point method_](https://doi.org/10.1016/j.jrmge.2022.07.015) Journal of Rock Mechanics and Geotechnical Engineering, September 2022, In Press. 
 
-> V Girardi, F Ceccato, A Yerro, P Simonini, F Gabrieli (2022) [_Large strain analysis of unsaturated heterogeneous slopes with MPM_] (https://link.springer.com/chapter/10.1007/978-3-031-12851-6_28)  In: Barla, M., Di Donna, A., Sterpi, D., Insana, A. (eds) Challenges and Innovations in Geomechanics. IACMAG 2022. Lecture Notes in Civil Engineering, vol 288. Springer, Cham. 
+> V Girardi, F Ceccato, A Yerro, P Simonini, F Gabrieli (2022) [_Large strain analysis of unsaturated heterogeneous slopes with MPM_](https://link.springer.com/chapter/10.1007/978-3-031-12851-6_28) In: Barla, M., Di Donna, A., Sterpi, D., Insana, A. (eds) Challenges and Innovations in Geomechanics. IACMAG 2022. Lecture Notes in Civil Engineering, vol 288. Springer, Cham. 
 
 > X. Xie, F. Ceccato, M.L. Zhou, D.M. Zhang (2022) [_Hydro-mechanical behaviour of soils during water-soil gushing in shield tunnels using MPM_](https://www.sciencedirect.com/science/article/abs/pii/S0266352X22000544) Computers and Geotechnics, 145(July 2021), 104688. https://doi.org/10.1016/j.compgeo.2022.104688
 
