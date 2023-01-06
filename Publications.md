@@ -2,8 +2,11 @@
 <p align="center">
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
+## **2023**
+> V Girardi, A Yerro, P Simonini, F Gabrieli, F Ceccato(2023) [_Wetting induced instabilities in layered slopes: A Material Point Method analysis_](https://doi.org/10.1016/j.enggeo.2022.106978) Engineering Geology, February 2023. 
+
 ## **2022**
-> V Girardi, F Ceccato, A Rohe, P Simonini, F Gabrieli (2022) [_Failure of levees induced by toe uplift: Investigation of post-failure behavior using material point method_](https://doi.org/10.1016/j.jrmge.2022.07.015) Journal of Rock Mechanics and Geotechnical Engineering, September 2022, In Press. 
+> V Girardi, F Ceccato, A Rohe, P Simonini, F Gabrieli (2022) [_Failure of levees induced by toe uplift: Investigation of post-failure behavior using material point method_](https://doi.org/10.1016/j.jrmge.2022.07.015) Journal of Rock Mechanics and Geotechnical Engineering, September 2022. 
 
 > V Girardi, F Ceccato, A Yerro, P Simonini, F Gabrieli (2022) [_Large strain analysis of unsaturated heterogeneous slopes with MPM_](https://link.springer.com/chapter/10.1007/978-3-031-12851-6_28) In: Barla, M., Di Donna, A., Sterpi, D., Insana, A. (eds) Challenges and Innovations in Geomechanics. IACMAG 2022. Lecture Notes in Civil Engineering, vol 288. Springer, Cham. 
 
