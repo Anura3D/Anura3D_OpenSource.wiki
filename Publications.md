@@ -3,6 +3,8 @@
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
 ## **2023**
+> A Chmelnizkij (2023) [_Regularized MPM for porous media_](https://doi.org/10.15480/882.4941) Technische Universität Hamburg, Institut für Geotechnik und Baubetrieb, February 2023.
+
 > V Girardi, A Yerro, P Simonini, F Gabrieli, F Ceccato(2023) [_Wetting induced instabilities in layered slopes: A Material Point Method analysis_](https://doi.org/10.1016/j.enggeo.2022.106978) Engineering Geology, February 2023. 
 
 ## **2022**
