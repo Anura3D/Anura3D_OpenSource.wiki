@@ -54,3 +54,5 @@ To participate in the workshop, you must register for free at the following link
 > _**Anura3D 2022 open-source release**_
 
 > _Closure_
+
+Organizing commitee: Francesca Ceccato (host), Alba Yerro, Veronica Girardi, Abdelrahman Alsardi, Gaia	Di Carluccio, Pietro Marveggio, Nuria Pinyol, Luis E.	Zambrano-Cruzatty
