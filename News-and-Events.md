@@ -7,6 +7,7 @@ Open position: [**Programmer for code refactoring and optimization**](https://ww
 
 ## **Upcoming events**
 * June 2023 - **Anura3D Hybrid-External Workshop 2023 & official release of the Anura3D_2023 open-source**
+* 9-11 October 2023 - [**Anura3D MPM Research Community**](https://congressarchive.cimne.com/particles_2023/assets/IS_Particles2023_CeccatoYerroMartinelliMarveggio.pdf) **Invited Session** in [PARTICLES 2023](https://particles2023.cimne.com/)
 
 ## **Past events**
 * 22 April 2022 - [**Anura3D Online-External Workshop 2022 & official release of the Anura3D_2022 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2022-&-Official-Release) (150 attendees)
