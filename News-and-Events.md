@@ -2,9 +2,6 @@
 <p align="center">
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
-## **We are hiring**
-Open position: [**Programmer for code refactoring and optimization**](https://www.cimne.com/vnews/11792) - [Download offer](https://www.cimne.com/cvdata/cntr2/spc2/dtos/mdia/People/VAC-2022-88_EN.pdf) - [Apply now](https://forms.cimne.com/form/form.asp?f=6&id=21&val=2394)
-
 ## **Upcoming events**
 * June 2023 - **Anura3D Hybrid-External Workshop 2023 & official release of the Anura3D_2023 open-source**
 * 9-11 October 2023 - [**Anura3D MPM Research Community**](https://congressarchive.cimne.com/particles_2023/assets/IS_Particles2023_CeccatoYerroMartinelliMarveggio.pdf) **Invited Session** in [PARTICLES 2023](https://particles2023.cimne.com/)
