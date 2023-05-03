@@ -5,6 +5,8 @@
 ## **2023**
 > A Chmelnizkij (2023) [_Regularized MPM for porous media_](https://doi.org/10.15480/882.4941) Technische Universität Hamburg, Institut für Geotechnik und Baubetrieb, February 2023.
 
+> G Di Carluccio, NM Pinyol, EE Alonso, M Hürlimann (2023) [_Liquefaction-induced flow-like landslide. The case of Valarties._](https://doi.org/10.1680/jgeot.21.00112) Géotechnique. Ahead of Print, pp. 1-18.
+
 > V Girardi, A Yerro, P Simonini, F Gabrieli, F Ceccato(2023) [_Wetting induced instabilities in layered slopes: A Material Point Method analysis_](https://doi.org/10.1016/j.enggeo.2022.106978) Engineering Geology, February 2023. 
 
 ## **2022**
