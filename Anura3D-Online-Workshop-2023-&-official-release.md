@@ -19,23 +19,49 @@ To participate in the workshop, you must register for free at the following link
 
 
 ## **Tentative Program** 
- **11:30-13:00 CEST (GMT + 2h)**	
+ **11:30-11:45 CEST (GMT + 2h)**	
 
-> _**Opening**_ 
+> _**Opening and introduction of the Anura3D MPM Research Community**_ (Francesca Ceccato, Alba Yerro, University of Padova, Italy, Virginia Tech, US)
 
-> _**15 min presentations**_
+ **11:45-13:00 CEST (GMT + 2h)**	
+> _Wetting induced instabilities in layered slopes_ (Veronica Girardi, Francesca Ceccato, Alba Yerro, University of Padova, Italy, Virginia Tech, US)
+
+> _Investigation of the progressive failure of the Guanghua Landslide using the material point method_ (Yi-Pin Peng, Wei-Lin Lee, Kuo-Hsin Yang, National Taiwan University, Taiwan)
+
+> _MPM-based pre- and post-failure mechanisms of a reactivated landslide_ (Kun He, Southwest Jiaotong University, China)
+
+> _Modelling of a landslide in sensitive clays using MPM_ (Luigi Pugliese, Antonello Troncone, Andrea Parise, Enrico Conte, University of Calabria, Italy)
+
+> _A new strategy for the initialization of MPM simulations_ (Meng Lu, Veronica Girardi, Mingliang Zhou, Francesca Ceccato, Tongji University, China, University of Padova, Italy)
 
  **13:00-13:30 CEST (GMT + 2h)** - Break
 
- **13:30-15:00 CEST (GMT + 2h)** 
-> _**Launch of the new open-source Anura3D v2023 and presentation of the new Anura3D v2023 GiD Problemtype**_
+ **13:30-13:45 CEST (GMT + 2h)** 
+> _**Launch of the new open-source Anura3D v2023 and presentation of the new Anura3D v2023 GiD Problemtype**_ (Gaia Di Carluccio, Pietro Marveggio, Polytechnic University of Catalonia, Spain, Polytechnic University of Milan, Italy)
 
-> _**15 min presentations**_
+**13:45-15:00 CEST (GMT + 2h)** 
+> _MPM simulation of the impact of debris flows on earth reinforced walls_ (Maria Mandalari, Francesca Ceccato, Giuseppe Cardile, Marilene Pisano, University of Padova, Italy)
+
+> _MPM-based Class A prediction results for single and dual rigid and flexible barriers_ (Angela di Perna, Sabatino Cuomo, Mario Martinelli, University of Salerno, Italy, Deltares, The Netherlands)
+
+> _Rock blocks impacting on granular soil: MPM numerical analysis_ (Matteo Zerbi, Pietro Marveggio, Claudio Di Prisco, Polytechnic University of Milan, Italy)
+
+> _Challenges and Innovations in MPM Modeling of CPTs in Interlayered Soils_ (Kaleigh M. Yost, Alba Yerro, Mario Martinelli, Russell A. Green, Eileen R. Martin, Virginia Tech, US, Deltares, The Netherlands)
+
+> _Simulation of the construction process of embankments using MPM_ (Luis A. Aviles, Núria Pinyol, Polytechnic University of Catalonia, Spain)
 
  **15:00-15:30 CEST (GMT + 2h)** - Break
 
  **15:30 - 17:00 CEST (GMT + 2h)**	
-> _**15 min presentations**_
+> _Dry granular flows impacting rigid obstacles: the role of constitutive modelling in MPM analyses_ (Pietro Marveggio, Claudio Di Prisco, Polytechnic University of Milan, Italy)
+
+> _Evaluation of a Gauss integration scheme in MPM for strain-dependent soils_ (Guido Remmerswaal, Mario Martinelli, Deltares, The Netherlands)
+
+> _Accuracy and Stability of MLS-based MPM_ (Alexander Chmelnizkij, Hamburg University of Technology, Germany)
+
+> _Recent developments towards Isogeometric MPM_ (Abdelrahaman Alsardi, Alba Yerro, Virginia Tech, US)
+
+> _Discussion of Transition Zones in Double-Point Formulation for Erosion_ (John Murphy, Alba Yerro, University of California Berkeley, US, Virginia Tech, US)
 
 > _**Final discussion and Q&A**_
 
