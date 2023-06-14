@@ -59,7 +59,7 @@ To participate in the workshop, you must register for free at the following link
 
 > _Accuracy and Stability of MLS-based MPM_ (Alexander Chmelnizkij, Hamburg University of Technology, Germany)
 
-> _Recent developments towards Isogeometric MPM_ (Abdelrahaman Alsardi, Alba Yerro, Virginia Tech, US)
+> _Recent developments towards Isogeometric MPM_ (Abdelrahaman Alsardi, Alba Yerro, Virginia Tech, US; Christopher Long, Los Alamos National Lab, US)
 
 > _Discussion of Transition Zones in Double-Point Formulation for Erosion_ (John Murphy, Alba Yerro, University of California Berkeley, US, Virginia Tech, US)
 
