@@ -48,7 +48,7 @@ To participate in the workshop, you must register for free at the following link
 
 > _Challenges and Innovations in MPM Modeling of CPTs in Interlayered Soils_ (Kaleigh M. Yost, Alba Yerro, Mario Martinelli, Russell A. Green, Eileen R. Martin, Virginia Tech, US, Deltares, The Netherlands)
 
-> _Simulation of the construction process of embankments using MPM_ (Luis A. Aviles, Núria Pinyol, Polytechnic University of Catalonia, Spain)
+> _Simulation of the construction process of embankments using MPM_ (Luis A. Aviles, Núria M. Pinyol, Polytechnic University of Catalonia, Spain)
 
  **15:00-15:30 CEST (GMT + 2h)** - Break
 
