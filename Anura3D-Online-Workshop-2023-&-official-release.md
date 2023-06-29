@@ -23,7 +23,7 @@ To participate in the workshop, you must register for free at the following link
 
 > _**Opening and introduction of the Anura3D MPM Research Community**_ (Francesca Ceccato, Alba Yerro, University of Padova, Italy, Virginia Tech, US)
 
- **11:45-13:00 CEST (GMT + 2h)**	
+ **11:45-13:00 CEST (GMT + 2h)**	(Chairs: Francesca Ceccato, Alexander Chmelnizkij)
 > _Wetting induced instabilities in layered slopes_ (Veronica Girardi, Francesca Ceccato, Alba Yerro, University of Padova, Italy, Virginia Tech, US)
 
 > _Investigation of the progressive failure of the Guanghua Landslide using the material point method_ (Yi-Pin Peng, Wei-Lin Lee, Kuo-Hsin Yang, National Taiwan University, Taiwan)
@@ -39,7 +39,7 @@ To participate in the workshop, you must register for free at the following link
  **13:30-13:45 CEST (GMT + 2h)** 
 > _**Launch of the new open-source Anura3D v2023 and presentation of the new Anura3D v2023 GiD Problemtype**_ (Gaia Di Carluccio, Pietro Marveggio, Polytechnic University of Catalonia, Spain, Polytechnic University of Milan, Italy)
 
-**13:45-15:00 CEST (GMT + 2h)** 
+**13:45-15:00 CEST (GMT + 2h)** (Chairs: Luis Zambrano-Cruzatty, Gaia Di Carluccio)
 > _MPM simulation of the impact of debris flows on earth reinforced walls_ (Maria Mandalari, Francesca Ceccato, Giuseppe Cardile, Marilene Pisano, University of Padova, Italy)
 
 > _MPM-based Class A prediction results for single and dual rigid and flexible barriers_ (Angela di Perna, Sabatino Cuomo, Mario Martinelli, University of Salerno, Italy, Deltares, The Netherlands)
@@ -52,8 +52,8 @@ To participate in the workshop, you must register for free at the following link
 
  **15:00-15:30 CEST (GMT + 2h)** - Break
 
- **15:30 - 17:00 CEST (GMT + 2h)**	
-> _Dry granular flows impacting rigid obstacles: the role of constitutive modelling in MPM analyses_ (Pietro Marveggio, Claudio Di Prisco, Polytechnic University of Milan, Italy)
+ **15:30 - 17:00 CEST (GMT + 2h)**	(Chairs: Alba Yerro, Kaleigh Yost)
+> _Dry granular flows impacting rigid obstacles: the role of constitutive modeling in MPM analyses_ (Pietro Marveggio, Claudio Di Prisco, Polytechnic University of Milan, Italy)
 
 > _Evaluation of a Gauss integration scheme in MPM for strain-dependent soils_ (Guido Remmerswaal, Mario Martinelli, Deltares, The Netherlands)
 
@@ -63,9 +63,9 @@ To participate in the workshop, you must register for free at the following link
 
 > _Discussion of Transition Zones in Double-Point Formulation for Erosion_ (John Murphy, Alba Yerro, University of California Berkeley, US, Virginia Tech, US)
 
-> _**Final discussion and Q&A**_
+> _**Final discussion and Q&A**_ 
 
-> _Closure_
+> _Closure_ 
 
 ## **Organizing committee**
 Francesca Ceccato, Alba Yerro, Gaia Di Carluccio, Pietro Marveggio, Alexander Chmelnizkij, John Murphy, Luis E. Zambrano-Cruzatty, Kaleigh Yost, Abdelrahman Alsardi, Mateu Maglia
