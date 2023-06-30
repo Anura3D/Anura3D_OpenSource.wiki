@@ -11,6 +11,7 @@
 > G Di Carluccio, NM Pinyol, EE Alonso, M Hürlimann (2023) [_Liquefaction-induced flow-like landslide. The case of Valarties._](https://doi.org/10.1680/jgeot.21.00112) Géotechnique. Ahead of Print, pp. 1-18.
 
 > V Girardi, A Yerro, P Simonini, F Gabrieli, F Ceccato(2023) [_Wetting induced instabilities in layered slopes: A Material Point Method analysis_](https://doi.org/10.1016/j.enggeo.2022.106978) Engineering Geology, February 2023. 
+>P Marveggio, M Zerbi, C di Prisco (2023) [_Modelling Phase Transition in Saturated Granular Materials in MPM_](https://link.springer.com/chapter/10.1007/978-3-031-34761-0_55) National Conference of the Researchers of Geotechnical Engineering, 452-459
 
 > FF Yalcin, L Zambrano-Cruzatty, A Yerro (2023) [_Numerical Analysis of FFP Impact on Saturated Sands_](https://ascelibrary.org/doi/abs/10.1061/9780784484692.019) Geo-Congress 2023, 180-189, Los Angeles, USA, March 26-29
 
