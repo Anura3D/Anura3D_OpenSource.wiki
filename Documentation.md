@@ -3,7 +3,7 @@
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
 ## **YouTube tutorials**
-You can also watch our tutorials in our [YouTube channel](https://www.youtube.com/channel/UCrKvY0Qtoa793RJ0iQK425A). A link to the different tutorial videos is below.
+You can also watch our tutorials on our [YouTube channel](https://www.youtube.com/channel/UCrKvY0Qtoa793RJ0iQK425A). A link to the different tutorial videos is below.
 * [Introduction to Anura3D](https://www.youtube.com/watch?v=6Rx98oyO51A)
 * [How to download and compile Anura3D](https://www.youtube.com/watch?v=1qlRcZvAZ_A)
 * [Overview of the calculation process](https://www.youtube.com/watch?v=-kbWmlQrfao)
@@ -18,7 +18,7 @@ You can also watch our tutorials in our [YouTube channel](https://www.youtube.co
 * [Shallow foundation in 3D-cylindrical coordinates] 🚧
 
 ## **Tutorial Manual**
-The [Tutorial manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2022.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
+The [Tutorial manual 2023](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2023.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
 
 ## **Scientific Manual**
 [Scientific manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/ScientificManual_2022.pdf)
@@ -35,3 +35,4 @@ _Anura3D_ has been extensively used in various problems in geotechnical and coas
 
 ## **Previous manuals**
 * [Tutorial manual 2021](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2021.pdf)
+* [Tutorial manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2022.pdf)
