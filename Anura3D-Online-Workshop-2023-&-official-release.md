@@ -4,21 +4,21 @@
 
 
 ## **Event**
-We are happy to announce that the Anura3D MPM Research Community is organizing the Anura3D Online Workshop 2023!
-It will be held on **Friday, 30th of June, 2023** from 11:30-17:00 CEST (GMT + 2h)
+We are happy to announce that the Anura3D Online Workshop on June 30th 2023 was a great succes!
+We had a total of 263 participants, thank you all for your interest in Anura3D.
 
-The workshop will include:
+The workshop included:
 * Presentations from Anura3D users (external to the Anura3D MPM Research Community)
 * Presentations from Anura3D developers showing the latest developments 
 * Launch of the new open-source Anura3D v2023
 * Presentation of the new Anura3D v2023 GiD Problemtype
 
-## **Free Registration** 
-To participate in the workshop, you must register for free at the following link:
-[https://unipd.zoom.us/webinar/register/WN_Yl297TQ4QaSsjipAirVJSw](https://unipd.zoom.us/webinar/register/WN_Yl297TQ4QaSsjipAirVJSw)
+## **Recording** 
+if you missed the workshop you can watch it at the following link:
+[https://mediaspace.unipd.it/media/Anura3D+MPM+workshop+-+30+June+2023/1_e530c227)
 
 
-## **Tentative Program** 
+## **Program** 
  **11:30-11:45 CEST (GMT + 2h)**	
 
 > _**Opening and introduction of the Anura3D MPM Research Community**_ (Francesca Ceccato, Alba Yerro, University of Padova, Italy, Virginia Tech, US)
@@ -63,7 +63,6 @@ To participate in the workshop, you must register for free at the following link
 
 > _Earthquake triggered landslides in MPM_ (Alba Yerro, Abdelrahaman Alsardi, Virginia Tech, US)
 
-> _Discussion of Transition Zones in Double-Point Formulation for Erosion_ (John Murphy, Alba Yerro, University of California Berkeley, US, Virginia Tech, US)
 
 > _**Final discussion and Q&A**_ 
 
