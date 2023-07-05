@@ -4,7 +4,7 @@
 
 
 ## **Event**
-We are happy to announce that the Anura3D Online Workshop on June 30th 2023 was a great succes!
+We are happy to say that the Anura3D Online Workshop on June 30th 2023 was a great succes!
 We had a total of 263 participants, thank you all for your interest in Anura3D.
 
 The workshop included:
@@ -14,8 +14,7 @@ The workshop included:
 * Presentation of the new Anura3D v2023 GiD Problemtype
 
 ## **Recording** 
-if you missed the workshop you can watch it at the following link:
-[https://mediaspace.unipd.it/media/Anura3D+MPM+workshop+-+30+June+2023/1_e530c227]
+if you missed the workshop you can watch it at this [link](https://mediaspace.unipd.it/media/Anura3D+MPM+workshop+-+30+June+2023/1_e530c227)
 
 
 ## **Program** 
