@@ -15,7 +15,7 @@ The workshop included:
 
 ## **Recording** 
 if you missed the workshop you can watch it at the following link:
-[https://mediaspace.unipd.it/media/Anura3D+MPM+workshop+-+30+June+2023/1_e530c227)
+[https://mediaspace.unipd.it/media/Anura3D+MPM+workshop+-+30+June+2023/1_e530c227]
 
 
 ## **Program** 
