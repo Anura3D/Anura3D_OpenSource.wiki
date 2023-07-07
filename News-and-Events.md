@@ -4,7 +4,7 @@
 
 ## **Upcoming events**
 * 9-11 October 2023 - [**Anura3D MPM Research Community**](https://congressarchive.cimne.com/particles_2023/assets/IS_Particles2023_CeccatoYerroMartinelliMarveggio.pdf) **Invited Session** in [PARTICLES 2023](https://particles2023.cimne.com/)
-* TBD 2024 - [3rd International Conference on the Material Point Method](), Technische Universität Hamburg, Hamburg, Germany
+* TBD 2024 - [**3rd International Conference on the Material Point Method**](), Technische Universität Hamburg, Hamburg, Germany
 
 ## **Past events**
 * 30 June 2023 - [**Anura3D Online Workshop 2023 & official release of the Anura3D_2023 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2023-&-official-release) (280 attendees)
