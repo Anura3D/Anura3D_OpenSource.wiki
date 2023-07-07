@@ -6,7 +6,7 @@
 * 9-11 October 2023 - [**Anura3D MPM Research Community**](https://congressarchive.cimne.com/particles_2023/assets/IS_Particles2023_CeccatoYerroMartinelliMarveggio.pdf) **Invited Session** in [PARTICLES 2023](https://particles2023.cimne.com/)
 
 ## **Past events**
-* 30 June 2023 - [**Anura3D Hybrid-External Workshop 2023 & official release of the Anura3D_2023 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2023-&-official-release)
+* 30 June 2023 - [**Anura3D Onlinre Workshop 2023 & official release of the Anura3D_2023 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2023-&-official-release) [recording](https://mediaspace.unipd.it/media/Anura3D+MPM+workshop+-+30+June+2023/1_e530c227).
 * 22 April 2022 - [**Anura3D Online-External Workshop 2022 & official release of the Anura3D_2022 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2022-&-Official-Release) (150 attendees)
 * 4-6 October 2021 - [**Anura3D MPM Research Community**](https://congress.cimne.com/Particles2021/frontal/doc/InvitedSessions/PARTICLES2021_IS_Anura3D.pdf) **Invited Session** in [PARTICLES 2021](https://congress.cimne.com/Particles2021/frontal/InvitedSessions.asp)
 * 30 April 2021 - **Anura3D Online-External Workshop 2021 & official release of the Anura3D_2021 open-source** (125 attendees)
