@@ -14,7 +14,7 @@ The workshop included:
 * Presentation of the new Anura3D v2023 GiD Problemtype
 
 ## **Recording** 
-if you missed the workshop you can watch it at this [link](https://mediaspace.unipd.it/media/Anura3D+MPM+workshop+-+30+June+2023/1_e530c227)
+If you missed the workshop you can watch it at this [link](https://mediaspace.unipd.it/media/Anura3D+MPM+workshop+-+30+June+2023/1_e530c227)
 
 
 ## **Program** 
