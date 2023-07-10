@@ -8,7 +8,7 @@ We are happy to say that the Anura3D Online Workshop on June 30th 2023 was a gre
 We had a total of 263 participants from 30 different countries, thank you all for your interest in Anura3D.
 
 <p align="center">
-<img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/MapParticipants.png"> 
+<img width="500" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/MapParticipants.png"> 
 
 
 The workshop included:
