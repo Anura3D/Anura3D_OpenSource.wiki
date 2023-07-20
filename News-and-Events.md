@@ -11,7 +11,7 @@
 ## **Past events**
 * 30 June 2023 - [**Anura3D Online Workshop 2023 & official release of the Anura3D_2023 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2023-&-official-release) (280 attendees)
 * 22 April 2022 - [**Anura3D Online Workshop 2022 & official release of the Anura3D_2022 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2022-&-Official-Release) (150 attendees)
-* 4-6 October 2021 - [**Anura3D MPM Research Community**](https://congress.cimne.com/Particles2021/frontal/doc/InvitedSessions/PARTICLES2021_IS_Anura3D.pdf) **Invited Session** in [PARTICLES 2021](https://congress.cimne.com/Particles2021/frontal/InvitedSessions.asp)
+* 4-6 October 2021 - [**Anura3D MPM Research Community Invited Session**](https://congress.cimne.com/Particles2021/frontal/doc/InvitedSessions/PARTICLES2021_IS_Anura3D.pdf) in [PARTICLES 2021](https://congress.cimne.com/Particles2021/frontal/InvitedSessions.asp)
 * 30 April 2021 - **Anura3D Online-External Workshop 2021 & official release of the Anura3D_2021 open-source** (125 attendees)
 * 9-10 September 2019 - [**12th Annual Material Point Method Workshop and Training Course**](http://www.mpmworkshop.com/previous-events.html), Virginia Tech, Blacksburg, VA, US (23 attendees)
 * 25 May 2019 - **Anura3D Training Course**, Tongji University, Shanghai, China 
