@@ -16,8 +16,8 @@
 * [Frequent Q&A](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Frequent-Q&A)
 
 ## [News and Events](https://github.com/Anura3D/Anura3D_OpenSource/wiki/News-and-Events)
-* [13-14 September 2023 - **Material Point Method Workshop**](https://www.mpmworkshop.com/)
 * [30 June 2023 - **Online Workshop & Official Release**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2023-&-official-release)
+* [13-14 September 2023 - **Material Point Method Workshop**](https://www.mpmworkshop.com/)
 
 ## [Get In touch](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Get-In-Touch)
 
