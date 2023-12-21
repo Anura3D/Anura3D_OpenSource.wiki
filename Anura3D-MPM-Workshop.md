@@ -3,8 +3,11 @@
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
 
-## **Event**
-We are happy to announce that the Anura3D Community is organizing an in-person workshop in **January 30-31, 2025,** in the beautiful city of Barcelona! 
+## **Anura3D MPM Workshop**
+**Barcelona, Spain - January 30-31, 2025**
+
+We are happy to announce that the Anura3D Community is organizing an in-person workshop! 
+
 It will include **hands-on workshops for new users and developers**, and many more!
 
 ## **Objectives**
