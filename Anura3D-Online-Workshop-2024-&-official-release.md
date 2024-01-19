@@ -4,7 +4,7 @@
 
 
 ## **Event**
-We are happy to announce that the 2024 Anura3D Online Workshop on June 28th
+We are happy to announce that the **2024 Anura3D Online Workshop and New Software Release** will be on June 28th
 
 The workshop will include:
 * Presentations from Anura3D users (external to the Anura3D MPM Research Community)
