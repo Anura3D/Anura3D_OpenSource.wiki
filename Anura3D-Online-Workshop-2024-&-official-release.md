@@ -13,7 +13,8 @@ The workshop will include:
 
 ## **FREE Registration** [here](https://unipd.zoom.us/webinar/register/WN_SxDzy5FKRqC69sOOz2ykIg)
 
-## **Program TBD** potentially between 11:30 and 17:00 CEST (GMT + 2h)
+## **Program TBD**
+Potentially between 11:30 and 17:00 CEST (GMT + 2h)
 	
 ## **Organizing committee**
 Francesca Ceccato, Alba Yerro, Gaia Di Carluccio, Pietro Marveggio, Alexander Chmelnizkij, John Murphy, Luis E. Zambrano-Cruzatty, Kaleigh Yost, Abdelrahman Alsardi, Mateu Maglia
