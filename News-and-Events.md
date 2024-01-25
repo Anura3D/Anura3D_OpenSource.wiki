@@ -4,7 +4,7 @@
 
 
 ## **Upcoming events**
-* 28 June 2024 - [**Anura3D Online Workshop 2024 & official release of the Anura3D_2023 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2024-&-official-release)
+* 28 June 2024 - [**Anura3D Online Workshop 2024 & official release of the Anura3D_2024 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2024-&-official-release)
 * 30-31 January 2025 - [**in-person** **Anura3D MPM Workshop**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-MPM-Workshop), Universitat Politecnica de Cataluna (UPC), Barcelona, Spain
 
 ## **Past events**
