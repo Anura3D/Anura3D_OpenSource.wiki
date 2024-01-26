@@ -20,7 +20,7 @@ To participate in the workshop, you must register for free at the following link
 [https://unipd.zoom.us/webinar/register/WN_D0utfmnuRZaLMrMUMNadiQ](https://unipd.zoom.us/webinar/register/WN_D0utfmnuRZaLMrMUMNadiQ)
 
 
-## **Tentative Program** 
+## **Program** 
  **13:30-13:45 CEST (GMT + 2h)**	
 > _**Opening and introduction to the Anura3D MPM Research Community**_ 
 
