@@ -33,7 +33,7 @@
 * [Jonathan Nuttall](https://www.deltares.nl/en/experts/jonathan-nuttall-2/), Senior Researcher and Consultant, Deltares
 * [Pietro Marveggio](https://www.researchgate.net/profile/Pietro-Marveggio), PostDoc Researcher, Politecnico di Milano
 * [Grace Roberts](https://www.linkedin.com/in/gemsroberts/?originalSubdomain=uk), PhD student, University of Cambridge
-* [Kaleigh Yost](https://www.linkedin.com/in/kaleighmyost/), PhD student, Virginia Tech
+* [Kaleigh Yost](https://www.linkedin.com/in/kaleighmyost/), Assistant Professor, Pennsylvania State University
 * [Luis Zambrano-Cruzatty](https://civil.umaine.edu/faculty/luis-zambrano-cruzatty/), Assistant Professor, University of 
 Maine
 
