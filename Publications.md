@@ -2,6 +2,9 @@
 <p align="center">
 <img width="300" src="https://github.com/Anura3D/Anura3D_OpenSource/blob/main/images/logo.png"> 
 
+## **2024**
+> KM Yost, A Yerro, E Martin, and RA Green (2024) [A cone penetration test database for multiple thin-layer correction procedure development](https://doi.org/10.1177/87552930231217002) Earthquake Spectra 40 (1), 803-827. 
+
 ## **2023**
 
 > A Alsardi, A Yerro (2023) [_Coseismic site response and slope instability using periodic boundary conditions in the material point method_](https://www.sciencedirect.com/science/article/pii/S1674775522002141) Journal of Rock Mechanics and Geotechnical Engineering 15 (3), 641-658
