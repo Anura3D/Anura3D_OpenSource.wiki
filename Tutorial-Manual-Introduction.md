@@ -5,7 +5,7 @@ MPM is a point-based numerical method capable of modelling large deformations, w
 
 <figure style="text-align: center;" id="figure1">
     <img src="figures/introduction/dike_failure.png" style="width: 300px;" alt="Figure">
-    <figcaption class="caption">Test</figcaption>
+    <figcaption class="caption"></figcaption>
 </figure>
 
 <figure style="text-align: center;">
