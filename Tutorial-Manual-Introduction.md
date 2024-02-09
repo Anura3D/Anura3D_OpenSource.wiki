@@ -3,8 +3,18 @@ Interactions between soil, water, and structures play an important role in geote
 
 MPM is a point-based numerical method capable of modelling large deformations, which has been extended and implemented in the Anura3D software to cope with advanced soil-water-structure interaction problems. This tutorial manual provides instructions on how to perform numerical simulations with Anura3D. More detailed information on the material point method and its applications is given by [Fern et al. (2019)](https://www.taylorfrancis.com/books/mono/10.1201/9780429028090/material-point-method-geotechnical-engineering-james-fern-alexander-rohe-kenichi-soga-eduardo-alonso). A [list of publications](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Publications) and the [Anura3D Scientific Manual](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/ScientificManual_2022.pdf) are also good references available on the [Anura3D website](https://github.com/Anura3D/Anura3D_OpenSource).
 
-![dike_failure](https://github.com/Anura3D/Anura3D_OpenSource/assets/60791434/b1ccd84f-c164-45af-97a7-cc9e3981e81f)
-![internal_erosion](https://github.com/Anura3D/Anura3D_OpenSource/assets/60791434/20efda16-c1c4-4d09-8983-9f59053b448c)
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/introduction/dike_failure.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+<figure style="text-align: center;">
+    <img src="figures/introduction/internal_erosion.jpg" style="width: 300px;" alt="Figure">
+    <figcaption></figcaption>
+</figure>
+
+<!-- ![dike_failure](https://github.com/Anura3D/Anura3D_OpenSource/assets/60791434/b1ccd84f-c164-45af-97a7-cc9e3981e81f)
+![internal_erosion](https://github.com/Anura3D/Anura3D_OpenSource/assets/60791434/20efda16-c1c4-4d09-8983-9f59053b448c) -->
 
 ## 1.2 Anura3D MPM Research Community
 The Anura3D Software is being developed by the [Anura3D MPM Research Community](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Community-and-Members). In this international collaboration the complementary expertise of different groups that carry out research on numerical modelling of large deformations and soil--water--structure interaction is brought together. For more information visit the [Anura3D website](https://github.com/Anura3D/Anura3D_OpenSource).
