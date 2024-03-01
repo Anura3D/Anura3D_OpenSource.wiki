@@ -16,4 +16,5 @@ In this tutorial manual, we will use GiD as the pre-processor and ParaView as th
     <img src="figures/get_started/structure.png" style="width: 300px;" alt="Figure">
     <figcaption class="caption"></figcaption>
 </figure>
+
 **Figure 2.1**: List of features available in Anura3D 2023
