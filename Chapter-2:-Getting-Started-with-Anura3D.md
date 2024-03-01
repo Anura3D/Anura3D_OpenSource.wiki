@@ -24,9 +24,11 @@ In this tutorial manual, we will use GiD as the pre-processor and ParaView as th
 Anura3D requires two input files – the GOM file and the CPS file. Both files can be generated with the GiD pre-processing software (the installation instructions of GiD are given in Section 2.4). Both files are text files (ASCII), which can be modified manually by opening them in a text editor and changing the text. This is typically done for parametric analyses for which the value of a specific parameter is changed. Users could eventually create their own GOM and CPS files with alternative pre-processors (different than GiD) if desired.
 
 **Definition of problem: GOM file**
+
 The GOM file describes the geometry of the problem, the material data sets, initial and boundary conditions, loading conditions, excavation phases, contact properties, number of material points, and computational mesh. When a model is created, GiD writes this information into the GOM file.
 
 **Definition of calculation data: CPS file**
+
 The CPS file describes the calculation data such as the computation method, calculation time step data, gravity data, load multipliers, quasi-static convergence, damping, strain smoothing,output data, etc. Unlike the GOM file, a CPS file is required for each calculations phase. GiD is used to define the initial CPS file required to initiate the calculation (i.e., CPS_001 file), whilst the subsequent CPS files are generated at the end of each calculation phase. Additionally, Anura3D utilizes the UMAT format
 
 ### 2.1.2 Performing calculation
@@ -36,6 +38,7 @@ Anura3D is a stand-alone programme which can be executed from the Windows comman
 Anura3D creates results by writing several output files (Figure 2.1). These files have to be treated differently depending on the file type.
 
 **VTK files**
+
 Anura3D stores most of the output information in a set of files with VTK extension. The ParaView post-processing software is recommended to visualise the results stored in those output files (the installation instructions of GiD are given in Section 2.5). There are four different types of VTK files depending on the type of data stored in them, and are as follows.
 
 * projectname_MeshData_SSSTTTTTT.VTK
@@ -65,3 +68,50 @@ mean and deviatoric stress, etc.
 
 **Figure 2.3**: Components of the stress tensor in 2D and 3D in Paraview.
 
+**Other output files**
+
+Any text editor or spreadsheet software can be used to visualise the other output files such as the *.PAR and *.ENG files. The PAR file stores data from a given material point, which has to be specified in the CPS file, `$$OUTPUT_MATERIAL_POINTS`. The ENG files gives the values of kinetic energy, internal work of the system, and time step information. Chapter 3.5 explains how to create and read text output files.
+
+## 2.2 Downloading Anura3D source code
+The Anura3D source code is stored in the Anura3D GitHub repository in the [src folder](https://github.com/Anura3D/Anura3D_OpenSource/tree/main/src). You can visualize the files by clicking on each file in the src folder. You can download all the files by clicking on "Code" and then select "Download ZIP". We recommend that external users and developers fork the code. Information on how to fork a repository in GitHub can be found [here](https://docs.github.com/en/enterprise-cloud@latest/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo).
+
+## 2.3 Compiling Anura3D
+Before performing any simulation with Anura3D, you must compile the code and create an executable file.
+
+### 2.3.1 Prerequisites
+Anura3D is written in Fortran language and requires a text editor and a compiler to visualize the code and create the executable. The current version (Anura3D 2023) is supported only on Windows operating systems and requires Visual Studio (VS) and a Fortran Compiler, distributed in the oneAPI package (Base + HPC Toolkits). Since VS is a dependency for the oneAPI software, not all combinations of VS and oneAPI are compatible. Check the compatibility requirements using [this link](https://www.intel.com/content/www/us/en/developer/articles/reference-implementation/intel-compilers-compatibility-with-microsoft-visual-studio-and-xcode.html). Make sure to include the Intel oneAPI Math Kernel Library (oneMKL) during the installation of the Intel oneAPI Base Toolkit.
+
+The [VS Community version 2022](https://visualstudio.microsoft.com/vs/community/) is recommended and is freely distributed. The [VS Community version 2019](https://visualstudio.microsoft.com/vs/older-downloads/) is also compatible. Similarly, the [oneAPI](https://www.intel.com/content/www/us/en/developer/tools/oneapi/toolkits.html#base-kit) is suggested. Intel offers academic licenses, provided an active _.edu_ email address. 
+
+The following steps are recommended for the successful installation of VS and oneAPI.
+1. Check that the minimum hardware requirements for VS and oneAPI are fulfilled.
+1. Download and install VS first.
+1. When installing VS, the user is prompt to select custom workloads. Select _"Desktop development with C++"_ as shown in Figure 2.4.
+1. For different versions of VS the corresponding C++ components must be installed. Consult [this site's](https://www.intel.com/content/www/us/en/developer/tools/oneapi/commercial-base-hpc.html) information to get help.
+1. Continue with the installation process following the instructions provided in the VS installer.
+1. Download and execute the installation file for the oneAPI (base and high performance computing toolkit). Check that oneAPI is compatible with the previously installed VS version.
+1. Depending on the oneAPI version, the installation manager will indicate if VS was installed successfully. If that is not the case, instructions are provided by the oneAPI installation manager.
+1. In the case that VS was installed successfully, proceed to install oneAPI following the instructions on the screen.
+1. Once the installation is completed, open a new project in VS as shown in Figure 2.5.
+1. If _Fortran_ appears under the _All languages_ drop-down list as it is shown in Figure 2.6, the installation of VS and oneAPI is successful, and they are integrated correctly.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/Visual_install_1.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.4**: Visual Studio installer - Workload tab.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/Visual_open_1.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.5**: Visual Studio 2022: Creating a new project.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/Visual_open_2.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.6**: If Visual Studio 2022 and oneAPI are integrated correctly, Fortran should be available in the dropdown menu.
