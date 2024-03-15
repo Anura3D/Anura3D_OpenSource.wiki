@@ -115,3 +115,39 @@ The following steps are recommended for the successful installation of VS and on
 </figure>
 
 **Figure 2.6**: If Visual Studio 2022 and oneAPI are integrated correctly, Fortran should be available in the dropdown menu.
+
+### 2.3.2 Compiling Anura3D
+
+Once the installation of VS and oneAPI is completed, the Anura3D code can be compiled. The following steps show how to build the code together with the included constitutive models.
+1. Navigate the code folder to the ".../Anura3D/VS" folder.
+1. Find and double click on the Anura3D.sln file.
+1. VS should initialize. If the screen observed in Figure 2.7 doesn’t automatically appear, open the Anura3D.for file from the Solution Explorer window. Select "Release" from the solution configurations dropdown menu.
+1. Click on the Build menu (Figure 2.7).
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/Anura3D_code.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.7**: Anura3D code in Visual Basic 2022.
+
+1. Click on Build Solution (Figure 2.8). This will compile the Anura3D executable together with the constitutive models (DLL files).
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/Compile_Anura3D.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.8**: The code will be compiled after clicking on Build Solution.
+
+1. If the compilation is completed successfully, the executable is stored in the ".../Anura3D/VS/Release" folder.
+1. The constitutive models’ DLL files can be found in the ".../Anura3D/VS/Release/SoilModels"
+folder.
+1. For troubleshooting look at the error messages shown in the Error List (select View/Error List from the top menu) or the Output window as it is shown in Figure 2.9 and direct your questions to the forum at www.Anura3D.com specifying your VS and oneAPI versions with the error message displayed a the Error List or Output window.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/Visual_Error.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.9**: Error List window in Visual Studio Community 2022.
