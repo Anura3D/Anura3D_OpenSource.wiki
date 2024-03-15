@@ -158,6 +158,13 @@ GiD is a licensed software with free one-month license for first-time user, and 
 
 1. Download the installation files (i.e. v16) at https://www.gidsimulation.com/gid-for-science/downloads/
 1. Check the version number and operating system, and click on the "Download" button as shown in Figure 2.10.
+1. Start the installation and follow the on-screen instructions.
+1. Obtain the one-month free license at: http://www.gidhome.com/purchase/passwords
+1. Select the version number, license type, and time period as shown in Figure 2.11.
+1. Follow the instructions on the website and provide the required information. A one-month free password will directly be provided (at the bottom of the website).
+1. Enter the password in the "Enter password window" in GiD as shown in Figure 2.12, or navigate to Help/Register GiD/Local/Enter Password in the menu.
+
+The Anura3D 2023 problemtype is meant to be used with GiD v16.0. GiD community and Anura3D MPM Research Community do not support the use of different versions.
 
 <figure style="text-align: center;" id="figure1">
     <img src="figures/get_started/gid_installation.png" style="width: 100px;" alt="Figure">
@@ -165,9 +172,6 @@ GiD is a licensed software with free one-month license for first-time user, and 
 </figure>
 
 **Figure 2.10**: Download GiD v16 installation files.
-2. Start the installation and follow the on-screen instructions.
-1. Obtain the one-month free license at: http://www.gidhome.com/purchase/passwords
-1. Select the version number, license type, and time period as shown in Figure 2.11.
 
 <figure style="text-align: center;" id="figure1">
     <img src="figures/get_started/gid_password.png" style="width: 100px;" alt="Figure">
@@ -176,9 +180,6 @@ GiD is a licensed software with free one-month license for first-time user, and 
 
 **Figure 2.11**: Obtain one-month free password for GiD.
 
-1. Follow the instructions on the website and provide the required information. A one-month free password will directly be provided (at the bottom of the website).
-1. Enter the password in the "Enter password window" in GiD as shown in Figure 2.12, or navigate to Help/Register GiD/Local/Enter Password in the menu.
-
 <figure style="text-align: center;" id="figure1">
     <img src="figures/get_started/gid_enterpassword.png" style="width: 100px;" alt="Figure">
     <figcaption class="caption"></figcaption>
@@ -186,4 +187,74 @@ GiD is a licensed software with free one-month license for first-time user, and 
 
 **Figure 2.12**: Enter password in GiD.
 
-The Anura3D 2023 problemtype is meant to be used with GiD v16.0. GiD community and Anura3D MPM Research Community do not support the use of different versions.
+## 2.4.2 The Anura3D 2023 problemtype
+The Anura3D 2023 "problemtype" folder is needed to use the Anura3D Software features in the GID pre-processor (more in section 2.1). The folder is partially pre-assembled and distributed with the Anura3D code. The "problemtype" folder must have the structure shown in Figure 2.13 to be completely functional, which includes the executable and other dependencies.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/Proble_type_structure.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.13**: "Problemtype" folder structure. The green files represent the path where the Anura3D_2023.exe and the constitutive models *.DLL files must be pasted.
+
+To complete the assembling of the problemtype file and ensure its functionality proceed with the following steps:
+1. Copy the executable file from ".../Anura3D/VS/Release/" to "...Anura3D_2023.gid/exec/".
+1. Copy the DLL files in "...Anura3D_2023.gid/DLL/" to "...Anura3D_2023.gid/dll/".
+1. Finally, copy the Anura3D 2023 "problemtype" into the GiD installation directory as show in Figure 2.14.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/problemtype.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.14**: Copy Anura3D 2023 problemtype into GiD installation directory.
+
+# 2.5 Installation of Paraview (post-processor)
+ParaView is an open-source software under a permissive BSD license and is, thus, free to use with Anura3D. The original ParaView software will be used without any modifications of its source code. The following steps have to be performed to install ParaView.
+1. Download the installation files of the latest supported ParaView version (i.e. v5.11) at: http://www.paraview.org/download
+1. Select the version number, download type and operating system, and click on the <Download> button as shown in Figure 2.15.
+1. Start the installation executable and follow the on-screen installation instructions.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/paraview_installation.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.15**: Download ParaView v5.11 installation files.
+
+After installation ParaView is ready for use to post-process Anura3D calculation results.
+
+**Important note for the first time use of ParaView**
+If you use ParaView for the first time after installation, the following changes are recommended
+to secure an improved visualisation of the results.
+
+1. In the ParaView main menu, choose <Edit> <Settings...> as indicated in Figure 2.16 and the "Settings" dialogue box will open.
+1. Select the tab "Color Palette" as indicated in Figure 2.17
+1. Click on <Select palette to load...> drop down menu and select the option <White Background>
+as shown in Figure 2.17.
+1. The colours should be updated. Click on <OK> to save the changes.
+1. Choose <View> from the menu and select the options of the drop down menu as indicated in Figure 2.18.
+
+These are one-time actions and the choices will be stored as default for any further use of ParaView.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/paraview_settings.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.16**: Change settings in ParaView.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/paraview_colorpalette.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.17**: Change of "Color Palette" in ParaView.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/paraview_viewmenu.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.18**: Select "View" options in ParaView.
+
