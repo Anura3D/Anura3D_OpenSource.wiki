@@ -123,6 +123,11 @@ Once the installation of VS and oneAPI is completed, the Anura3D code can be com
 1. Find and double click on the Anura3D.sln file.
 1. VS should initialize. If the screen observed in Figure 2.7 doesn’t automatically appear, open the Anura3D.for file from the Solution Explorer window. Select "Release" from the solution configurations dropdown menu.
 1. Click on the Build menu (Figure 2.7).
+1. Click on Build Solution (Figure 2.8). This will compile the Anura3D executable together with the constitutive models (DLL files).
+1. If the compilation is completed successfully, the executable is stored in the ".../Anura3D/VS/Release" folder.
+1. The constitutive models’ DLL files can be found in the ".../Anura3D/VS/Release/SoilModels"
+folder.
+1. For troubleshooting look at the error messages shown in the Error List (select View/Error List from the top menu) or the Output window as it is shown in Figure 2.9 and direct your questions to the forum at www.Anura3D.com specifying your VS and oneAPI versions with the error message displayed a the Error List or Output window.
 
 <figure style="text-align: center;" id="figure1">
     <img src="figures/get_started/Anura3D_code.png" style="width: 300px;" alt="Figure">
@@ -131,8 +136,6 @@ Once the installation of VS and oneAPI is completed, the Anura3D code can be com
 
 **Figure 2.7**: Anura3D code in Visual Basic 2022.
 
-1. Click on Build Solution (Figure 2.8). This will compile the Anura3D executable together with the constitutive models (DLL files).
-
 <figure style="text-align: center;" id="figure1">
     <img src="figures/get_started/Compile_Anura3D.png" style="width: 300px;" alt="Figure">
     <figcaption class="caption"></figcaption>
@@ -140,14 +143,47 @@ Once the installation of VS and oneAPI is completed, the Anura3D code can be com
 
 **Figure 2.8**: The code will be compiled after clicking on Build Solution.
 
-1. If the compilation is completed successfully, the executable is stored in the ".../Anura3D/VS/Release" folder.
-1. The constitutive models’ DLL files can be found in the ".../Anura3D/VS/Release/SoilModels"
-folder.
-1. For troubleshooting look at the error messages shown in the Error List (select View/Error List from the top menu) or the Output window as it is shown in Figure 2.9 and direct your questions to the forum at www.Anura3D.com specifying your VS and oneAPI versions with the error message displayed a the Error List or Output window.
-
 <figure style="text-align: center;" id="figure1">
     <img src="figures/get_started/Visual_Error.png" style="width: 300px;" alt="Figure">
     <figcaption class="caption"></figcaption>
 </figure>
 
 **Figure 2.9**: Error List window in Visual Studio Community 2022.
+
+## 2.4 Installation of GiD (pre-processor)
+
+GiD is a licensed software with free one-month license for first-time user, and can be renewed for free up to three times. The installation process is as follows.
+
+## 2.4.1 Installation instructions
+
+1. Download the installation files (i.e. v16) at https://www.gidsimulation.com/gid-for-science/downloads/
+1. Check the version number and operating system, and click on the "Download" button as shown in Figure 2.10.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/gid_installation.png" style="width: 100px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.10**: Download GiD v16 installation files.
+2. Start the installation and follow the on-screen instructions.
+1. Obtain the one-month free license at: http://www.gidhome.com/purchase/passwords
+1. Select the version number, license type, and time period as shown in Figure 2.11.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/gid_password.png" style="width: 100px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.11**: Obtain one-month free password for GiD.
+
+1. Follow the instructions on the website and provide the required information. A one-month free password will directly be provided (at the bottom of the website).
+1. Enter the password in the "Enter password window" in GiD as shown in Figure 2.12, or navigate to Help/Register GiD/Local/Enter Password in the menu.
+
+<figure style="text-align: center;" id="figure1">
+    <img src="figures/get_started/gid_enterpassword.png" style="width: 100px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
+
+**Figure 2.12**: Enter password in GiD.
+
+The Anura3D 2023 problemtype is meant to be used with GiD v16.0. GiD community and Anura3D MPM Research Community do not support the use of different versions.
