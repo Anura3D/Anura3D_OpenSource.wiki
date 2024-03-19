@@ -17,5 +17,4 @@ It will include **hands-on workshops for new users and developers**, and many mo
 * Attract new developers by teaching how to use the Anura3D code
 * Provide a platform to present advanced applications and new developments
 
-## **What is coming next?**
-More information will be available soon regarding abstract submission, registration, training sessions...
+## **More information and abstract submission** [**HERE**](https://anura3dworkshop2025.cimne.com/)
