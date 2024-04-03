@@ -1,8 +1,8 @@
 _Authors: Veronica Girardi; Gaia Di Carluccio; Francesca Ceccato; Alba Yerro_
 
 In this tutorial, two typical macro-instabilities of water retaining geostructures are simulated with the two-phase formulation for unsaturated soils of Anura3D.
-The first mechanism, reported in Figure \ref{fig:unsatslope_dimensions}(a), is induced by a rapid draw-down, controlled by a transient total hydraulic head condition applied on the slope boundary.
-The second mechanism, reported in Figure \ref{fig:unsatslope_dimensions}(b), is triggered by a combination of high saturation of the slope body with an intense rainfall. In this case, rainfall and potential seepage face boundary conditions are applied on the slope.
+The first mechanism, reported in Figure 1(a), is induced by a rapid draw-down, controlled by a transient total hydraulic head condition applied on the slope boundary.
+The second mechanism, reported in Figure 1(b), is triggered by a combination of high saturation of the slope body with an intense rainfall. In this case, rainfall and potential seepage face boundary conditions are applied on the slope.
 
 Both cases are simulated in 2D-plane strain conditions. 
 The $K_0$-procedure is used to expedite convergence during the first load step, where gravity is applied and quasi-static conditions considered. 
@@ -22,75 +22,77 @@ This tutorial demonstrates the use of
 * Stress initialization by mean of an external text file.
 
 
+<figure style="text-align: center;" id="fig:unsatslope_dimensions">
+    <img src="figures/unsat_slopes/UnsatSlopesGeometry.png" style="width: 300px;" alt="Figure">
+    <figcaption class="caption"></figcaption>
+</figure>
 
-\begin{figure} [h]
-	\centering
-	\includegraphics[width=\textwidth]{figures/unsat_slopes/UnsatSlopesGeometry.pdf}
-	\caption{Problem definition for failure of unsaturated slopes. Two mechanisms are analysed: an instability induced by rapid draw-down (a) and one triggered by the combination of high saturation and rainfall (b).}
-	\label{fig:unsatslope_dimensions}
-\end{figure}
+**Figure 12.1**: Problem definition for failure of unsaturated slopes. Two mechanisms are analysed: an instability induced by rapid draw-down (a) and one triggered by the combination of high saturation and rainfall (b).
+
 
 ## Problem definition
-\label{chp:unsatslope_problemdescription}
 
-The slope geometry and the dimensions of the problem are given in Figure \ref{fig:unsatslope_dimensions}. The soil is modelled with the Mohr-Coulomb model and a linear SWRC with the properties given in Table \ref{tab:unsatslope_materialparameters}. 
+The slope geometry and the dimensions of the problem are given in Figure \ref{fig:unsatslope_dimensions}. The soil is modelled with the Mohr-Coulomb model and a linear SWRC with the properties given in Table \ref{tab:unsatslope_materialparameters}.
+
 <table>
-<caption>List of features available in </caption>
-<thead>
-<tr class="header">
-<th style="text-align: left;"><strong>Name of the feature</strong></th>
-<th style="text-align: center;"><strong>Under development</strong></th>
-<th style="text-align: center;"><strong>Tested</strong></th>
-</tr>
-</thead>
+<caption>Material parameters </caption>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>Geometrical
-dimensions</strong></td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;"></td>
+<td style="text-align: left;"><strong>Material type</strong></td>
+<td style="text-align: center;"> unsaturated material - 2-phase with suction effects</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;">2D - plane strain</td>
-<td style="text-align: center;"></td>
-<td style="text-align: center;">X</td>
+<td style="text-align: left;"><strong>initial porosity [-]</strong></td>
+<td style="text-align: center;"> 0.4</td>
 </tr>
-\begin{table} [h]
-	\centering
-	\caption{Material parameters of the soil.}
-	\label{tab:unsatslope_materialparameters}
-	\begin{tabular}{|c|c|}
-		\hline
-		\rowcolor[HTML]{C0C0C0} 
-		\textbf{material} &  \textbf{soil} \\
-		\hline
-		material type & unsaturated material - 2-phase with suction effects \\
-		\hline
-		initial porosity [$-$] & 0.4 \\
-		density solid [kg/$\text{m}^3$]  & 2650 \\
-		density liquid [kg/$\text{m}^3$]  & 1000 \\
-		intrinsic permeability liquid [$m^2$] & 6e-12 \\
-		Bulk modulus liquid [$kPa$] & 60000\\
-		dynamic viscosity liquid [$kPa \cdot s$] & 1e-6 \\
-		$K_0$- value [-] & 0.5 \\
-		\hline
-		material model solid  & Mohr-Coulomb \\
-		\hline
-		effective Poisson ratio [$-$] & 0.3 \\
-		effective Young modulus [$kPa$]  & 30000 \\		
-		effective cohesion [$kPa$] & 1 \\
-		effective friction angle [$^{\circ}$]  & 27 \\
-		dilatancy angle [$^{\circ}$] & 0.0 \\
-		tensile strength [$kPa$] & 0.0 \\
-		\hline
-		liquid retention curve & linear \\
-		\hline
-		linear coefficient [1/kPa] & 4e-4\\
-		\hline
-		hydraulic conductivity curve & constant\\
-		\hline
-	\end{tabular}\\
-\end{table}
+<td style="text-align: left;"><strong>density solid [kg/m^3]</strong></td>
+<td style="text-align: center;"> 2650</td>
+</tr>
+<td style="text-align: left;"><strong>density liquid [kg/m^3]  </strong></td>
+<td style="text-align: center;"> 1000 </td>
+</tr>
+	<td style="text-align: left;"><strong>intrinsic permeability liquid [m^2] </strong></td>
+     <td style="text-align: center;"> 6e-12 </td>
+</tr>
+	<td style="text-align: left;"><strong>Bulk modulus liquid [kPa] </strong></td>
+	<td style="text-align: center;"> 60000</td>
+</tr>
+	<td style="text-align: left;"><strong>dynamic viscosity liquid [kPa s] </strong></td>
+	<td style="text-align: center;"> 1e-6 </td>
+</tr>
+	<td style="text-align: left;"><strong>K_0- value [-] </strong></td>
+	<td style="text-align: center;"> 0.5 </td>
+</tr>
+	<td style="text-align: left;"><strong>material model solid  </strong></td>
+	<td style="text-align: center;">  Mohr-Coulomb
+</tr>
+	<td style="text-align: left;"><strong> effective Poisson ratio [-] </strong></td>
+	<td style="text-align: center;">  0.3 </td>
+</tr>
+	<td style="text-align: left;"><strong>effective Young modulus [kPa]  </strong></td>
+	<td style="text-align: center;">  30000 </td>
+</tr>
+	<td style="text-align: left;"><strong>effective cohesion [kPa] </strong></td>
+	<td style="text-align: center;">  1 </td>
+</tr>
+	<td style="text-align: left;"><strong>effective friction angle [deg]  </strong></td>
+	<td style="text-align: center;">27 </td>
+</tr>
+	<td style="text-align: left;"><strong>dilatancy angle [deg] </strong></td>
+	<td style="text-align: center;">  0.0 </td>
+</tr>
+	<td style="text-align: left;"><strong>tensile strength [kPa] </strong></td>
+	<td style="text-align: center;">  0.0 </td>
+</tr>
+	<td style="text-align: left;"><strong>liquid retention curve </strong></td>
+	<td style="text-align: center;">  linear </td>
+</tr>
+	<td style="text-align: left;"><strong>linear coefficient [1/kPa] </strong></td>
+	<td style="text-align: center;">  4e-4 </td>
+</tr>
+	<td style="text-align: left;"><strong>hydraulic conductivity curve </strong></td>
+	<td style="text-align: center;">  constant </td>
+</tr>	
+
 
 %========================================================================================================
 \section{Rapid Drawdown}
