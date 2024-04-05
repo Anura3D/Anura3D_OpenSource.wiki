@@ -34,64 +34,26 @@ This tutorial demonstrates the use of
 
 The slope geometry and the dimensions of the problem are given in Figure \ref{fig:unsatslope_dimensions}. The soil is modelled with the Mohr-Coulomb model and a linear SWRC with the properties given in Table \ref{tab:unsatslope_materialparameters}.
 
-<table>
-<caption>Material parameters </caption>
-<tbody>
-<tr class="odd">
-<td style="text-align: left;"><strong>Material type</strong></td>
-<td style="text-align: center;"> unsaturated material - 2-phase with suction effects</td>
-</tr>
-<td style="text-align: left;"><strong>initial porosity [-]</strong></td>
-<td style="text-align: center;"> 0.4</td>
-</tr>
-<td style="text-align: left;"><strong>density solid [kg/m^3]</strong></td>
-<td style="text-align: center;"> 2650</td>
-</tr>
-<td style="text-align: left;"><strong>density liquid [kg/m^3]  </strong></td>
-<td style="text-align: center;"> 1000 </td>
-</tr>
-	<td style="text-align: left;"><strong>intrinsic permeability liquid [m^2] </strong></td>
-     <td style="text-align: center;"> 6e-12 </td>
-</tr>
-	<td style="text-align: left;"><strong>Bulk modulus liquid [kPa] </strong></td>
-	<td style="text-align: center;"> 60000</td>
-</tr>
-	<td style="text-align: left;"><strong>dynamic viscosity liquid [kPa s] </strong></td>
-	<td style="text-align: center;"> 1e-6 </td>
-</tr>
-	<td style="text-align: left;"><strong>K_0- value [-] </strong></td>
-	<td style="text-align: center;"> 0.5 </td>
-</tr>
-	<td style="text-align: left;"><strong>material model solid  </strong></td>
-	<td style="text-align: center;">  Mohr-Coulomb
-</tr>
-	<td style="text-align: left;"><strong> effective Poisson ratio [-] </strong></td>
-	<td style="text-align: center;">  0.3 </td>
-</tr>
-	<td style="text-align: left;"><strong>effective Young modulus [kPa]  </strong></td>
-	<td style="text-align: center;">  30000 </td>
-</tr>
-	<td style="text-align: left;"><strong>effective cohesion [kPa] </strong></td>
-	<td style="text-align: center;">  1 </td>
-</tr>
-	<td style="text-align: left;"><strong>effective friction angle [deg]  </strong></td>
-	<td style="text-align: center;">27 </td>
-</tr>
-	<td style="text-align: left;"><strong>dilatancy angle [deg] </strong></td>
-	<td style="text-align: center;">  0.0 </td>
-</tr>
-	<td style="text-align: left;"><strong>tensile strength [kPa] </strong></td>
-	<td style="text-align: center;">  0.0 </td>
-</tr>
-	<td style="text-align: left;"><strong>liquid retention curve </strong></td>
-	<td style="text-align: center;">  linear </td>
-</tr>
-	<td style="text-align: left;"><strong>linear coefficient [1/kPa] </strong></td>
-	<td style="text-align: center;">  4e-4 </td>
-</tr>
-	<td style="text-align: left;"><strong>hydraulic conductivity curve </strong></td>
-	<td style="text-align: center;">  constant </td>
-</tr>	
+| Material type                       | unsaturated material - 2-phase with suction effects |
+| ----------------------------------- | --------------------------------------------------- |
+| initial porosity [-]                | 0.4                                                 |
+| density solid [kg/m^3]              | 2650                                                |
+| density liquid [kg/m^3]             | 1000                                                |
+| intrinsic permeability liquid [m^2] | 6e-12                                               |
+| Bulk modulus liquid [kPa]           | 60000                                               |
+| dynamic viscosity liquid [kPa s]    | 1e-6                                                |
+| K_0- value [-]                      | 0.5                                                 |
+| material model solid                | Mohr-Coulomb                                        |
+| effective Poisson ratio [-]         | 0.3                                                 |
+| effective Young modulus [kPa]       | 30000                                               |
+| effective cohesion [kPa]            | 1                                                   |
+| effective friction angle [deg]      | 27                                                  |
+| dilatancy angle [deg]               | 0.0                                                 |
+| tensile strength [kPa]              | 0.0                                                 |
+| liquid retention curve              | linear                                              |
+| linear coefficient [1/kPa]          | 4e-4                                                |
+| hydraulic conductivity curve        | constant                                            |
+	
 
 
 %========================================================================================================
