@@ -20,7 +20,7 @@ The workshop will include:
 **11:45-13:00 CEST (GMT + 2h)**	(Chairs: Pietro Marveggio, Francesca Ceccato)
 > _Dry and Saturated Granular Mass Impact on Rigid Obstacles: Insights from MPM Analyses_ (Matteo Zerbi, Pietro Marveggio, Claudio di Prisco, Polytechnic University of Milan, Italy)
 
-> _Possible remediation of impact-loading debris avalanches via fine long rooted grass_ (Sabatino Cuomo, Angela di Perna, Mario Martinelli, University of Salerno, Italy, Deltares, The Netherlands)
+> _Possible remediation of impact-loading debris avalanches via fine long rooted grass_ (Sabatino Cuomo, Angela di Perna, Mario Martinelli, University of Salerno, Italy and Deltares, The Netherlands)
 
 > _Three-Dimensional Material Point Analysis of the Guanghua Landslide Constrained by the Geomorphological Effect_ (Yi-Pin Peng, Kuo-Hsin Yang, Wei-Lin Lee, National Taiwan University, Taiwan)
 
@@ -47,14 +47,14 @@ The workshop will include:
  **15:30-15:45 CEST (GMT + 2h)** - Break
 
  **15:45 - 16:30 CEST (GMT + 2h)** (Chairs: Gaia Di Carluccio, Abdelrahman Alsardi)
-> _Impact of debris flow on a rigid barrier: validation and parametric analyses_ (Maria Mandalari, Marilene Pisano, Giuseppe Cardile, Francesca Ceccato, Mediterranea University of Reggio Calabria, University of Padua, Italy)
+> _Impact of debris flow on a rigid barrier: validation and parametric analyses_ (Maria Mandalari, Marilene Pisano, Giuseppe Cardile, Francesca Ceccato, Mediterranea University of Reggio Calabria and University of Padua, Italy)
 
 > _Two-way soil-thin rigid body interaction simulations using Anura 3D_ (Luis Zambrano-Cruzatty, Anthony Flores, University of Maine, US)
 
 > _Undrained constant volume rheometer tests in MPM:  a multi-phase/multi-regime model_ (Pietro Marveggio, Polytechnic University of Milan, Italy)
 
 **16:30 - 16:45 CEST (GMT + 2h)**  
->_**Final discussion and Closure**_ (Gaia Di Carluccio, Kaleigh Yost, Polytechnic University of Catalonia, Spain, Pennsylvania State University, US) 
+>_**Final discussion and Closure**_ (Gaia Di Carluccio, Kaleigh Yost, Polytechnic University of Catalonia, Spain and Pennsylvania State University, US) 
 
 ## **Organizing committee**
 Francesca Ceccato, Alba Yerro, Gaia Di Carluccio, Pietro Marveggio, Alexander Chmelnizkij, John Murphy, Luis E. Zambrano-Cruzatty, Kaleigh Yost, Abdelrahman Alsardi, Mateu Maglia
