@@ -51,7 +51,7 @@ The workshop will include:
 
 > _Two-way soil-thin rigid body interaction simulations using Anura 3D_ (Luis Zambrano-Cruzatty, Anthony Flores, University of Maine, US)
 
-> _Undrained constant volume rheometer tests in MPM:  a multi-phase/multi-regime model_ (Pietro Marveggio, Polytechnic University of Milan, Italy)
+> _Undrained constant volume rheometer tests in MPM:  a multi-phase/multi-regime model_ (Pietro Marveggio, Matteo Zerbi, Claudio di Prisco, Polytechnic University of Milan, Italy)
 
 **16:30 - 16:45 CEST (GMT + 2h)**  
 >_**Final discussion and Closure**_ (Gaia Di Carluccio, Kaleigh Yost, Polytechnic University of Catalonia, Spain and Pennsylvania State University, US) 
