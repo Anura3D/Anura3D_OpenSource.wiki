@@ -35,7 +35,7 @@ The workshop will include:
 
  **13:30-14:15 CEST (GMT + 2h)** - Break
 
- **14:15-15:30 CEST (GMT + 2h)** (Chairs: Luis Zambrano-Cruzatty, Kaleigh Yost)
+ **14:15-15:15 CEST (GMT + 2h)** (Chairs: Luis Zambrano-Cruzatty, Kaleigh Yost)
 > _MPM Enhancement using IGA_ (Abdelrahman Alsardi, Virginia Tech, US)
 
 > _Numerical investigation of Bio-inspired probe mechanism using Material Point Method_ (Harsha Vardhan Kurugodu, Debayan Bhattacharya, Prashanth Vangla, David Frost, Indian Institute of Technology Delhi, India)
@@ -44,9 +44,9 @@ The workshop will include:
 
 > _Evolution of the soil dynamic response during the vibratory pile driving based on MPM-FEM method_ (Xingye Sun, Zhejiang University, China)
 
- **15:30-15:45 CEST (GMT + 2h)** - Break
+ **15:15-15:30 CEST (GMT + 2h)** - Break
 
- **15:45 - 16:45 CEST (GMT + 2h)** (Chairs: Gaia Di Carluccio, Abdelrahman Alsardi)
+ **15:30 - 16:30 CEST (GMT + 2h)** (Chairs: Gaia Di Carluccio, Abdelrahman Alsardi)
 > _Modelling the Seepage-induced Damage in Water-Rich Fault Zones at Tunnel Faces by Double Point Material Point Methods_ (Zeyu Li, H.W.Huang Tongji University, China)
 
 > _Impact of debris flow on a rigid barrier: validation and parametric analyses_ (Maria Mandalari, Marilene Pisano, Giuseppe Cardile, Francesca Ceccato, Mediterranea University of Reggio Calabria and University of Padua, Italy)
@@ -55,7 +55,7 @@ The workshop will include:
 
 > _Undrained constant volume rheometer tests in MPM:  a multi-phase/multi-regime model_ (Pietro Marveggio, Matteo Zerbi, Claudio di Prisco, Polytechnic University of Milan, Italy)
 
-**16:45 - 17:00 CEST (GMT + 2h)**  
+**16:30 - 17:00 CEST (GMT + 2h)**  
 >_**Final discussion and Closure**_ (Gaia Di Carluccio, Kaleigh Yost, Polytechnic University of Catalonia, Spain and Pennsylvania State University, US) 
 
 ## **Organizing committee**
