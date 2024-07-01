@@ -4,14 +4,13 @@
 
 
 ## **Event**
-We are happy to announce that the **2024 Anura3D Online Workshop and New Software Release** will be on June 28th
+The **2024 Anura3D Online Workshop** on June 28th was attended by 165 people. Thank you all for the interested in ANura3D.
+If you missed the workshop, you can watch the recording [here](https://mediaspace.unipd.it/media/Workshop+Anura3D/1_0iwaddv6)
 
-The workshop will include:
+The workshop included:
 * Presentations from Anura3D users (external to the Anura3D MPM Research Community)
 * Presentations from Anura3D developers showing the latest developments 
 * Launch of the new open-source Anura3D v2024
-
-## **FREE Registration** [here](https://unipd.zoom.us/webinar/register/WN_SxDzy5FKRqC69sOOz2ykIg)
 
 ## **Program** 
  **11:30-11:45 CEST (GMT + 2h)**	
