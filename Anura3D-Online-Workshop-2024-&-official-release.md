@@ -4,7 +4,7 @@
 
 
 ## **Event**
-The **2024 Anura3D Online Workshop** on June 28th was attended by 165 people. Thank you all for the interested in ANura3D.
+The **2024 Anura3D Online Workshop** on June 28th was attended by 165 people. Thank you all for the interested in Anura3D.
 If you missed the workshop, you can watch the recording [here](https://mediaspace.unipd.it/media/Workshop+Anura3D/1_0iwaddv6)
 
 The workshop included:
