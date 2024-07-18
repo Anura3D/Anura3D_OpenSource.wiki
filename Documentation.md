@@ -18,7 +18,7 @@ You can also watch our tutorials on our [YouTube channel](https://www.youtube.co
 * [Shallow foundation in 3D-cylindrical coordinates] 🚧
 
 ## **Tutorial Manual**
-The [Tutorial manual 2023](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2023.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
+The [Tutorial manual 2024](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2024.pdf) is a comprehensive guide that shows how to compile, preprocess, and postprocess problems with Anura3D, GID, and Paraview.
 
 ## **Scientific Manual**
 [Scientific manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/ScientificManual_2022.pdf)
