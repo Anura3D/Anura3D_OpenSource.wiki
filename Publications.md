@@ -5,6 +5,8 @@
 ## **2024**
 > A Alsardi, A Yerro (2024) [_MPM Coseismic Slope Runout Prediction Using the Intergranular Strain Anisotropy Hypoplastic Model_](https://ascelibrary.org/doi/abs/10.1061/9780784485347.021), GeoCongress 2024, 203-212
 
+> LA Aviles, G Di Carluccio, NM Pinyol (2024) [_Layered construction process with the material point method_](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XxAQ0i0AAAAJ&sortby=pubdate&citation_for_view=XxAQ0i0AAAAJ:S16KYo8Pm5AC), Computers and Geotechnics 171, 106401
+
 > F Ceccato, A Yerro, G Di Carluccio (2024) [_Simulating landslides with the material point method: Best practices, potentialities, and challenges](https://www.sciencedirect.com/science/article/pii/S001379522400214X), Engineering Geology, 107614
 
 > M Lu, F Ceccato, M Zhou, A Yerro, J Zhang (2024) [_Evaluating the exceedance probability of the runout distance of rainfall-induced landslides using a two-stage FEM-MPM approach_](M Lu, F Ceccato, M Zhou, A Yerro, J Zhang), Acta Geotechnica 19 (6), 3691-3706
