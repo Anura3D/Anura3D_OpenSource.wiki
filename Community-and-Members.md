@@ -27,12 +27,12 @@
 * [Abdelrahman Alsardi](https://scholar.google.com/citations?hl=en&user=xo5ze4gAAAAJ&view_op=list_works), PhD student, Virginia Tech 
 * Luis Angel Aviles, PhD student, Universitat Politecnica de Catalunya
 * [Gaia di Carluccio](https://www.linkedin.com/in/gaia-di-carluccio-b2907a111/?originalSubdomain=it), PostDoc Researcher, International Centre for Numerical Methods in Engineering (CIMNE)
-* [Veronica Girardi](https://www.researchgate.net/profile/Veronica-Girardi), PostDoc Researcher, University of Padova
+* [Mateu Maglia], PhD student, Universitat Politecnica de Catalunya
 * [Mario Martinelli](https://scholar.google.it/citations?user=0R27OlcAAAAJ&hl=en), Senior Researcher and Consultant, Deltares
 * [John W. Murphy](http://geomechanics.berkeley.edu/people/murphy/), PhD student University of California Berkeley 
+* Jonathan Moore, MS student, Virginia Tech 
 * [Jonathan Nuttall](https://www.deltares.nl/en/experts/jonathan-nuttall-2/), Senior Researcher and Consultant, Deltares
 * [Pietro Marveggio](https://www.researchgate.net/profile/Pietro-Marveggio), PostDoc Researcher, Politecnico di Milano
-* [Grace Roberts](https://www.linkedin.com/in/gemsroberts/?originalSubdomain=uk), PhD student, University of Cambridge
 * [Kaleigh Yost](https://www.linkedin.com/in/kaleighmyost/), Assistant Professor, Pennsylvania State University
 * [Luis Zambrano-Cruzatty](https://civil.umaine.edu/faculty/luis-zambrano-cruzatty/), Assistant Professor, University of 
 Maine
@@ -44,7 +44,9 @@ Maine
 * Marco Bolognin
 * James Fern
 * Vahid Galavi
+* Veronica Girardi
 * Miriam Mieremet
+* Grace Roberts
 * Alexander Rohe
 * Marc Stapelfeldt
 * Bruno Zuada
