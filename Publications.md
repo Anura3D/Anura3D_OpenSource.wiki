@@ -15,11 +15,14 @@
 
 > V Girardi, A Yerro, P Simonini, F Gabrieli, F Ceccato(2023) [_Wetting induced instabilities in layered slopes: A Material Point Method analysis_](https://doi.org/10.1016/j.enggeo.2022.106978) Engineering Geology, February 2023. 
 
->P Marveggio, M Zerbi, C di Prisco (2023) [_Modelling Phase Transition in Saturated Granular Materials in MPM_](https://link.springer.com/chapter/10.1007/978-3-031-34761-0_55) National Conference of the Researchers of Geotechnical Engineering, 452-459
+> P Marveggio, M Zerbi, C di Prisco (2023) [_Modelling Phase Transition in Saturated Granular Materials in MPM_](https://link.springer.com/chapter/10.1007/978-3-031-34761-0_55) National Conference of the Researchers of Geotechnical Engineering, 452-459
+
+> A Monzer, A Faramarzi, A Yerro, D Chapman (2023) [_MPM investigation of the fluidization initiation and post fluidization mechanism around a pressurized leaking pipe_](https://ascelibrary.org/doi/abs/10.1061/JGGEFK.GTENG-10985) Journal of Geotechnical and Geoenvironmental Engineering 149 (11), 04023096
 
 > FF Yalcin, L Zambrano-Cruzatty, A Yerro (2023) [_Numerical Analysis of FFP Impact on Saturated Sands_](https://ascelibrary.org/doi/abs/10.1061/9780784484692.019) Geo-Congress 2023, 180-189, Los Angeles, USA, March 26-29
 
 > K Yost, M Martinelli, A Yerro, R Green, D de Lange (2023) [_Addressing Complexities in MPM Modeling of Calibration Chamber Cone Penetrometer Tests in Homogenous and Highly Interlayered Soils. Computers and Geotechnics_](https://www.sciencedirect.com/science/article/abs/pii/S0266352X23001350) Computers and Geotechnics 158 (105378)
+
 
 ## **2022**
 > R Cornejo, J Macedo, SM Olson, A Yerro (2022) [_Geometrical Considerations on the Runout Analysis of the Fundão Dam Failure Dams_]() Tailings and Mine Waste Conference 2022, Denver, USA, Nov 06-09
