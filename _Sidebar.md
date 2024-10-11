@@ -17,9 +17,8 @@
 
 ## [News and Events](https://github.com/Anura3D/Anura3D_OpenSource/wiki/News-and-Events)
 
-* [6 September 2024 in Berkeley - in-person **Anura3D MPM Workshop**](https://github.com/Anura3D/Anura3D_Workshop/wiki)
-* [**NEW!!** 30-31 January 2025 in Barcelona - in-person **Anura3D MPM Workshop**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-MPM-Workshop)
-* [**NEW!!** 20-22 October 2025 in Barcelona - in-person **Session in PARTICLES 2025**](https://particles2025.cimne.com/)
+* [30-31 January 2025 in Barcelona - in-person **Anura3D MPM Workshop**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-MPM-Workshop)
+* [20-22 October 2025 in Barcelona - in-person **Session in PARTICLES 2025**](https://particles2025.cimne.com/)
 
 ## [Get In touch](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Get-In-Touch)
 
