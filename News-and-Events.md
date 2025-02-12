@@ -4,7 +4,7 @@
 
 
 ## **Upcoming events**
-* 20-22 October 2024 - [**Anura3D MPM Research Community Invited Session**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Invited-Session-%E2%80%90-Particles-2025) in [PARTICLES 2023](https://particles2023.cimne.com/), Barcelona, Spain
+* 20-22 October 2025 - [**Anura3D MPM Research Community Invited Session**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Invited-Session-%E2%80%90-Particles-2025) in [PARTICLES 2023](https://particles2023.cimne.com/), Barcelona, Spain
 
 
 ## **Past events**
