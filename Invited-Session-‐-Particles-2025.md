@@ -10,7 +10,7 @@ The deadline for abstracts is March 31. Submit [here](https://particles2025.cimn
 
 
 
-![image](https://github.com/user-attachments/assets/4da14161-121f-4777-8cf7-b5a0ecdf0323)
+**![image](https://github.com/user-attachments/assets/4da14161-121f-4777-8cf7-b5a0ecdf0323)**
 
 
 
