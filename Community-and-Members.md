@@ -29,13 +29,17 @@
 * [Gaia di Carluccio](https://www.linkedin.com/in/gaia-di-carluccio-b2907a111/?originalSubdomain=it), PostDoc Researcher, Universitat Politecnica de Catalunya
 * Mateu Maglia, PhD student, Universitat Politecnica de Catalunya
 * [Mario Martinelli](https://scholar.google.it/citations?user=0R27OlcAAAAJ&hl=en), Senior Researcher and Consultant, Deltares
-* [John W. Murphy](http://geomechanics.berkeley.edu/people/murphy/), PhD student University of California Berkeley 
+* [Pietro Marveggio](https://www.researchgate.net/profile/Pietro-Marveggio), PostDoc Researcher, Politecnico di Milano
+* [John W. Murphy](http://geomechanics.berkeley.edu/people/murphy/), PhD student, University of California Berkeley 
 * Jonathan Moore, MS student, Virginia Tech 
 * [Jonathan Nuttall](https://www.deltares.nl/en/experts/jonathan-nuttall-2/), Senior Researcher and Consultant, Deltares
-* [Pietro Marveggio](https://www.researchgate.net/profile/Pietro-Marveggio), PostDoc Researcher, Politecnico di Milano
+* [Irene Peng], PhD student, Pennsylvania State University
+* [Sukrityranjan Samanta], PhD student, Virginia Tech
 * [Kaleigh Yost](https://www.linkedin.com/in/kaleighmyost/), Assistant Professor, Pennsylvania State University
 * [Luis Zambrano-Cruzatty](https://civil.umaine.edu/faculty/luis-zambrano-cruzatty/), Assistant Professor, University of 
 Maine
+
+
 
 ### **Previous developers**
 * Amine Aboufiraas
