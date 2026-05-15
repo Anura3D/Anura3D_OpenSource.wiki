@@ -4,12 +4,13 @@
 
 
 ## **Upcoming events**
-* 20-22 October 2025 - [**Anura3D MPM Research Community Invited Session**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Invited-Session-%E2%80%90-Particles-2025) in [PARTICLES 2023](https://particles2023.cimne.com/), Barcelona, Spain
+* 4 Septemeber 2026 - [**Anura3D Online Workshop 2026 & official release of the Anura3D_2026 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2024-&-official-release) 
 
 
 ## **Past events**
+* 20-22 October 2025 - [**Anura3D MPM Research Community Invited Session**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Invited-Session-%E2%80%90-Particles-2025) in [PARTICLES 2023](https://particles2023.cimne.com/), Barcelona, Spain
 * 30-31 January 2025 - [**Anura3D In-person MPM Workshop, Training Course & official release of the Anura3D_2025 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-MPM-Workshop), Universitat Politecnica de Cataluna (UPC), Barcelona, Spain (35 in-person attendees)
-* 5-6 September 2024- [**Anura3D Workshop**](https://github.com/Anura3D/Anura3D_Workshop/wiki#welcome-to-the-anura3d_workshop-wiki) in the [**15th Annual Material Point Method Workshop**](https://www.mpmworkshop.com/), University of California, Berkeley, CA, US 
+* 5-6 September 2024 - [**Anura3D Workshop**](https://github.com/Anura3D/Anura3D_Workshop/wiki#welcome-to-the-anura3d_workshop-wiki) in the [**15th Annual Material Point Method Workshop**](https://www.mpmworkshop.com/), University of California, Berkeley, CA, US 
 * 28 June 2024 - [**Anura3D Online Workshop 2024 & official release of the Anura3D_2024 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2024-&-official-release) (165 attendees)
 * 9-11 October 2023 - [**Anura3D MPM Research Community Invited Session**](https://congressarchive.cimne.com/particles_2023/assets/IS_Particles2023_CeccatoYerroMartinelliMarveggio.pdf) in [PARTICLES 2023](https://particles2023.cimne.com/), Milano, Italy 
 * 13-14 September 2023 - [**14th Annual Material Point Method Workshop**](https://www.mpmworkshop.com/), University of Maine, Orono, ME, US 
