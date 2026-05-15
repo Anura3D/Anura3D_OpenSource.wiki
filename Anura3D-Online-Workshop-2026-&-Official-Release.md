@@ -53,16 +53,16 @@ Participation is **free of charge**, but registration is required.
 
 ## Organizing Committee
 
-* Francesca Ceccato
-* Alba Yerro
-* Gaia Di Carluccio
-* Pietro Marveggio
-* Alexander Chmelnizkij
-* Luis E. Zambrano-Cruzatty
-* Kaleigh Yost
-* Mateu Maglia
-* Sukrit Samanta
-* Nuria Pinyol
+* Francesca Ceccato - Università di Padova
+* Alba Yerro - Virginia Tech
+* Gaia Di Carluccio - Universitat Politecnica de Catalunya
+* Pietro Marveggio - Politecnico di Milano
+* Alexander Chmelnizkij - Hamburg University of Technology
+* Luis E. Zambrano-Cruzatty - North Carolina State University
+* Kaleigh Yost - Penn State University
+* Mateu Maglia - Universitat Politecnica de Catalunya
+* Sukrit Samanta - Virginia Tech
+* Nuria Pinyol - Universitat Politecnica de Catalunya
 
 ---
 
