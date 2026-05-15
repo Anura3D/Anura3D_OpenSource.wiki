@@ -44,8 +44,8 @@ Participation is **free of charge**, but registration is required.
 | 11:45 – 13:00 | Presentations                                   |
 | 13:00 – 13:30 | Launch of Anura3D v2026                         |
 | 13:30 – 14:15 | Break                                           |
-| 14:15 – 15:30 | Presentations                                   |
-| 15:30 – 16:30 | Discussion and closing session                  |
+| 14:15 – 16:30 | Presentations                                   |
+| 16:30 – 17:00 | Discussion and closing session                  |
 
 *Detailed agenda and speaker list will be announced soon.*
 
