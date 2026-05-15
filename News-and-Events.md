@@ -4,7 +4,7 @@
 
 
 ## **Upcoming events**
-* 4 Septemeber 2026 - [**Anura3D Online Workshop 2026 & official release of the Anura3D_2026 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2024-&-official-release) 
+* 4 Septemeber 2026 - [**Anura3D Online Workshop 2026 & official release of the Anura3D_2026 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2026-&-official-release) 
 
 
 ## **Past events**
