@@ -10,6 +10,14 @@ This event will bring together researchers, developers, and users from the Anura
 
 ---
 
+## Registration
+
+Participation is **free of charge**, but registration is required.
+
+👉 [Register here](https://unipd.zoom.us/webinar/register/WN_Ln9pDbMjSqGOmIDj-nY30g)
+
+---
+
 ## Workshop Highlights
 
 The workshop will feature:
@@ -25,14 +33,6 @@ The workshop will feature:
 
 📅 **Date:** September 4th, 2026
 🕒 **Time:** 11:30 – 17:00 CEST (GMT +2)
-
----
-
-## Registration
-
-Participation is **free of charge**, but registration is required.
-
-👉 [Register here](https://unipd.zoom.us/webinar/register/WN_Ln9pDbMjSqGOmIDj-nY30g)
 
 ---
 
