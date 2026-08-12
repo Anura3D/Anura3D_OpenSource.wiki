@@ -174,8 +174,7 @@ The workshop will feature:
     <td style="padding:10px;"><b>15:00</b></td>
     <td style="padding:10px;">
       <b><i>Implementation of an inflow boundary condition in Anura3D</i></b><br>
-      Emre Dumlu (University of Mississippi), Yavuz Ozeren (United States Department
-of Agriculture); John M. Murphy (US Army Corps of Engineers)
+      Emre Dumlu (University of Mississippi); Yavuz Ozeren (United States Department of Agriculture); John M. Murphy (US Army Corps of Engineers)
     </td>
   </tr>
 
