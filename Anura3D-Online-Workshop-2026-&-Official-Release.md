@@ -136,16 +136,16 @@ The workshop will feature:
   <tr>
     <td style="padding:10px;"><b>14:00</b></td>
     <td style="padding:10px;">
-      <b><i>Modeling of centrifuge CPT in unsaturated sand</i></b><br>
-      Ruidong Li (Hong Kong University of Science and Technology), Alba Yerro (Virginia Tech), Anthony K. Leung (Hong Kong University of Science and Technology)
+      <b><i>Simulating earthquake-triggered landslides using higher-order MPM with PM4Sand</i></b><br>
+      Abdel Alsardi, Alba Yerro (Virginia Tech)
     </td>
   </tr>
 
   <tr>
     <td style="padding:10px;"><b>14:15</b></td>
     <td style="padding:10px;">
-      <b><i>Initiation and progression of underground cavities</i></b><br>
-      Sukrit Samanta, Alba Yerro (Virginia Tech)
+      <b><i>Modeling of centrifuge CPT in unsaturated sand</i></b><br>
+      Ruidong Li (Hong Kong University of Science and Technology), Alba Yerro (Virginia Tech), Anthony K. Leung (Hong Kong University of Science and Technology)
     </td>
   </tr>
 
@@ -181,8 +181,8 @@ The workshop will feature:
   <tr>
     <td style="padding:10px;"><b>15:15</b></td>
     <td style="padding:10px;">
-      <b><i>Simulating earthquake-triggered landslides using higher-order MPM with PM4Sand</i></b><br>
-      Abdel Alsardi, Alba Yerro (Virginia Tech)
+      <b><i>Initiation and progression of underground cavities</i></b><br>
+      Sukrit Samanta, Alba Yerro (Virginia Tech)
     </td>
   </tr>
 
