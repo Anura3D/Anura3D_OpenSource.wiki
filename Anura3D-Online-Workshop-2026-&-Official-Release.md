@@ -165,8 +165,8 @@ The workshop will feature:
   <tr>
     <td style="padding:10px;"><b>14:45</b></td>
     <td style="padding:10px;">
-      <b><i>3D simulation of a heap leach pad project</i></b><br>
-      Erick Lino (SRK Consulting)
+      <b><i>Using MPM to Test Hypotheses for the Failure of a Leaching Facility</i></b><br>
+      Clinton Loli, Erick Lino (SRK Consulting)
     </td>
   </tr>
 
