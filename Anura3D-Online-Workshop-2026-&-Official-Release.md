@@ -99,7 +99,7 @@ The workshop will feature:
   <tr style="background:#fbe4d5;">
     <td style="padding:10px;"><b>13:00</b></td>
     <td style="padding:10px;">
-      <b><i> Official release of Anura3D v.2026: Linux compilation</i></b><br>
+      <b><i> Official release of Anura3D v.2026: Linux compilation and benchmarks</i></b><br>
       Alexander Chmelnizkij (Hamburg University of Technology)
     </td>
   </tr>
