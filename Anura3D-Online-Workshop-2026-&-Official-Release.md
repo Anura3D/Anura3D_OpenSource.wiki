@@ -182,7 +182,7 @@ The workshop will feature:
     <td style="padding:10px;"><b>15:15</b></td>
     <td style="padding:10px;">
       <b><i>Initiation and progression of underground cavities</i></b><br>
-      Sukrit Samanta, Alba Yerro (Virginia Tech)
+      Sukrit Samanta, Carole Karam, Alba Yerro (Virginia Tech)
     </td>
   </tr>
 
