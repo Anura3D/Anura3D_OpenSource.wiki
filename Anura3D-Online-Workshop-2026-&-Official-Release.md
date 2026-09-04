@@ -76,7 +76,7 @@ The workshop will feature:
     <td style="padding:10px;"><b>12:15</b></td>
     <td style="padding:10px;">
       <b><i>Probabilistic analysis of cascading levee failure: from slope failure to overflow</i></b><br>
-      Yingkai Sun, Francesca Ceccato (University of Padova)
+      Xinglai Sun, Francesca Ceccato (University of Padova)
     </td>
   </tr>
 
