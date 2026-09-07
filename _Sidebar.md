@@ -10,7 +10,7 @@
 * [How To Cite Anura3D](https://github.com/Anura3D/Anura3D_OpenSource/wiki/How-To-Cite)
 
 ## [Documentation](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Documentation)
-* [Tutorial manual 2025](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2025.pdf)
+* [Tutorial manual 2026](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/TutorialManual_2026.pdf)
 * [Scientific manual 2022](https://github.com/Anura3D/Anura3D_OpenSource/blob/main/manuals/ScientificManual_2022.pdf)
 * [YouTube manuals](https://www.youtube.com/channel/UCrKvY0Qtoa793RJ0iQK425A)
 * [Frequent Q&A](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Frequent-Q&A)
