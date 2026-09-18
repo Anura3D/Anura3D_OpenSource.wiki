@@ -17,7 +17,7 @@
 
 ## [News and Events](https://github.com/Anura3D/Anura3D_OpenSource/wiki/News-and-Events)
 
-* [4 September 2026 **Anura3D Online Workshop & Release 2026**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2026-&-official-release)
+* [18-20 October 2027 **Anura3D MPM Research Community Invited Session**](https://particles2027.cimne.com/event/area/c5949931-75e7-11f1-b0ef-000c29ddfc0c) in [PARTICLES 2027](https://particles2027.cimne.com/), Barcelona, Spain
 
 
 ## [Get In touch](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Get-In-Touch)
