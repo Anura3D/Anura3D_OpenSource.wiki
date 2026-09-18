@@ -8,7 +8,7 @@
 
 
 ## **Past events**
-* 4 Septemeber 2026 - [**Anura3D Online Workshop 2026 & official release of the Anura3D_2026 open-source**] (115 attendees)(https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2026-&-official-release) 
+* 4 Septemeber 2026 - [**Anura3D Online Workshop 2026 & official release of the Anura3D_2026 open-source**] (https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-Online-Workshop-2026-&-official-release) (115 attendees)
 * 20-22 October 2025 - [**Anura3D MPM Research Community Invited Session**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Invited-Session-%E2%80%90-Particles-2025) in [PARTICLES 2023](https://particles2023.cimne.com/), Barcelona, Spain
 * 30-31 January 2025 - [**Anura3D In-person MPM Workshop, Training Course & official release of the Anura3D_2025 open-source**](https://github.com/Anura3D/Anura3D_OpenSource/wiki/Anura3D-MPM-Workshop), Universitat Politecnica de Cataluna (UPC), Barcelona, Spain (35 in-person attendees)
 * 5-6 September 2024 - [**Anura3D Workshop**](https://github.com/Anura3D/Anura3D_Workshop/wiki#welcome-to-the-anura3d_workshop-wiki) in the [**15th Annual Material Point Method Workshop**](https://www.mpmworkshop.com/), University of California, Berkeley, CA, US 
